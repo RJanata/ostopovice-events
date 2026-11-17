@@ -665,3 +665,7 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .embed[data-font="figtree"] { --font: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
 .embed[data-font="sofia"] { --font: "Sofia Pro", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
 .embed input, .embed button, .embed select { font-family: inherit; }
+/* embed: čas vycentrovaný ve sloupci vlevo na kartě akce */
+.embed .event__time { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.embed .event__time .when { align-items: center; }
+@media (max-width: 640px) { .embed .event__time { display: none; } } /* mobil: čas je pod názvem */
