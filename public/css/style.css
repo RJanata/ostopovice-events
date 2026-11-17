@@ -669,8 +669,9 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 /* obecní akce nad filtry: datum v rámečku vlevo nad časem (zkratka měsíce nahoře, číslo dne) */
 .municipal { margin: 4px 0 0; }
 .list-heading { margin: 0 0 10px; padding: 0 2px; font-size: 1.15rem; font-weight: 700; color: var(--heading); }
+/* margin-top: horní hrana rámečku lícuje s písmem nadpisu akce (ne s horní hranou jeho řádku) */
 .date-badge {
-  display: flex; flex-direction: column; align-items: center; width: 48px; margin-bottom: 8px; overflow: hidden;
+  display: flex; flex-direction: column; align-items: center; width: 48px; margin: 3px 0 8px; overflow: hidden;
   border: 1px solid var(--icon-color, var(--accent)); border-radius: 6px; background: var(--surface); line-height: 1;
 }
 .date-badge__month {
