@@ -678,12 +678,12 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
   font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
 }
 .date-badge__day { padding: 4px 0 5px; font-size: 1.35rem; font-weight: 700; color: var(--heading); }
-/* mobil: sloupec času je skrytý (čas je pod názvem), u karty s datem zůstane jen rámeček */
+/* mobil: u ostatních karet je sloupec času skrytý (čas je pod názvem); karta s datem má
+   rámeček a pod ním čas vlevo i na mobilu, pod názvem tedy čas není */
 @media (max-width: 640px) {
   .event--dated { grid-template-columns: 48px 1fr; }
-  .event--dated .event__time { display: block; }
-  .event--dated .event__time .when { display: none; }
-  .event--dated .date-badge { margin-bottom: 0; }
+  .event--dated .event__time { display: block; font-size: 0.85rem; }
+  .event--dated .event__when { display: none; }
 }
 /* embed: čas vycentrovaný ve sloupci vlevo (pod rámečkem s datem), u obecních i u všech akcí */
 .embed .event__time { display: flex; flex-direction: column; align-items: center; text-align: center; }
