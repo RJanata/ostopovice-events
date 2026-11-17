@@ -18,8 +18,15 @@
 </head>
 <body>
   <main class="wrap">
-    <section class="filters" aria-label="Filtry">
-      <button type="button" class="filters__toggle" id="filters-toggle" aria-expanded="true" aria-controls="filters-body">
+    <!-- nadcházející akce obce vždy nahoře, bez ohledu na filtry (app.js renderMunicipal) -->
+    <section class="municipal" id="municipal" aria-label="Obecní akce" hidden></section>
+
+    <h2 class="list-heading">Všechny akce</h2>
+    <!-- data-source-link = id zdroje (nebo doplňkového zdroje) z config/sources.json; adresu doplní app.js -->
+    <p class="list-intro">Kromě <a data-source-link="obec">obecních akcí</a> kalendář obsahuje i akce pořádané <a data-source-link="knihovna">Knihovnou</a>, <a data-source-link="skola">Školou</a>, <a data-source-link="seniori">Klubem seniorů</a>, zápasy národní házené <a data-source-link="sokol">TJ Sokol</a>, bohoslužby <a data-source-link="farnost-troubsko">troubské farnosti</a> v naší kapli, svozy odpadu, různé menší akce a všechny připravované akce. Můžete vyhledávat a filtrovat akce, které vás nejvíce zajímají.</p>
+    <!-- filtry ve vložené verzi výchozí sbalené -->
+    <section class="filters filters--collapsed" aria-label="Filtry">
+      <button type="button" class="filters__toggle" id="filters-toggle" aria-expanded="false" aria-controls="filters-body">
         <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
         <span class="filters__toggle-label">Hledání a filtry</span>
         <span class="filters__toggle-summary" id="filters-summary"></span>

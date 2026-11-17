@@ -371,7 +371,15 @@ function timeLabel(e, day) {
   return `<span class="when"><span class="when__from">${from}</span>${toHtml}</span>`;
 }
 
-function eventCard(e, day) {
+/** Datum v rámečku (zkratka měsíce nahoře, číslo dne) — u karet mimo seznam po dnech (obecní akce v embedu). */
+function dateBadge(e) {
+  const day = e._first < today && e._last >= today ? today : e._first; // probíhající vícedenní akce: dnešek
+  const month = formatDay(day, { month: 'short' }).replace('.', '');
+  return `<span class="date-badge" title="${escapeHtml(formatDay(day, { weekday: 'long', day: 'numeric', month: 'long' }))}">`
+    + `<span class="date-badge__month">${escapeHtml(month)}</span><span class="date-badge__day">${Number(day.slice(8))}</span></span>`;
+}
+
+function eventCard(e, day, { withDate = false } = {}) {
   const source = sourcesById[e.source] || { name: e.source, color: '#888', icon: 'test.svg' };
   const tags = e.categories
     .map((id) => categoriesById[id])
@@ -384,11 +392,11 @@ function eventCard(e, day) {
   const alsoIn = (e.alsoIn || []).map((id) => sourcesById[id]?.name).filter(Boolean);
   const description = e.description && normalize(e.description) !== normalize(e.title)
     ? `<details class="event__details"><summary>Podrobnosti</summary><p>${escapeHtml(e.description)}</p></details>` : '';
-  const classes = ['event', e.important && 'event--important', e.cancelled && 'event--cancelled', e._last < today && 'event--past'].filter(Boolean).join(' ');
+  const classes = ['event', e.important && 'event--important', e.cancelled && 'event--cancelled', e._last < today && 'event--past', withDate && 'event--dated'].filter(Boolean).join(' ');
 
   return `
     <article class="${classes}" style="--icon-color:${escapeHtml(source.color)}">
-      <div class="event__time">${timeLabel(e, day)}</div>
+      <div class="event__time">${withDate ? dateBadge(e) : ''}${timeLabel(e, day)}</div>
       <div class="event__body">
         <div class="event__aside">
           <button type="button" class="event__ics" data-ics-event="${escapeHtml(e.id)}" title="Stáhnout akci do kalendáře" aria-label="Stáhnout akci do kalendáře">
@@ -1090,6 +1098,29 @@ function downloadEvent(id) {
   window.IcsExport.downloadIcs(`${slug}-${e._first}.ics`, ics);
 }
 
+// ---------- Obecní akce nahoře (jen vložený kalendář, embed.html) ----------
+
+const isEmbed = document.documentElement.classList.contains('embed');
+
+/**
+ * Nadcházející akce ze zdroje Obec — vždy všechny, bez ohledu na filtry. Bez skrytých
+ * (oznámení o změně otevírací doby) a důležitých (svozy odpadu), řazené podle data.
+ */
+function renderMunicipal() {
+  const box = document.getElementById('municipal');
+  if (!box) return;
+  const list = data.events
+    .filter((e) => e.source === 'obec' && !e.hidden && !e.important && e._last >= today
+      && !/otev[ií]rac[ií] dob/i.test(e.title))
+    .sort((a, b) => a._first.localeCompare(b._first) || compareEvents(a, b));
+  box.hidden = false;
+  // odkaz na otevírací doby: js/embed.js ho přesměruje na stránku webu obce
+  box.innerHTML = '<div class="municipal__head"><h2 class="list-heading">Obecní akce</h2>'
+    + '<a class="municipal__hours" href="oteviraci-doby">Otevírací doby</a></div>' + (list.length
+    ? list.map((e) => eventCard(e, e._first < today ? today : e._first, { withDate: true })).join('')
+    : '<p class="empty municipal__empty">Obec teď nemá naplánované žádné akce.</p>');
+}
+
 // ---------- Hlavní vykreslení ----------
 
 function update({ keepHash = false } = {}) {
@@ -1107,6 +1138,7 @@ function update({ keepHash = false } = {}) {
   downloadButton.hidden = !CUSTOM_ICS_ENABLED || !isFilterActive() || !upcoming;
   refreshSubscribePanel?.();
   renderFiltersSummary();
+  renderMunicipal();
   document.getElementById('view').innerHTML = renderMonth(events, holidays)
     + `<div class="event-list">${renderList(events, holidays)}</div>`;
   syncCalendarCollapse();
@@ -1175,7 +1207,18 @@ function renderStatus() {
   }).join('');
 }
 
+/** Odkazy na weby zdrojů v textu (embed.html, data-source-link = id zdroje nebo doplňkového zdroje). */
+function renderSourceLinks() {
+  const links = Object.fromEntries([...data.sources, ...data.sources.flatMap((s) => s.feeds || [])]
+    .filter((s) => s.link).map((s) => [s.id, s.link]));
+  for (const a of document.querySelectorAll('[data-source-link]')) {
+    const link = links[a.dataset.sourceLink];
+    if (link) { a.href = link; a.rel = 'noopener'; }
+  }
+}
+
 function renderFooter() {
+  renderSourceLinks();
   if (!document.getElementById('generated-at')) return; // vložený kalendář (embed.html) je bez patičky
   document.getElementById('generated-at').textContent = new Date(data.generatedAt)
     .toLocaleString('cs-CZ', { timeZone: TIME_ZONE, day: 'numeric', month: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' });
@@ -1345,8 +1388,10 @@ function setupFiltersToggle() {
     button.setAttribute('aria-expanded', String(!collapsed));
     if (!collapsed) requestAnimationFrame(fitFilters);
   };
-  set(narrowScreen.matches);
+  // vložený kalendář: filtry vždy sbalené (nahoře jsou obecní akce), rozbalí je až návštěvník
+  set(isEmbed || narrowScreen.matches);
   button.addEventListener('click', () => set(!filters.classList.contains('filters--collapsed')));
+  if (isEmbed) return;
   // změna šířky okna (roztažení, otočení tabletu): na šířku počítače rozbalit, na mobil sbalit
   narrowScreen.addEventListener('change', () => set(narrowScreen.matches));
 }
@@ -1420,6 +1465,18 @@ function setupEvents() {
   document.getElementById('view').addEventListener('error', (ev) => {
     if (ev.target.matches?.('.event__image img')) ev.target.parentElement.remove();
   }, true);
+
+  // obecní akce v embedu (mimo #view): stažení do kalendáře a obrázek jako v seznamu
+  const municipal = document.getElementById('municipal');
+  municipal?.addEventListener('error', (ev) => {
+    if (ev.target.matches?.('.event__image img')) ev.target.parentElement.remove();
+  }, true);
+  municipal?.addEventListener('click', (ev) => {
+    const icsButton = ev.target.closest('[data-ics-event]');
+    if (icsButton) { downloadEvent(icsButton.dataset.icsEvent); return; }
+    const imageButton = ev.target.closest('[data-image]');
+    if (imageButton) openImage(imageButton.dataset.image, imageButton.dataset.imageTitle, imageButton.querySelector('img'));
+  });
 
   document.getElementById('view').addEventListener('click', (ev) => {
     const icsButton = ev.target.closest('[data-ics-event]');

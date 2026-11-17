@@ -665,7 +665,42 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .embed[data-font="figtree"] { --font: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
 .embed[data-font="sofia"] { --font: "Sofia Pro", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
 .embed input, .embed button, .embed select { font-family: inherit; }
-/* embed: čas vycentrovaný ve sloupci vlevo na kartě akce */
+
+/* obecní akce nad filtry: datum v rámečku vlevo nad časem (zkratka měsíce nahoře, číslo dne) */
+.municipal { margin: 4px 0 0; }
+.list-heading { margin: 0 0 10px; padding: 0 2px; font-size: 1.15rem; font-weight: 700; color: var(--heading); }
+.date-badge {
+  display: flex; flex-direction: column; align-items: center; width: 48px; margin-bottom: 8px; overflow: hidden;
+  border: 1px solid var(--icon-color, var(--accent)); border-radius: 6px; background: var(--surface); line-height: 1;
+}
+.date-badge__month {
+  align-self: stretch; padding: 3px 0 2px; text-align: center; background: var(--icon-color, var(--accent)); color: #fff;
+  font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+}
+.date-badge__day { padding: 4px 0 5px; font-size: 1.35rem; font-weight: 700; color: var(--heading); }
+/* mobil: sloupec času je skrytý (čas je pod názvem), u karty s datem zůstane jen rámeček */
+@media (max-width: 640px) {
+  .event--dated { grid-template-columns: 48px 1fr; }
+  .event--dated .event__time { display: block; }
+  .event--dated .event__time .when { display: none; }
+  .event--dated .date-badge { margin-bottom: 0; }
+}
+/* embed: čas vycentrovaný ve sloupci vlevo (pod rámečkem s datem), u obecních i u všech akcí */
 .embed .event__time { display: flex; flex-direction: column; align-items: center; text-align: center; }
 .embed .event__time .when { align-items: center; }
-@media (max-width: 640px) { .embed .event__time { display: none; } } /* mobil: čas je pod názvem */
+.embed .municipal + .list-heading { margin-top: 18px; }
+@media (max-width: 640px) {
+  .embed .event__time { display: none; }
+  .embed .event--dated .event__time { display: flex; }
+}
+.list-heading:has(+ .list-intro) { margin-bottom: 4px; }
+.list-intro { margin: 0 0 10px; padding: 0 2px; font-size: 0.9rem; color: var(--muted); }
+.list-intro + .filters { margin-top: 0; }
+.municipal__empty { padding: 14px 16px; margin: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+/* záhlaví obecních akcí: vpravo odkaz na otevírací doby (podtržený odkaz jako na webu obce) */
+.municipal__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0 0 10px; }
+.municipal__head .list-heading { margin: 0; }
+.municipal__hours, .list-intro a { color: #000; text-decoration: underline; text-underline-offset: 2px; }
+.municipal__hours { padding: 0 2px; font-size: 0.95rem; white-space: nowrap; }
+.list-intro a { color: inherit; }
+.municipal__hours:hover, .list-intro a:hover { text-decoration: none; }
