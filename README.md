@@ -183,7 +183,7 @@ do `embed-demo/raw/page.html`, styl `style.php` do `raw/style.css` a fonty do `r
 a `node scripts/serve.js embed-demo/embed_demo 4174`. Výstup jde do `embed-demo/embed_demo/` (lokální
 ukázka, iframe na localhost a písmo Sofia Pro), s ostrou adresou kalendáře do
 `embed-demo/embed_demo_craz.cz/` (k nahrání na craz.cz/dev/ostopovice.cz; bez Sofia Pro v iframe).
-V obou jsou `index.html` (kalendář) a `oteviraci-doby.html` s relativními odkazy mezi sebou. Pravé červené menu: bez Svozu odpadu
+Varianta 2 (větev `embed-municipal-events`, obecní akce nahoře) není nasazená, proto má vlastní ukázku `embed-demo/embed_demo_craz.cz2/`: build s ostrou adresou do této složky, do `kalendar/` kopie `embed.html`, `css/style.css`, čtyř skriptů z `js/`, `icons/` a `favicon.ico` z větve; v kopii `app.js` vedou `data/…` na `https://kalendar.prolidiostopovice.cz/data/…` (GitHub Pages posílá CORS `*`) a iframe kalendáře v `index.html` míří na `kalendar/embed.html`; otevírací doby zůstávají z ostrého webu. V obou jsou `index.html` (kalendář) a `oteviraci-doby.html` s relativními odkazy mezi sebou. Pravé červené menu: bez Svozu odpadu
 a Krizového portálu, nově Otevírací doby; web obce přiřazuje ikony menu (a jeden přepis textu)
 podle POŘADÍ odkazů, ukázka to přebíjí vlastním stylem — při úpravě menu v IPO na to myslet.
 Stažené soubory obce se necommitují (`.gitignore`).
