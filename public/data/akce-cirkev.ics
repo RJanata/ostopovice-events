@@ -211,6 +211,43 @@ URL:https://www.ostopovice.cz/kalendar-akci/rozsviceni-vanocniho-stromu-a-a
 CATEGORIES:Kultura/Umění,Pro děti,Obec,Církev
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-stid38@ostopovice-events
+DTSTAMP:20261129T224125Z
+DTSTART:20261130T170000Z
+DTEND:20261130T180000Z
+SUMMARY:Mše svatá
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Svátek sv. Ondřeje\, apoštola\nÚmysl: Mše svatá – slou
+ ží P. Jiří Kuba\n\nZdroj: Nezařazené
+URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
+CATEGORIES:Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-1wrxij5@ostopovice-events
+DTSTAMP:20261129T224125Z
+DTSTART:20261201T060000Z
+DTEND:20261201T070000Z
+SUMMARY:Mše svatá
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Sv. Edmunda Kampiána\, kněze a mučedníka\nÚmysl: Mše svat
+ á – slouží P. Jiří Kuba\n\nZdroj: Nezařazené
+URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
+CATEGORIES:Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-dqsu6b@ostopovice-events
+DTSTAMP:20261129T224125Z
+DTSTART:20261201T170000Z
+DTEND:20261201T180000Z
+SUMMARY:Mše svatá
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Sv. Edmunda Kampiána\, kněze a mučedníka\nÚmysl: za rodič
+ e Holomkovy\, Hodinkovy\, syny Pavla a Antonína\, vnuka Martina a dvě sn
+ achy\n\nZdroj: Nezařazené
+URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
+CATEGORIES:Církev
+END:VEVENT
+BEGIN:VEVENT
 UID:nezarazene-t6lsf0@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261202T170000Z
@@ -219,6 +256,18 @@ SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
+CATEGORIES:Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-1na6x9q@ostopovice-events
+DTSTAMP:20261129T224125Z
+DTSTART:20261202T170000Z
+DTEND:20261202T180000Z
+SUMMARY:Mše svatá
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Úmysl: za Amálii a Františka Motlíčkovy\n\nZdroj: Nezařaz
+ ené
+URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
 CATEGORIES:Církev
 END:VEVENT
 BEGIN:VEVENT

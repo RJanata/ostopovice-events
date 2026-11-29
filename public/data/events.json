@@ -6435,6 +6435,26 @@
    "added": "2026-10-08T02:14:18.000Z"
   },
   {
+   "id": "nezarazene-stid38",
+   "source": "nezarazene",
+   "title": "Mše svatá",
+   "start": "2026-11-30T17:00:00.000Z",
+   "end": "2026-11-30T18:00:00.000Z",
+   "allDay": false,
+   "location": "Kaple Ostopovice",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
+   "description": "Svátek sv. Ondřeje, apoštola\nÚmysl: Mše svatá – slouží P. Jiří Kuba",
+   "image": "",
+   "tagCategories": [
+    "cirkev"
+   ],
+   "categories": [
+    "cirkev"
+   ],
+   "feed": "farnost-troubsko",
+   "added": "2026-11-29T22:41:25.616Z"
+  },
+  {
    "id": "knihovna-1jipog0",
    "source": "knihovna",
    "title": "Pilates & zdravá záda",
@@ -6469,6 +6489,46 @@
     "deti"
    ],
    "added": "2026-10-08T02:44:23.000Z"
+  },
+  {
+   "id": "nezarazene-1wrxij5",
+   "source": "nezarazene",
+   "title": "Mše svatá",
+   "start": "2026-12-01T06:00:00.000Z",
+   "end": "2026-12-01T07:00:00.000Z",
+   "allDay": false,
+   "location": "Kaple Ostopovice",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
+   "description": "Sv. Edmunda Kampiána, kněze a mučedníka\nÚmysl: Mše svatá – slouží P. Jiří Kuba",
+   "image": "",
+   "tagCategories": [
+    "cirkev"
+   ],
+   "categories": [
+    "cirkev"
+   ],
+   "feed": "farnost-troubsko",
+   "added": "2026-11-29T22:41:25.616Z"
+  },
+  {
+   "id": "nezarazene-dqsu6b",
+   "source": "nezarazene",
+   "title": "Mše svatá",
+   "start": "2026-12-01T17:00:00.000Z",
+   "end": "2026-12-01T18:00:00.000Z",
+   "allDay": false,
+   "location": "Kaple Ostopovice",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
+   "description": "Sv. Edmunda Kampiána, kněze a mučedníka\nÚmysl: za rodiče Holomkovy, Hodinkovy, syny Pavla a Antonína, vnuka Martina a dvě snachy",
+   "image": "",
+   "tagCategories": [
+    "cirkev"
+   ],
+   "categories": [
+    "cirkev"
+   ],
+   "feed": "farnost-troubsko",
+   "added": "2026-11-29T22:41:25.616Z"
   },
   {
    "id": "knihovna-z5c1kj",
@@ -6506,6 +6566,26 @@
     "cirkev"
    ],
    "added": "2026-10-08T08:57:48.000Z"
+  },
+  {
+   "id": "nezarazene-1na6x9q",
+   "source": "nezarazene",
+   "title": "Mše svatá",
+   "start": "2026-12-02T17:00:00.000Z",
+   "end": "2026-12-02T18:00:00.000Z",
+   "allDay": false,
+   "location": "Kaple Ostopovice",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
+   "description": "Úmysl: za Amálii a Františka Motlíčkovy",
+   "image": "",
+   "tagCategories": [
+    "cirkev"
+   ],
+   "categories": [
+    "cirkev"
+   ],
+   "feed": "farnost-troubsko",
+   "added": "2026-11-29T22:41:25.616Z"
   },
   {
    "id": "nezarazene-fhd90",
