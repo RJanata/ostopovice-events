@@ -109,11 +109,6 @@
    },
    "events": [
     {
-     "day": "2026-11-21",
-     "time": "18:00",
-     "title": "Radost je biologická nutnost"
-    },
-    {
      "day": "2026-11-23",
      "time": "19:00",
      "title": "Pilates & zdravá záda"
@@ -591,28 +586,6 @@
   }
  ],
  "exceptions": [
-  {
-   "id": "xmwdc5dkqscx",
-   "places": [
-    "vinoteka-pavel"
-   ],
-   "from": "2026-11-11",
-   "to": "2026-11-14",
-   "hours": [
-    "16:00-18:00"
-   ],
-   "note": "nemoc"
-  },
-  {
-   "id": "xmwbffajx1te",
-   "places": [
-    "vechtrovna"
-   ],
-   "from": "2026-11-14",
-   "to": "2026-11-14",
-   "hours": [],
-   "note": "soukromá akce"
-  },
   {
    "id": "xmwbdos5t07i",
    "places": [
