@@ -3001,7 +3001,7 @@
    "end": "2026-09-01T06:00:00.000Z",
    "allDay": false,
    "location": "",
-   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#3",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#4",
    "description": "Od 8.00 zahájení školního roku pro rodiče, děti i žáky u stodoly.",
    "image": "",
    "categories": [
@@ -3056,14 +3056,14 @@
    "end": "2026-09-07T15:00:00.000Z",
    "allDay": false,
    "location": "",
-   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#3",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#4",
    "description": "4. ročník\nTřídní schůzka, od 17.00, učebna 4. ročníku.",
    "image": "",
    "categories": [
     "deti"
    ],
-   "added": "2026-10-12T20:49:02.880Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-12T20:49:02.880Z"
   },
   {
    "id": "knihovna-s3etba",
@@ -3141,14 +3141,14 @@
    "end": "2026-09-14T14:00:00.000Z",
    "allDay": false,
    "location": "",
-   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#3",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#4",
    "description": "3. ročník\nOd 16.00 v učebně 3. ročníku.",
    "image": "",
    "categories": [
     "deti"
    ],
-   "added": "2026-10-12T20:49:02.880Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-12T20:49:02.880Z"
   },
   {
    "id": "skola-7r5spe",
@@ -3158,14 +3158,14 @@
    "end": "2026-09-14T15:00:00.000Z",
    "allDay": false,
    "location": "",
-   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#3",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#4",
    "description": "1. ročník, třídy A i B\nTřídní schůzka, od 17.00, učebny 1. tříd.",
    "image": "",
    "categories": [
     "deti"
    ],
-   "added": "2026-10-12T20:49:02.880Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-12T20:49:02.880Z"
   },
   {
    "id": "knihovna-1hielbe",
@@ -3456,14 +3456,14 @@
    "end": "2026-09-21T14:30:00.000Z",
    "allDay": false,
    "location": "",
-   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#3",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#4",
    "description": "5. ročník\nOd 16.30 v učebně 5. ročníku.",
    "image": "",
    "categories": [
     "deti"
    ],
-   "added": "2026-10-12T20:49:02.880Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-12T20:49:02.880Z"
   },
   {
    "id": "skola-18rk5l9",
@@ -3473,14 +3473,14 @@
    "end": "2026-09-21T15:00:00.000Z",
    "allDay": false,
    "location": "",
-   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#3",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#4",
    "description": "2. ročník\nTřídní schůzka, od 17.00, s možností přítomnosti dětí.",
    "image": "",
    "categories": [
     "deti"
    ],
-   "added": "2026-10-12T20:49:02.880Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-12T20:49:02.880Z"
   },
   {
    "id": "knihovna-99mghm",
@@ -3924,7 +3924,7 @@
    "end": "2026-10-06",
    "allDay": true,
    "location": "",
-   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#3",
    "description": "všechny třídy MŠ a ZŠ\nDopolední tématická výuka ve stodole.",
    "image": "",
    "categories": [
@@ -3953,6 +3953,22 @@
    "added": "2026-10-08T08:57:48.000Z"
   },
   {
+   "id": "nezarazene-qi21ye",
+   "source": "nezarazene",
+   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
+   "start": "2026-10-07T16:30:00.000Z",
+   "end": "2026-10-07T16:30:00.000Z",
+   "allDay": false,
+   "location": "Restaurace U Volejníků",
+   "url": "https://www.facebook.com/events/1454231353296252",
+   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
+   "image": "",
+   "categories": [
+    "ostatni"
+   ],
+   "added": "2026-10-08T02:28:26.000Z"
+  },
+  {
    "id": "nezarazene-62g964",
    "source": "nezarazene",
    "title": "Cvičení ženy",
@@ -3972,22 +3988,6 @@
     "sport"
    ],
    "added": "2026-10-08T02:14:18.000Z"
-  },
-  {
-   "id": "nezarazene-qi21ye",
-   "source": "nezarazene",
-   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
-   "start": "2026-10-07T16:30:00.000Z",
-   "end": "2026-10-07T16:30:00.000Z",
-   "allDay": false,
-   "location": "Restaurace U Volejníků",
-   "url": "https://www.facebook.com/events/1454231353296252",
-   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
-   "image": "",
-   "categories": [
-    "ostatni"
-   ],
-   "added": "2026-10-08T02:28:26.000Z"
   },
   {
    "id": "knihovna-nmnfay",
@@ -5135,8 +5135,8 @@
     "kultura",
     "cirkev"
    ],
-   "added": "2026-10-23T15:06:27.836Z",
-   "note": "12:30 mše svatá v kapli | 14:00 přednáška"
+   "note": "12:30 mše svatá v kapli | 14:00 přednáška",
+   "added": "2026-10-23T15:06:27.836Z"
   },
   {
    "id": "nezarazene-1twvpnd",
@@ -5281,8 +5281,8 @@
     "seniori",
     "obec"
    ],
-   "added": "2026-10-08T14:26:43.000Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-08T14:26:43.000Z"
   },
   {
    "id": "seniori-6n99bx",
@@ -5586,12 +5586,12 @@
    "categories": [
     "deti"
    ],
-   "added": "2026-10-28T09:38:45.482Z",
    "note": "Srdečně Vás zveme na charitativní polévku ve stodole! Naši druháčci pro Vás uvaří lahodnou krémovou zeleninovou polévku. Přineste si s sebou prosím vlastní oblíbený hrnek a lžičku — ušetříte nám práci a z Všeho vlastního hrníčku Vám bude chutnat lépe.",
    "originalLocation": "",
    "originalStart": "2026-11-16",
    "originalEnd": "2026-11-16",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-10-28T09:38:45.482Z"
   },
   {
    "id": "obec-o1n869",
@@ -5769,8 +5769,8 @@
     "tvoreni",
     "deti"
    ],
-   "added": "2026-10-27T20:43:48.297Z",
-   "originalEnd": "2026-11-19T17:00:00.000Z"
+   "originalEnd": "2026-11-19T17:00:00.000Z",
+   "added": "2026-10-27T20:43:48.297Z"
   },
   {
    "id": "knihovna-5a999r",
@@ -6111,8 +6111,8 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "knihovna-86zh07",
@@ -6175,26 +6175,6 @@
    "originalAllDay": true
   },
   {
-   "id": "nezarazene-1lcdi2k",
-   "source": "nezarazene",
-   "title": "Mše svatá",
-   "start": "2026-11-25T17:00:00.000Z",
-   "end": "2026-11-25T18:00:00.000Z",
-   "allDay": false,
-   "location": "Kaple sv. Jana Křtitele",
-   "url": "https://farnost.troubsko.cz/",
-   "description": "",
-   "image": "",
-   "recurring": true,
-   "tagCategories": [
-    "cirkev"
-   ],
-   "categories": [
-    "cirkev"
-   ],
-   "added": "2026-10-08T08:57:48.000Z"
-  },
-  {
    "id": "nezarazene-1uclek6",
    "source": "nezarazene",
    "title": "Adventní dílna s Monikou Stoklasovou",
@@ -6214,6 +6194,26 @@
    ],
    "hidden": true,
    "added": "2026-11-06T10:48:43.168Z"
+  },
+  {
+   "id": "nezarazene-1lcdi2k",
+   "source": "nezarazene",
+   "title": "Mše svatá",
+   "start": "2026-11-25T17:00:00.000Z",
+   "end": "2026-11-25T18:00:00.000Z",
+   "allDay": false,
+   "location": "Kaple sv. Jana Křtitele",
+   "url": "https://farnost.troubsko.cz/",
+   "description": "",
+   "image": "",
+   "recurring": true,
+   "tagCategories": [
+    "cirkev"
+   ],
+   "categories": [
+    "cirkev"
+   ],
+   "added": "2026-10-08T08:57:48.000Z"
   },
   {
    "id": "nezarazene-4suete",
@@ -6344,8 +6344,8 @@
     "kultura",
     "deti"
    ],
-   "added": "2026-10-08T00:13:17.000Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-08T00:13:17.000Z"
   },
   {
    "id": "obec-ja1cre",
@@ -6385,12 +6385,12 @@
     "deti",
     "kultura"
    ],
-   "added": "2026-10-28T09:38:45.482Z",
    "originalTitle": "Adventní jarmark",
    "originalLocation": "",
    "originalStart": "2026-11-29",
    "originalEnd": "2026-11-29",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-10-28T09:38:45.482Z"
   },
   {
    "id": "nezarazene-1ytvbob",
@@ -6642,26 +6642,6 @@
    "added": "2026-11-07T11:05:25.278Z"
   },
   {
-   "id": "pripravovane-1tyoqhk",
-   "source": "pripravovane",
-   "title": "Mikulášská nadílka",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "allDay": true,
-   "location": "U Kaple",
-   "url": "",
-   "description": "",
-   "image": "",
-   "tagCategories": [
-    "deti"
-   ],
-   "categories": [
-    "deti"
-   ],
-   "added": "2026-10-08T00:29:25.000Z",
-   "originalLocation": "park na Osvobození"
-  },
-  {
    "id": "seniori-iul29j",
    "source": "seniori",
    "title": "Mikulášské posezení",
@@ -6677,6 +6657,25 @@
     "zabava"
    ],
    "added": "2026-11-04T23:15:22.171Z"
+  },
+  {
+   "id": "pripravovane-xguz19",
+   "source": "pripravovane",
+   "title": "Mikulášská nadílka",
+   "start": "2026-12-05T16:00:00.000Z",
+   "end": "2026-12-05T16:00:00.000Z",
+   "allDay": false,
+   "location": "U Kaple",
+   "url": "",
+   "description": "",
+   "image": "",
+   "tagCategories": [
+    "deti"
+   ],
+   "categories": [
+    "deti"
+   ],
+   "added": "2026-11-30T15:30:18.443Z"
   },
   {
    "id": "knihovna-1yrslfp",
@@ -6724,7 +6723,7 @@
    "allDay": false,
    "location": "",
    "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/zpivarium-koledy-adventni-koncert",
-   "description": "Vánoční koncert opřený o ojedinělý výběr nejkrásnějších a současně méně známých českých, moravských a slezských koled v originálních aranžích zazpívá Eva Kratochvílová a účastníci dílny Zpívárium.",
+   "description": "Vánoční koncert opřený o ojedinělý výběr nejkrásnějších a současně méně známých českých, moravských a slezských koled v originálních aranžích zazpívá Eva Kratochvílová a účastníci dílny Zpívárium, na cimbál je doprovodí Barbora Jagošová.",
    "image": "https://static.wixstatic.com/media/6e4a73_9aa3664a3daa442093ba079aca275ebc~mv2.jpeg",
    "categories": [
     "kultura"
@@ -6788,23 +6787,23 @@
    "added": "2026-10-08T02:14:18.000Z"
   },
   {
-   "id": "nezarazene-k56p4y",
-   "source": "nezarazene",
+   "id": "skola-1fio1r5",
+   "source": "skola",
    "title": "Den otevřených dveří ve škole",
    "start": "2026-12-08",
    "end": "2026-12-08",
    "allDay": true,
-   "location": "ZŠ/MŠ Ostopovice",
-   "url": "",
+   "location": "",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2",
    "description": "",
    "image": "",
-   "tagCategories": [
-    "deti"
-   ],
    "categories": [
     "deti"
    ],
-   "added": "2026-11-12T10:00:31.201Z"
+   "alsoIn": [
+    "nezarazene"
+   ],
+   "added": "2026-11-30T15:30:18.443Z"
   },
   {
    "id": "nezarazene-mcnjny",
@@ -6926,6 +6925,24 @@
    "added": "2026-10-08T02:14:18.000Z"
   },
   {
+   "id": "skola-1f02ck1",
+   "source": "skola",
+   "title": "Z 0 na 100",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2",
+   "description": "4. a 5. ročník + další zájemci\nBeseda s absolventem školy,\nDaniel Tureček - český motocyklový závodník.",
+   "image": "",
+   "categories": [
+    "deti",
+    "vzdelavani",
+    "sport"
+   ],
+   "added": "2026-11-30T15:30:18.443Z"
+  },
+  {
    "id": "pripravovane-14ym9v0",
    "source": "pripravovane",
    "title": "Vánoce s Karlem: Fashion Strings & Karel Hegner",
@@ -6943,8 +6960,8 @@
    "categories": [
     "kultura"
    ],
-   "added": "2026-10-08T14:26:43.000Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-08T14:26:43.000Z"
   },
   {
    "id": "obec-rp57wb",
@@ -6960,13 +6977,13 @@
    "categories": [
     "kultura"
    ],
-   "added": "2026-11-23T11:51:40.155Z",
    "note": "Vstupenky k dispozici na GOOUT (https://goout.net/cs/vanoce-s-karlem/szswnpy).",
    "originalTitle": "Vánoce s Karlem: Fashion strings a Karel Hegner",
    "originalLocation": "",
    "originalStart": "2026-12-11",
    "originalEnd": "2026-12-11",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-11-23T11:51:40.155Z"
   },
   {
    "id": "pripravovane-poaoty",
@@ -7051,7 +7068,7 @@
   {
    "id": "knihovna-8ulhgu",
    "source": "knihovna",
-   "title": "Vánoce známé neznámé / přednáška",
+   "title": "Vánoce známé, neznámé / přednáška",
    "start": "2026-12-15T17:00:00.000Z",
    "end": "2026-12-15T18:30:00.000Z",
    "allDay": false,
@@ -7064,6 +7081,22 @@
     "vzdelavani"
    ],
    "added": "2026-11-07T11:05:25.278Z"
+  },
+  {
+   "id": "nezarazene-1dr94ua",
+   "source": "nezarazene",
+   "title": "Zasedání zastupitelstva obce",
+   "start": "2026-12-16T15:30:00.000Z",
+   "end": "2026-12-16T15:30:00.000Z",
+   "allDay": false,
+   "location": "Knihovna",
+   "url": "",
+   "description": "",
+   "image": "",
+   "categories": [
+    "obec"
+   ],
+   "added": "2026-11-30T15:30:18.443Z"
   },
   {
    "id": "nezarazene-y8rz9p",
@@ -7183,6 +7216,24 @@
    "added": "2026-10-08T02:14:18.000Z"
   },
   {
+   "id": "skola-9apf4",
+   "source": "skola",
+   "title": "Přišli jsme k vám na koledu",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2",
+   "description": "4. a 5. ročník\nNávštěva ostopovických seniorů.",
+   "image": "",
+   "categories": [
+    "deti",
+    "kultura",
+    "seniori"
+   ],
+   "added": "2026-11-30T15:30:18.443Z"
+  },
+  {
    "id": "knihovna-l0efdh",
    "source": "knihovna",
    "title": "Pilates & zdravá záda",
@@ -7198,6 +7249,22 @@
     "sport"
    ],
    "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "skola-w89hn0",
+   "source": "skola",
+   "title": "Společné setkání ve stodole",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2",
+   "description": "Krátký společný program od 11.15.",
+   "image": "",
+   "categories": [
+    "deti"
+   ],
+   "added": "2026-11-30T15:30:18.443Z"
   },
   {
    "id": "nezarazene-1pqulka",
@@ -7549,8 +7616,8 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
-   "hidden": false
+   "hidden": false,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-1u78fs0",
@@ -7711,8 +7778,8 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
-   "hidden": false
+   "hidden": false,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-151pfly",
@@ -7837,8 +7904,8 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
-   "hidden": false
+   "hidden": false,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-qixv86",
@@ -7901,8 +7968,8 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
-   "hidden": false
+   "hidden": false,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "seniori-1vg2pxf",
@@ -8201,8 +8268,8 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
-   "hidden": false
+   "hidden": false,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "svatky-1jy7eop",
@@ -8374,8 +8441,8 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
-   "hidden": false
+   "hidden": false,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-1beoxjv",
@@ -8529,8 +8596,8 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
-   "hidden": false
+   "hidden": false,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-1dkhbnn",
@@ -8565,8 +8632,8 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
-   "hidden": false
+   "hidden": false,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-9e8v1n",
@@ -8618,8 +8685,8 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
-   "hidden": false
+   "hidden": false,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-1qgbc5a",
@@ -8687,8 +8754,8 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
-   "hidden": false
+   "hidden": false,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-8mppx6",
@@ -8781,8 +8848,8 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
-   "hidden": false
+   "hidden": false,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "seniori-13wrk4h",
@@ -8931,8 +8998,8 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
-   "hidden": false
+   "hidden": false,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-505sqn",
@@ -8951,8 +9018,8 @@
    "categories": [
     "deti"
    ],
-   "added": "2026-11-16T03:00:36.548Z",
-   "originalLocation": "park na Osvobození"
+   "originalLocation": "park na Osvobození",
+   "added": "2026-11-16T03:00:36.548Z"
   },
   {
    "id": "seniori-ucaasa",

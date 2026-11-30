@@ -330,7 +330,8 @@ LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
 DESCRIPTION:Vánoční koncert opřený o ojedinělý výběr nejkrásněj
  ších a současně méně známých českých\, moravských a slezských 
  koled v originálních aranžích zazpívá Eva Kratochvílová a účastn
- íci dílny Zpívárium.\n\nZdroj: Knihovna
+ íci dílny Zpívárium\, na cimbál je doprovodí Barbora Jagošová.\n\n
+ Zdroj: Knihovna
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/z
  pivarium-koledy-adventni-koncert
 CATEGORIES:Kultura/Umění
@@ -363,7 +364,7 @@ UID:knihovna-8ulhgu@ostopovice-events
 DTSTAMP:20261107T110525Z
 DTSTART:20261215T170000Z
 DTEND:20261215T183000Z
-SUMMARY:Vánoce známé neznámé / přednáška
+SUMMARY:Vánoce známé\, neznámé / přednáška
 LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
 DESCRIPTION:Označení Vánoce se často používá pro širší čas zahrn
  ující dobu adventu\, vánočních svátků i následujícího období a
@@ -388,6 +389,19 @@ DESCRIPTION:Poslední jógový workshop roku 2026 v době zimního slunovra
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/t
  erapeuticka-joga-s-klarou-workshop-3
 CATEGORIES:Kultura/Umění,Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:skola-9apf4@ostopovice-events
+DTSTAMP:20261130T153018Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Přišli jsme k vám na koledu
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:4. a 5. ročník\nNávštěva ostopovických seniorů.\n\nZdroj
+ : Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+CATEGORIES:Pro děti,Kultura/Umění,Senioři
 END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-1jk17de@ostopovice-events

@@ -233,6 +233,16 @@ URL:https://www.ostopovice.cz/odpadove-hospodarstvi
 CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-1dr94ua@ostopovice-events
+DTSTAMP:20261130T153018Z
+DTSTART:20261216T153000Z
+DTEND:20261216T153000Z
+SUMMARY:Zasedání zastupitelstva obce
+LOCATION:Knihovna
+DESCRIPTION:Zdroj: Nezařazené
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
 UID:nezarazene-1pqulka@ostopovice-events
 DTSTAMP:20261012T101029Z
 DTSTART;VALUE=DATE:20261222

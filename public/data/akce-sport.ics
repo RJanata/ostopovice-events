@@ -702,6 +702,19 @@ URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:skola-1f02ck1@ostopovice-events
+DTSTAMP:20261130T153018Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Z 0 na 100
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:4. a 5. ročník + další zájemci\nBeseda s absolventem škol
+ y\,\nDaniel Tureček - český motocyklový závodník.\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+CATEGORIES:Pro děti,Vzdělávání,Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:nezarazene-124fe1l@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20261213T160000Z
