@@ -8,38 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:knihovna-9ylsch@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20261001T130000Z
-DTEND:20261001T150000Z
-SUMMARY:Knihovna dětem
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
- ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
- jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
- knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
- st.\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
- nihovna-detem-2026-10-01-15-00
-CATEGORIES:Pro děti
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-lg1p1d@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20261001T160000Z
-DTEND:20261001T173000Z
-SUMMARY:Den architektury 2026: Architektura vzdělávání / přednáška
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Publicista Petr Šmídek v ostopovické knihovně představí h
- istorické i současné příklady školních budov u nás i v zahraničí
- . Jaký otisk školy zanechají ve svých absolventech? Jak se vyvarovat j
- ednosměrného předávání informací? Jaké prostředí nejlépe stimul
- uje?\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/d
- en-architektury-2026-architektura-vzdelavani-prednaska
-CATEGORIES:Vzdělávání
-END:VEVENT
-BEGIN:VEVENT
 UID:knihovna-1sc0v88@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20261002T063000Z
@@ -2108,18 +2076,6 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
-UID:skola-w89hn0@ostopovice-events
-DTSTAMP:20261130T153018Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Společné setkání ve stodole
-LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
-  Ostopovice
-DESCRIPTION:Krátký společný program od 11.15.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
-CATEGORIES:Pro děti
-END:VEVENT
-BEGIN:VEVENT
 UID:nezarazene-1pqulka@ostopovice-events
 DTSTAMP:20261012T101029Z
 DTSTART;VALUE=DATE:20261222
@@ -2128,6 +2084,18 @@ SUMMARY:Svoz pytlového odpadu
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://www.ostopovice.cz/odpadove-hospodarstvi#pytlovy_sber_odpadu
 CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
+UID:skola-w89hn0@ostopovice-events
+DTSTAMP:20261130T153018Z
+DTSTART:20261222T101500Z
+DTEND:20261222T101500Z
+SUMMARY:Společné setkání ve stodole
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:Krátký společný program od 11.15.\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+CATEGORIES:Kultura/Umění,Pro děti
 END:VEVENT
 BEGIN:VEVENT
 UID:nezarazene-mxxab3@ostopovice-events

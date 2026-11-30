@@ -109,11 +109,6 @@
    },
    "events": [
     {
-     "day": "2026-11-23",
-     "time": "19:00",
-     "title": "Pilates & zdravá záda"
-    },
-    {
      "day": "2026-11-24",
      "time": "10:00",
      "title": "Chytře internetem / workshop pro seniory"
@@ -586,18 +581,6 @@
   }
  ],
  "exceptions": [
-  {
-   "id": "xmwbdos5t07i",
-   "places": [
-    "posta"
-   ],
-   "from": "2026-11-16",
-   "to": "2026-11-16",
-   "hours": [
-    "12:00-15:00"
-   ],
-   "note": ""
-  },
   {
    "id": "xmwbdq8iakjh",
    "places": [

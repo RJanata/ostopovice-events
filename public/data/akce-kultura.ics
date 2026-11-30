@@ -404,6 +404,18 @@ URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
 CATEGORIES:Pro děti,Kultura/Umění,Senioři
 END:VEVENT
 BEGIN:VEVENT
+UID:skola-w89hn0@ostopovice-events
+DTSTAMP:20261130T153018Z
+DTSTART:20261222T101500Z
+DTEND:20261222T101500Z
+SUMMARY:Společné setkání ve stodole
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:Krátký společný program od 11.15.\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+CATEGORIES:Kultura/Umění,Pro děti
+END:VEVENT
+BEGIN:VEVENT
 UID:pripravovane-1jk17de@ostopovice-events
 DTSTAMP:20261116T030036Z
 DTSTART;VALUE=DATE:20261226
