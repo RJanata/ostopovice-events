@@ -3953,22 +3953,6 @@
    "added": "2026-10-08T08:57:48.000Z"
   },
   {
-   "id": "nezarazene-qi21ye",
-   "source": "nezarazene",
-   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
-   "start": "2026-10-07T16:30:00.000Z",
-   "end": "2026-10-07T16:30:00.000Z",
-   "allDay": false,
-   "location": "Restaurace U Volejníků",
-   "url": "https://www.facebook.com/events/1454231353296252",
-   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
-   "image": "",
-   "categories": [
-    "ostatni"
-   ],
-   "added": "2026-10-08T02:28:26.000Z"
-  },
-  {
    "id": "nezarazene-62g964",
    "source": "nezarazene",
    "title": "Cvičení ženy",
@@ -3988,6 +3972,22 @@
     "sport"
    ],
    "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-qi21ye",
+   "source": "nezarazene",
+   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
+   "start": "2026-10-07T16:30:00.000Z",
+   "end": "2026-10-07T16:30:00.000Z",
+   "allDay": false,
+   "location": "Restaurace U Volejníků",
+   "url": "https://www.facebook.com/events/1454231353296252",
+   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
+   "image": "",
+   "categories": [
+    "ostatni"
+   ],
+   "added": "2026-10-08T02:28:26.000Z"
   },
   {
    "id": "knihovna-nmnfay",
@@ -5668,12 +5668,12 @@
     "kultura",
     "obec"
    ],
-   "added": "2026-11-06T11:01:38.483Z",
    "hidden": true,
    "note": "17:00 lampionový průvod (Kaple) | 17:30 pietní shromáždění (Pomník padlých) | 18:00 sousedské setkání (Knihovna) | 19:00 projekce dokumentu (Knihovna) | 4.-20.11. výstava (Stodola školy)",
    "originalStart": "2026-11-17",
    "originalEnd": "2026-11-17",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-11-06T11:01:38.483Z"
   },
   {
    "id": "knihovna-xruv7p",
@@ -6175,27 +6175,6 @@
    "originalAllDay": true
   },
   {
-   "id": "nezarazene-1uclek6",
-   "source": "nezarazene",
-   "title": "Adventní dílna s Monikou Stoklasovou",
-   "start": "2026-11-25T17:00:00.000Z",
-   "end": "2026-11-25T17:00:00.000Z",
-   "allDay": false,
-   "location": "Knihovna Ostopovice",
-   "url": "https://www.facebook.com/Ostopovice/posts/pfbid02RBuQw1em38ib1Vj1rxDqaenoPeRPcJpAgeiJTSRFPKAh2qTjWeESYzKiZhwtfxq8l",
-   "description": "Výroba adventních věnců a vánočních dekorací. Nutná rezervace. Více informací na odkaze.",
-   "image": "",
-   "icon": "christmas-tree",
-   "tagCategories": [
-    "tvoreni"
-   ],
-   "categories": [
-    "tvoreni"
-   ],
-   "added": "2026-11-06T10:48:43.168Z",
-   "hidden": true
-  },
-  {
    "id": "nezarazene-1lcdi2k",
    "source": "nezarazene",
    "title": "Mše svatá",
@@ -6214,6 +6193,27 @@
     "cirkev"
    ],
    "added": "2026-10-08T08:57:48.000Z"
+  },
+  {
+   "id": "nezarazene-1uclek6",
+   "source": "nezarazene",
+   "title": "Adventní dílna s Monikou Stoklasovou",
+   "start": "2026-11-25T17:00:00.000Z",
+   "end": "2026-11-25T17:00:00.000Z",
+   "allDay": false,
+   "location": "Knihovna Ostopovice",
+   "url": "https://www.facebook.com/Ostopovice/posts/pfbid02RBuQw1em38ib1Vj1rxDqaenoPeRPcJpAgeiJTSRFPKAh2qTjWeESYzKiZhwtfxq8l",
+   "description": "Výroba adventních věnců a vánočních dekorací. Nutná rezervace. Více informací na odkaze.",
+   "image": "",
+   "icon": "christmas-tree",
+   "tagCategories": [
+    "tvoreni"
+   ],
+   "categories": [
+    "tvoreni"
+   ],
+   "hidden": true,
+   "added": "2026-11-06T10:48:43.168Z"
   },
   {
    "id": "nezarazene-4suete",
@@ -6788,6 +6788,25 @@
    "added": "2026-10-08T02:14:18.000Z"
   },
   {
+   "id": "nezarazene-k56p4y",
+   "source": "nezarazene",
+   "title": "Den otevřených dveří ve škole",
+   "start": "2026-12-08",
+   "end": "2026-12-08",
+   "allDay": true,
+   "location": "ZŠ/MŠ Ostopovice",
+   "url": "",
+   "description": "",
+   "image": "",
+   "tagCategories": [
+    "deti"
+   ],
+   "categories": [
+    "deti"
+   ],
+   "added": "2026-11-12T10:00:31.201Z"
+  },
+  {
    "id": "nezarazene-mcnjny",
    "source": "nezarazene",
    "title": "Svoz pytlového odpadu",
@@ -6808,25 +6827,6 @@
     "obec"
    ],
    "added": "2026-10-12T10:10:29.283Z"
-  },
-  {
-   "id": "nezarazene-k56p4y",
-   "source": "nezarazene",
-   "title": "Den otevřených dveří ve škole",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "allDay": true,
-   "location": "ZŠ/MŠ Ostopovice",
-   "url": "",
-   "description": "",
-   "image": "",
-   "tagCategories": [
-    "deti"
-   ],
-   "categories": [
-    "deti"
-   ],
-   "added": "2026-11-12T10:00:31.201Z"
   },
   {
    "id": "nezarazene-1lwap3v",
