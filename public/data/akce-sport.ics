@@ -710,7 +710,7 @@ SUMMARY:Z 0 na 100
 LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
   Ostopovice
 DESCRIPTION:4. a 5. ročník + další zájemci\nBeseda s absolventem škol
- y\,\nDaniel Tureček - český motocyklový závodník.\n\nZdroj: Škola
+ y\,\nDaniel Tureček – český motocyklový závodník.\n\nZdroj: Škola
 URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
 CATEGORIES:Pro děti,Vzdělávání,Sport/Pohyb
 END:VEVENT
@@ -892,6 +892,29 @@ DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-2qxy33@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270103T160000Z
+DTEND:20270103T173000Z
+SUMMARY:Malá kopaná
+LOCATION:Sokolovna (venkovní hřiště)
+DESCRIPTION:Marek Vašák tel. +420 724 063 294 - muži všech věkových k
+ ategorií.\n\n #fotbal\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-1on61ys@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270103T180000Z
+DTEND:20270103T190000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:cvičitelka Ivana Budíková\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-z4wk20@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270106T073000Z
@@ -903,6 +926,29 @@ DESCRIPTION:Základy hatha a fyzio jógy\, principy zdravého pohybu s Adé
  \n\nZdroj: Knihovna
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
  it-joga-2027-01-06-08-30
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-1rj80xj@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270106T173000Z
+DTEND:20270106T183000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
+ roj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-8du8v4@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270110T180000Z
+DTEND:20270110T190000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:cvičitelka Ivana Budíková\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
@@ -920,6 +966,29 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-9gn7ml@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270113T173000Z
+DTEND:20270113T183000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
+ roj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-19fr7wp@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270117T180000Z
+DTEND:20270117T190000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:cvičitelka Ivana Budíková\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-8n0zo0@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270120T073000Z
@@ -934,6 +1003,29 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-1uh1nmn@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270120T173000Z
+DTEND:20270120T183000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
+ roj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-e4xl2b@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270124T180000Z
+DTEND:20270124T190000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:cvičitelka Ivana Budíková\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-6ivxg9@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270127T073000Z
@@ -945,6 +1037,29 @@ DESCRIPTION:Základy hatha a fyzio jógy\, principy zdravého pohybu s Adé
  \n\nZdroj: Knihovna
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
  it-joga-2027-01-27-08-30
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-1bo4td6@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270127T173000Z
+DTEND:20270127T183000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
+ roj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-k0toct@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270131T180000Z
+DTEND:20270131T190000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:cvičitelka Ivana Budíková\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT

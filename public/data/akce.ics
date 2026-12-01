@@ -176,6 +176,18 @@ URL:https://farnost.troubsko.cz/
 CATEGORIES:Církev
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-62g964@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20261007T163000Z
+DTEND:20261007T173000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
+ roj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:nezarazene-qi21ye@ostopovice-events
 DTSTAMP:20261008T022826Z
 DTSTART:20261007T163000Z
@@ -187,18 +199,6 @@ DESCRIPTION:Zaujal vás náš volební program\, chcete se na něco zeptat
  ěšíme se na viděnou!\n\nZdroj: Nezařazené
 URL:https://www.facebook.com/events/1454231353296252
 CATEGORIES:Ostatní
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-62g964@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20261007T163000Z
-DTEND:20261007T173000Z
-SUMMARY:Cvičení ženy
-LOCATION:Sokolovna
-DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
- roj: Nezařazené
-URL:https://www.ostopovice.cz/spolky-a-kluby
-CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-nmnfay@ostopovice-events
@@ -1675,6 +1675,16 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/j
 CATEGORIES:Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
+UID:obec-3ncbk5@ostopovice-events
+DTSTAMP:20261201T065414Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mikulášská nadílka
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/mikulasska-nadilka_26
+CATEGORIES:Pro děti
+END:VEVENT
+BEGIN:VEVENT
 UID:seniori-iul29j@ostopovice-events
 DTSTAMP:20261104T231522Z
 DTSTART:20261205T150000Z
@@ -1684,16 +1694,6 @@ LOCATION:Restaurace U Volejníků
 DESCRIPTION:Zdroj: Klub seniorů
 URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři,Zábava
-END:VEVENT
-BEGIN:VEVENT
-UID:pripravovane-xguz19@ostopovice-events
-DTSTAMP:20261130T153018Z
-DTSTART:20261205T160000Z
-DTEND:20261205T160000Z
-SUMMARY:Mikulášská nadílka
-LOCATION:U Kaple
-DESCRIPTION:Zdroj: Připravované akce
-CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-1yrslfp@ostopovice-events
@@ -1877,7 +1877,7 @@ SUMMARY:Z 0 na 100
 LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
   Ostopovice
 DESCRIPTION:4. a 5. ročník + další zájemci\nBeseda s absolventem škol
- y\,\nDaniel Tureček - český motocyklový závodník.\n\nZdroj: Škola
+ y\,\nDaniel Tureček – český motocyklový závodník.\n\nZdroj: Škola
 URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
 CATEGORIES:Pro děti,Vzdělávání,Sport/Pohyb
 END:VEVENT
@@ -2222,6 +2222,49 @@ DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-2qxy33@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270103T160000Z
+DTEND:20270103T173000Z
+SUMMARY:Malá kopaná
+LOCATION:Sokolovna (venkovní hřiště)
+DESCRIPTION:Marek Vašák tel. +420 724 063 294 - muži všech věkových k
+ ategorií.\n\n #fotbal\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-1on61ys@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270103T180000Z
+DTEND:20270103T190000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:cvičitelka Ivana Budíková\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-yewcg2@ostopovice-events
+DTSTAMP:20261012T101029Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Svoz pytlového odpadu
+DESCRIPTION:Zdroj: Nezařazené
+URL:https://www.ostopovice.cz/odpadove-hospodarstvi#pytlovy_sber_odpadu
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-18lvp2h@ostopovice-events
+DTSTAMP:20261012T101029Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Svoz komunálního odpadu
+DESCRIPTION:Zdroj: Nezařazené
+URL:https://www.ostopovice.cz/odpadove-hospodarstvi
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-z4wk20@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270106T073000Z
@@ -2247,6 +2290,18 @@ URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-1rj80xj@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270106T173000Z
+DTEND:20270106T183000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
+ roj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:pripravovane-1u78fs0@ostopovice-events
 DTSTAMP:20261112T193807Z
 DTSTART;VALUE=DATE:20270109
@@ -2254,6 +2309,17 @@ DTEND;VALUE=DATE:20270110
 SUMMARY:Tříkrálová sbírka
 DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Pro děti,Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-8du8v4@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270110T180000Z
+DTEND:20270110T190000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:cvičitelka Ivana Budíková\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-1ulvu99@ostopovice-events
@@ -2287,6 +2353,18 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-9gn7ml@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270113T173000Z
+DTEND:20270113T183000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
+ roj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:pripravovane-133uvg@ostopovice-events
 DTSTAMP:20261007T224336Z
 DTSTART;VALUE=DATE:20270116
@@ -2310,6 +2388,37 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
 CATEGORIES:Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-19fr7wp@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270117T180000Z
+DTEND:20270117T190000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:cvičitelka Ivana Budíková\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-1xxc44r@ostopovice-events
+DTSTAMP:20261012T101029Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Svoz pytlového odpadu
+DESCRIPTION:Zdroj: Nezařazené
+URL:https://www.ostopovice.cz/odpadove-hospodarstvi#pytlovy_sber_odpadu
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-f6vijh@ostopovice-events
+DTSTAMP:20261012T101029Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Svoz komunálního odpadu
+DESCRIPTION:Zdroj: Nezařazené
+URL:https://www.ostopovice.cz/odpadove-hospodarstvi
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-8n0zo0@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270120T073000Z
@@ -2324,6 +2433,18 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-1uh1nmn@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270120T173000Z
+DTEND:20270120T183000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
+ roj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:seniori-ea44zn@ostopovice-events
 DTSTAMP:20261104T231522Z
 DTSTART:20270123T150000Z
@@ -2333,6 +2454,17 @@ LOCATION:Sokolovna
 DESCRIPTION:Zdroj: Klub seniorů
 URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři,Zábava
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-e4xl2b@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270124T180000Z
+DTEND:20270124T190000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:cvičitelka Ivana Budíková\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-6ivxg9@ostopovice-events
@@ -2346,6 +2478,29 @@ DESCRIPTION:Základy hatha a fyzio jógy\, principy zdravého pohybu s Adé
  \n\nZdroj: Knihovna
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
  it-joga-2027-01-27-08-30
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-1bo4td6@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270127T173000Z
+DTEND:20270127T183000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
+ roj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-k0toct@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270131T180000Z
+DTEND:20270131T190000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:cvičitelka Ivana Budíková\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
