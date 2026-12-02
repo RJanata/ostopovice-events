@@ -285,7 +285,7 @@ SUMMARY:Vystoupení dětí: Adventní jarmark a rozsvícení vánočního s
  tromu
 LOCATION:U Kaple
 DESCRIPTION:Zdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
 CATEGORIES:Pro děti,Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
@@ -376,6 +376,19 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/v
 CATEGORIES:Kultura/Umění,Vzdělávání
 END:VEVENT
 BEGIN:VEVENT
+UID:skola-1ut5jg@ostopovice-events
+DTSTAMP:20261202T080024Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Přišli jsme k vám na koledu
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:4. a 5. ročník\nNávštěva ostopovických seniorů.\n\nZdroj
+ : Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Pro děti,Kultura/Umění,Senioři
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-fb3yam@ostopovice-events
 DTSTAMP:20261107T110525Z
 DTSTART:20261219T090000Z
@@ -391,17 +404,30 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/t
 CATEGORIES:Kultura/Umění,Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
-UID:skola-9apf4@ostopovice-events
-DTSTAMP:20261130T153018Z
+UID:skola-tictsv@ostopovice-events
+DTSTAMP:20261202T080024Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:Přišli jsme k vám na koledu
+SUMMARY:Oslava slunovratu
 LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
   Ostopovice
-DESCRIPTION:4. a 5. ročník\nNávštěva ostopovických seniorů.\n\nZdroj
- : Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
-CATEGORIES:Pro děti,Kultura/Umění,Senioři
+DESCRIPTION:2. ročník\nZačátek po divadelním představení\, s možnos
+ tí přespání ve škole.\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Pro děti,Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
+UID:skola-1xqjplu@ostopovice-events
+DTSTAMP:20261202T080024Z
+DTSTART:20261221T160000Z
+DTEND:20261221T160000Z
+SUMMARY:O dvanácti měsíčkách
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:Vystoupení OKD pro rodiče i děti\, od 17:00\,\n(délka před
+ stavení cca 30 minut).\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Pro děti,Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
 UID:skola-w89hn0@ostopovice-events
@@ -412,7 +438,7 @@ SUMMARY:Společné setkání ve stodole
 LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
   Ostopovice
 DESCRIPTION:Krátký společný program od 11.15.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
 CATEGORIES:Kultura/Umění,Pro děti
 END:VEVENT
 BEGIN:VEVENT

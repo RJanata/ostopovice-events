@@ -252,7 +252,7 @@ DESCRIPTION:Srdečně Vás zveme na charitativní polévku ve stodole! Naš
  ineste si s sebou prosím vlastní oblíbený hrnek a lžičku — ušetř
  íte nám práci a z Všeho vlastního hrníčku Vám bude chutnat lépe.\
  n\n2. ročník\nŠtědrost a laskavost v jednom hrnku.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
 CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
@@ -279,7 +279,7 @@ LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
   Ostopovice
 DESCRIPTION:Dílna\, 18.00 až 20.00\, školní jídlena\, pro přihlášen
  é.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
 CATEGORIES:Vzdělávání,Tvoření,Pro děti
 END:VEVENT
 BEGIN:VEVENT
@@ -334,7 +334,7 @@ SUMMARY:Vystoupení dětí: Adventní jarmark a rozsvícení vánočního s
  tromu
 LOCATION:U Kaple
 DESCRIPTION:Zdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
 CATEGORIES:Pro děti,Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
@@ -398,7 +398,7 @@ SUMMARY:Den otevřených dveří ve škole
 LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
   Ostopovice
 DESCRIPTION:Zdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
 CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
@@ -427,7 +427,7 @@ LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
   Ostopovice
 DESCRIPTION:4. a 5. ročník + další zájemci\nBeseda s absolventem škol
  y\,\nDaniel Tureček – český motocyklový závodník.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
 CATEGORIES:Pro děti,Vzdělávání,Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
@@ -457,17 +457,43 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
 CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
-UID:skola-9apf4@ostopovice-events
-DTSTAMP:20261130T153018Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+UID:skola-1ut5jg@ostopovice-events
+DTSTAMP:20261202T080024Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 SUMMARY:Přišli jsme k vám na koledu
 LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
   Ostopovice
 DESCRIPTION:4. a 5. ročník\nNávštěva ostopovických seniorů.\n\nZdroj
  : Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
 CATEGORIES:Pro děti,Kultura/Umění,Senioři
+END:VEVENT
+BEGIN:VEVENT
+UID:skola-tictsv@ostopovice-events
+DTSTAMP:20261202T080024Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Oslava slunovratu
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:2. ročník\nZačátek po divadelním představení\, s možnos
+ tí přespání ve škole.\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Pro děti,Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
+UID:skola-1xqjplu@ostopovice-events
+DTSTAMP:20261202T080024Z
+DTSTART:20261221T160000Z
+DTEND:20261221T160000Z
+SUMMARY:O dvanácti měsíčkách
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:Vystoupení OKD pro rodiče i děti\, od 17:00\,\n(délka před
+ stavení cca 30 minut).\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Pro děti,Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
 UID:skola-w89hn0@ostopovice-events
@@ -478,7 +504,7 @@ SUMMARY:Společné setkání ve stodole
 LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
   Ostopovice
 DESCRIPTION:Krátký společný program od 11.15.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
 CATEGORIES:Kultura/Umění,Pro děti
 END:VEVENT
 BEGIN:VEVENT

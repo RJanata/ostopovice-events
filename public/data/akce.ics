@@ -8,36 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:knihovna-1sc0v88@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20261002T063000Z
-DTEND:20261002T074000Z
-SUMMARY:Lit jóga
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Základy hatha a fyzio jógy\, principy zdravého pohybu s Adé
- lou Rujzl. Děti jako doprovod vítány. Vstupné 100 Kč (dítě zdarma).
- \n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
- it-joga-2026-10-02-08-30
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-1b2vb6l@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20261002T160000Z
-DTEND:20261002T173000Z
-SUMMARY:Zeptej se vědce: Hodinářem vnitřního času
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Tikají v nás a určují\, kdy budeme spát a kdy bdít\, kdy 
- jíst a kdy nejefektivněji cvičit – biologické hodiny. Evoluční mec
- hanismus\, který reaguje na rotaci Země kolem své osy\, na střídání
-  dne a noci. Najdeme je napříč rostlinnou i živočišnou říší. Ř
- ídí\, kdy budou rostliny fotosyntetizovat či (...)\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/z
- eptej-se-vedce-hodinarem-vnitrniho-casu
-CATEGORIES:Vzdělávání
-END:VEVENT
-BEGIN:VEVENT
 UID:sokol-yb369y@ostopovice-events
 DTSTAMP:20261007T224336Z
 DTSTART:20261003T070000Z
@@ -1199,7 +1169,7 @@ DESCRIPTION:Srdečně Vás zveme na charitativní polévku ve stodole! Naš
  ineste si s sebou prosím vlastní oblíbený hrnek a lžičku — ušetř
  íte nám práci a z Všeho vlastního hrníčku Vám bude chutnat lépe.\
  n\n2. ročník\nŠtědrost a laskavost v jednom hrnku.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
 CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
@@ -1278,7 +1248,7 @@ LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
   Ostopovice
 DESCRIPTION:Dílna\, 18.00 až 20.00\, školní jídlena\, pro přihlášen
  é.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
 CATEGORIES:Vzdělávání,Tvoření,Pro děti
 END:VEVENT
 BEGIN:VEVENT
@@ -1505,7 +1475,7 @@ SUMMARY:Vystoupení dětí: Adventní jarmark a rozsvícení vánočního s
  tromu
 LOCATION:U Kaple
 DESCRIPTION:Zdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
 CATEGORIES:Pro děti,Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
@@ -1792,7 +1762,7 @@ SUMMARY:Den otevřených dveří ve škole
 LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
   Ostopovice
 DESCRIPTION:Zdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
 CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
@@ -1878,7 +1848,7 @@ LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
   Ostopovice
 DESCRIPTION:4. a 5. ročník + další zájemci\nBeseda s absolventem škol
  y\,\nDaniel Tureček – český motocyklový závodník.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
 CATEGORIES:Pro děti,Vzdělávání,Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
@@ -1893,6 +1863,16 @@ DESCRIPTION:Vstupenky k dispozici na GOOUT (https://goout.net/cs/vanoce-s-k
 URL:https://www.ostopovice.cz/kalendar-akci/vanoce-s-karlem-fashion-strings
  -a-karel-hegner
 CATEGORIES:Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
+UID:obec-1fjtm9h@ostopovice-events
+DTSTAMP:20261202T080024Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Na vánoce dlúhý noce
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/na-vanoce-dluhy-noce
+CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-poaoty@ostopovice-events
@@ -2009,6 +1989,19 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
 CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
+UID:skola-1ut5jg@ostopovice-events
+DTSTAMP:20261202T080024Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Přišli jsme k vám na koledu
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:4. a 5. ročník\nNávštěva ostopovických seniorů.\n\nZdroj
+ : Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Pro děti,Kultura/Umění,Senioři
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-fb3yam@ostopovice-events
 DTSTAMP:20261107T110525Z
 DTSTART:20261219T090000Z
@@ -2047,17 +2040,30 @@ URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
-UID:skola-9apf4@ostopovice-events
-DTSTAMP:20261130T153018Z
+UID:skola-tictsv@ostopovice-events
+DTSTAMP:20261202T080024Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:Přišli jsme k vám na koledu
+SUMMARY:Oslava slunovratu
 LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
   Ostopovice
-DESCRIPTION:4. a 5. ročník\nNávštěva ostopovických seniorů.\n\nZdroj
- : Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
-CATEGORIES:Pro děti,Kultura/Umění,Senioři
+DESCRIPTION:2. ročník\nZačátek po divadelním představení\, s možnos
+ tí přespání ve škole.\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Pro děti,Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
+UID:skola-1xqjplu@ostopovice-events
+DTSTAMP:20261202T080024Z
+DTSTART:20261221T160000Z
+DTEND:20261221T160000Z
+SUMMARY:O dvanácti měsíčkách
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:Vystoupení OKD pro rodiče i děti\, od 17:00\,\n(délka před
+ stavení cca 30 minut).\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Pro děti,Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-l0efdh@ostopovice-events
@@ -2094,7 +2100,7 @@ SUMMARY:Společné setkání ve stodole
 LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
   Ostopovice
 DESCRIPTION:Krátký společný program od 11.15.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
 CATEGORIES:Kultura/Umění,Pro děti
 END:VEVENT
 BEGIN:VEVENT
