@@ -8,34 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:sokol-11vj6c@ostopovice-events
-DTSTAMP:20261121T124108Z
-DTSTART:20261003T070000Z
-DTEND:20261003T081500Z
-SUMMARY:Národní házená: Mladší přípravka · TJ Sokol Ostopovice –
-  TJ Miroslav
-LOCATION:TJ Sokol Ostopovice\, Osvobození 17/4\, Ostopovice
-DESCRIPTION:Výsledek: 14:1\n\nZdroj: TJ Sokol
-URL:https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice
-CATEGORIES:Sport/Pohyb,Kultura/Umění,Pro děti
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-1nuh5w8@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20261003T160000Z
-DTEND:20261003T173000Z
-SUMMARY:Film a architektura 2026 / The Silo and Us
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Obří opuštěné betonové silo již řadu let hyzdí panoram
- a malého poklidného přímořského městečka na jihu Dánska. Když u
- ž to vypadá\, že město budovu jednou provždy srovná se zemí\, objev
- í se skupina umělců a podnikatelů v kultuře\, jejichž cílem je pře
- měnit tento trn v oku řady místních obyvatel (...)\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/f
- ilm-a-architektura-2026-the-silo-and-us
-CATEGORIES:Kultura/Umění
-END:VEVENT
-BEGIN:VEVENT
 UID:knihovna-1uv165i@ostopovice-events
 DTSTAMP:20261007T224336Z
 DTSTART:20261005T160000Z
@@ -463,6 +435,22 @@ DESCRIPTION:Workshop zaměřený na kreativní psaní se spisovatelkou Mark
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
  isu-kreslim-zaznamy-kazdodennosti-denikovy-workshop
 CATEGORIES:Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-fl14kx@ostopovice-events
+DTSTAMP:20261203T123817Z
+DTSTART:20270126T170000Z
+DTEND:20270126T183000Z
+SUMMARY:Josef Koudelka v denících / přednáška
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Tomáš Pospěch\, kurátor Uměleckoprůmyslového musea v Pra
+ ze\, který se stará o sbírku Josefa Koudelky\, a editor knihy Josef Kou
+ delka: Deníky bude vyprávět o okolnostech vzniku knih\, o spolupráci s
+  Josefem Koudelkou na dalších projektech i o společném cestování Jos
+ efa Koudelky s Jaroslavem Pulicarem.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/j
+ osef-koudelka-v-denicich-prednaska
+CATEGORIES:Kultura/Umění,Vzdělávání
 END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-151pfly@ostopovice-events

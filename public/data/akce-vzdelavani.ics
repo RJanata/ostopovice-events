@@ -252,6 +252,22 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/e
 CATEGORIES:Vzdělávání,Pro děti
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-fl14kx@ostopovice-events
+DTSTAMP:20261203T123817Z
+DTSTART:20270126T170000Z
+DTEND:20270126T183000Z
+SUMMARY:Josef Koudelka v denících / přednáška
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Tomáš Pospěch\, kurátor Uměleckoprůmyslového musea v Pra
+ ze\, který se stará o sbírku Josefa Koudelky\, a editor knihy Josef Kou
+ delka: Deníky bude vyprávět o okolnostech vzniku knih\, o spolupráci s
+  Josefem Koudelkou na dalších projektech i o společném cestování Jos
+ efa Koudelky s Jaroslavem Pulicarem.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/j
+ osef-koudelka-v-denicich-prednaska
+CATEGORIES:Kultura/Umění,Vzdělávání
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-1vjgdu5@ostopovice-events
 DTSTAMP:20261117T233129Z
 DTSTART:20270304T170000Z

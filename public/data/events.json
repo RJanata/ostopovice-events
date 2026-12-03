@@ -203,20 +203,6 @@
  ],
  "events": [
   {
-   "id": "svatky-aajr37",
-   "source": "svatky",
-   "title": "Den vzniku samostatného československého státu",
-   "start": "2025-10-28",
-   "end": "2025-10-28",
-   "allDay": true,
-   "location": "",
-   "url": "",
-   "description": "Státní svátek",
-   "image": "",
-   "categories": [],
-   "added": "2026-10-07T22:43:36.000Z"
-  },
-  {
    "id": "knihovna-1e8eruo",
    "source": "knihovna",
    "title": "Pilates & zdravá záda",
@@ -3953,6 +3939,22 @@
    "added": "2026-10-08T08:57:48.000Z"
   },
   {
+   "id": "nezarazene-qi21ye",
+   "source": "nezarazene",
+   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
+   "start": "2026-10-07T16:30:00.000Z",
+   "end": "2026-10-07T16:30:00.000Z",
+   "allDay": false,
+   "location": "Restaurace U Volejníků",
+   "url": "https://www.facebook.com/events/1454231353296252",
+   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
+   "image": "",
+   "categories": [
+    "ostatni"
+   ],
+   "added": "2026-10-08T02:28:26.000Z"
+  },
+  {
    "id": "nezarazene-62g964",
    "source": "nezarazene",
    "title": "Cvičení ženy",
@@ -3972,22 +3974,6 @@
     "sport"
    ],
    "added": "2026-10-08T02:14:18.000Z"
-  },
-  {
-   "id": "nezarazene-qi21ye",
-   "source": "nezarazene",
-   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
-   "start": "2026-10-07T16:30:00.000Z",
-   "end": "2026-10-07T16:30:00.000Z",
-   "allDay": false,
-   "location": "Restaurace U Volejníků",
-   "url": "https://www.facebook.com/events/1454231353296252",
-   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
-   "image": "",
-   "categories": [
-    "ostatni"
-   ],
-   "added": "2026-10-08T02:28:26.000Z"
   },
   {
    "id": "knihovna-nmnfay",
@@ -8056,6 +8042,23 @@
     "sport"
    ],
    "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "knihovna-fl14kx",
+   "source": "knihovna",
+   "title": "Josef Koudelka v denících / přednáška",
+   "start": "2027-01-26T17:00:00.000Z",
+   "end": "2027-01-26T18:30:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/josef-koudelka-v-denicich-prednaska",
+   "description": "Tomáš Pospěch, kurátor Uměleckoprůmyslového musea v Praze, který se stará o sbírku Josefa Koudelky, a editor knihy Josef Koudelka: Deníky bude vyprávět o okolnostech vzniku knih, o spolupráci s Josefem Koudelkou na dalších projektech i o společném cestování Josefa Koudelky s Jaroslavem Pulicarem.",
+   "image": "https://static.wixstatic.com/media/6e4a73_7541946c908e44d8b3de04c2409297f9~mv2.jpg",
+   "categories": [
+    "kultura",
+    "vzdelavani"
+   ],
+   "added": "2026-12-03T12:38:17.342Z"
   },
   {
    "id": "knihovna-6ivxg9",
