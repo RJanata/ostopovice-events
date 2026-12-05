@@ -1343,10 +1343,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:obec-ja1cre@ostopovice-events
 DTSTAMP:20261122T214743Z
-DTSTART:20261129T133000Z
+DTSTART:20261129T143000Z
 DTEND:20261129T170000Z
 SUMMARY:Rozsvícení vánočního stromu a adventní jarmark
-DESCRIPTION:14:30 Jarmark | 16:30 Vystoupení dětí MŠ/ZŠ | 17:00 slovo 
+DESCRIPTION:15:30 Jarmark | 16:30 Vystoupení dětí MŠ/ZŠ | 17:00 slovo 
  faráře a starosty a rozsvícení stromu\n\nZdroj: Obec
 URL:https://www.ostopovice.cz/kalendar-akci/rozsviceni-vanocniho-stromu-a-a
  dventni-jarmark
@@ -1531,16 +1531,6 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/j
 CATEGORIES:Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
-UID:obec-3ncbk5@ostopovice-events
-DTSTAMP:20261201T065414Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Mikulášská nadílka
-DESCRIPTION:Zdroj: Obec
-URL:https://www.ostopovice.cz/kalendar-akci/mikulasska-nadilka_26
-CATEGORIES:Pro děti
-END:VEVENT
-BEGIN:VEVENT
 UID:seniori-iul29j@ostopovice-events
 DTSTAMP:20261104T231522Z
 DTSTART:20261205T150000Z
@@ -1550,6 +1540,17 @@ LOCATION:Restaurace U Volejníků
 DESCRIPTION:Zdroj: Klub seniorů
 URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři,Zábava
+END:VEVENT
+BEGIN:VEVENT
+UID:obec-3ncbk5@ostopovice-events
+DTSTAMP:20261201T065414Z
+DTSTART:20261205T160000Z
+DTEND:20261205T160000Z
+SUMMARY:Mikulášská nadílka
+LOCATION:U Kaple
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/mikulasska-nadilka_26
+CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-1yrslfp@ostopovice-events
@@ -2025,8 +2026,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-vdnv5i@ostopovice-events
 DTSTAMP:20261008T142643Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
+DTSTART:20261224T090000Z
+DTEND:20261224T103000Z
 SUMMARY:Betlémské světlo
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Připravované akce
@@ -2035,8 +2036,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-1jk17de@ostopovice-events
 DTSTAMP:20261116T030036Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+DTSTART:20261226T140000Z
+DTEND:20261226T170000Z
 SUMMARY:Výstava ostopovického betlému
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Připravované akce
@@ -2107,10 +2108,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-1w5yr9q@ostopovice-events
 DTSTAMP:20261116T025316Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART:20270101T090000Z
+DTEND:20270101T090000Z
 SUMMARY:Novoroční procházka
-DESCRIPTION:Zdroj: Připravované akce
+DESCRIPTION:sraz u Sokolovny\n\nZdroj: Připravované akce
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT

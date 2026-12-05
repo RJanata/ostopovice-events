@@ -6286,7 +6286,7 @@
    "id": "obec-ja1cre",
    "source": "obec",
    "title": "Rozsvícení vánočního stromu a adventní jarmark",
-   "start": "2026-11-29T13:30:00.000Z",
+   "start": "2026-11-29T14:30:00.000Z",
    "end": "2026-11-29T17:00:00.000Z",
    "allDay": false,
    "location": "",
@@ -6300,7 +6300,7 @@
     "cirkev"
    ],
    "added": "2026-11-22T21:47:43.160Z",
-   "note": "14:30 Jarmark | 16:30 Vystoupení dětí MŠ/ZŠ | 17:00 slovo faráře a starosty a rozsvícení stromu",
+   "note": "15:30 Jarmark | 16:30 Vystoupení dětí MŠ/ZŠ | 17:00 slovo faráře a starosty a rozsvícení stromu",
    "originalStart": "2026-11-29",
    "originalEnd": "2026-11-29",
    "originalAllDay": true
@@ -6577,25 +6577,6 @@
    "added": "2026-11-07T11:05:25.278Z"
   },
   {
-   "id": "obec-3ncbk5",
-   "source": "obec",
-   "title": "Mikulášská nadílka",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "allDay": true,
-   "location": "",
-   "url": "https://www.ostopovice.cz/kalendar-akci/mikulasska-nadilka_26",
-   "description": "",
-   "image": "https://www.ostopovice.cz/image.php?nid=18899&oid=14124934&width=1215&height=1718",
-   "categories": [
-    "deti"
-   ],
-   "alsoIn": [
-    "pripravovane"
-   ],
-   "added": "2026-12-01T06:54:14.529Z"
-  },
-  {
    "id": "seniori-iul29j",
    "source": "seniori",
    "title": "Mikulášské posezení",
@@ -6611,6 +6592,29 @@
     "zabava"
    ],
    "added": "2026-11-04T23:15:22.171Z"
+  },
+  {
+   "id": "obec-3ncbk5",
+   "source": "obec",
+   "title": "Mikulášská nadílka",
+   "start": "2026-12-05T16:00:00.000Z",
+   "end": "2026-12-05T16:00:00.000Z",
+   "allDay": false,
+   "location": "U Kaple",
+   "url": "https://www.ostopovice.cz/kalendar-akci/mikulasska-nadilka_26",
+   "description": "",
+   "image": "https://www.ostopovice.cz/image.php?nid=18899&oid=14124934&width=1215&height=1718",
+   "categories": [
+    "deti"
+   ],
+   "alsoIn": [
+    "pripravovane"
+   ],
+   "added": "2026-12-01T06:54:14.529Z",
+   "originalLocation": "",
+   "originalStart": "2026-12-05",
+   "originalEnd": "2026-12-05",
+   "originalAllDay": true
   },
   {
    "id": "knihovna-1yrslfp",
@@ -7358,9 +7362,9 @@
    "id": "pripravovane-vdnv5i",
    "source": "pripravovane",
    "title": "Betlémské světlo",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "allDay": true,
+   "start": "2026-12-24T09:00:00.000Z",
+   "end": "2026-12-24T10:30:00.000Z",
+   "allDay": false,
    "location": "Kaple sv. Jana Křtitele",
    "url": "",
    "description": "",
@@ -7374,7 +7378,10 @@
     "cirkev",
     "deti"
    ],
-   "added": "2026-10-08T14:26:43.000Z"
+   "added": "2026-10-08T14:26:43.000Z",
+   "originalStart": "2026-12-24",
+   "originalEnd": "2026-12-24",
+   "originalAllDay": true
   },
   {
    "id": "svatky-1seqtp3",
@@ -7408,9 +7415,9 @@
    "id": "pripravovane-1jk17de",
    "source": "pripravovane",
    "title": "Výstava ostopovického betlému",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "allDay": true,
+   "start": "2026-12-26T14:00:00.000Z",
+   "end": "2026-12-26T17:00:00.000Z",
+   "allDay": false,
    "location": "Kaple sv. Jana Křtitele",
    "url": "",
    "description": "",
@@ -7425,7 +7432,10 @@
     "cirkev",
     "kultura"
    ],
-   "added": "2026-11-16T03:00:36.548Z"
+   "added": "2026-11-16T03:00:36.548Z",
+   "originalStart": "2026-12-26",
+   "originalEnd": "2026-12-26",
+   "originalAllDay": true
   },
   {
    "id": "nezarazene-1lzp45a",
@@ -7559,9 +7569,9 @@
    "id": "pripravovane-1w5yr9q",
    "source": "pripravovane",
    "title": "Novoroční procházka",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "allDay": true,
+   "start": "2027-01-01T09:00:00.000Z",
+   "end": "2027-01-01T09:00:00.000Z",
+   "allDay": false,
    "location": "",
    "url": "",
    "description": "",
@@ -7572,7 +7582,11 @@
    "categories": [
     "sport"
    ],
-   "added": "2026-11-16T02:53:16.979Z"
+   "added": "2026-11-16T02:53:16.979Z",
+   "note": "sraz u Sokolovny",
+   "originalStart": "2027-01-01",
+   "originalEnd": "2027-01-01",
+   "originalAllDay": true
   },
   {
    "id": "nezarazene-2qxy33",

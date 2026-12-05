@@ -201,10 +201,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:obec-ja1cre@ostopovice-events
 DTSTAMP:20261122T214743Z
-DTSTART:20261129T133000Z
+DTSTART:20261129T143000Z
 DTEND:20261129T170000Z
 SUMMARY:Rozsvícení vánočního stromu a adventní jarmark
-DESCRIPTION:14:30 Jarmark | 16:30 Vystoupení dětí MŠ/ZŠ | 17:00 slovo 
+DESCRIPTION:15:30 Jarmark | 16:30 Vystoupení dětí MŠ/ZŠ | 17:00 slovo 
  faráře a starosty a rozsvícení stromu\n\nZdroj: Obec
 URL:https://www.ostopovice.cz/kalendar-akci/rozsviceni-vanocniho-stromu-a-a
  dventni-jarmark
@@ -306,8 +306,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-vdnv5i@ostopovice-events
 DTSTAMP:20261008T142643Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
+DTSTART:20261224T090000Z
+DTEND:20261224T103000Z
 SUMMARY:Betlémské světlo
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Připravované akce
@@ -316,8 +316,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-1jk17de@ostopovice-events
 DTSTAMP:20261116T030036Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+DTSTART:20261226T140000Z
+DTEND:20261226T170000Z
 SUMMARY:Výstava ostopovického betlému
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Připravované akce
