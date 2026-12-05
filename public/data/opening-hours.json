@@ -579,18 +579,6 @@
  ],
  "exceptions": [
   {
-   "id": "xmwbdpznsc1s",
-   "places": [
-    "posta"
-   ],
-   "from": "2026-11-19",
-   "to": "2026-11-20",
-   "hours": [
-    "09:00-12:00"
-   ],
-   "note": ""
-  },
-  {
    "id": "xmwbg4lb4349",
    "places": [
     "obecni-urad",
