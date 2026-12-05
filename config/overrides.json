@@ -392,6 +392,14 @@
       "allDay": false,
       "editedBy": "Radek",
       "editedAt": "2026-12-05T18:11:21.060Z"
+    },
+    "pripravovane-1w5yr9q": {
+      "note": "sraz u Sokolovny",
+      "start": "2027-01-01T09:00:00.000Z",
+      "end": "2027-01-01T09:00:00.000Z",
+      "allDay": false,
+      "editedBy": "Radek",
+      "editedAt": "2026-12-05T18:11:35.907Z"
     }
   }
 }
