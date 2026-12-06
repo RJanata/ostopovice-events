@@ -282,6 +282,19 @@ URL:https://farnost.troubsko.cz/
 CATEGORIES:Církev
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-1pjwt4r@ostopovice-events
+DTSTAMP:20261206T133300Z
+DTSTART:20261209T170000Z
+DTEND:20261209T180000Z
+SUMMARY:Mše svatá
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Sv. Jana Didaka Cuauhtlatoatzina\nÚmysl: na poděkování za d
+ ar života s prosbou o požehnání a dary Ducha svatého a za zemřelou M
+ arii Kubovou\n\nZdroj: Nezařazené
+URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
+CATEGORIES:Církev
+END:VEVENT
+BEGIN:VEVENT
 UID:nezarazene-y8rz9p@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261216T170000Z

@@ -8,19 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:skola-j0wy1x@ostopovice-events
-DTSTAMP:20261012T204902Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-SUMMARY:Dožínky ve stodole
-LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
-  Ostopovice
-DESCRIPTION:všechny třídy MŠ a ZŠ\nDopolední tématická výuka ve st
- odole.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#3
-CATEGORIES:Pro děti
-END:VEVENT
-BEGIN:VEVENT
 UID:nezarazene-ubr66k@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261007T160000Z
@@ -1695,6 +1682,19 @@ SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
+CATEGORIES:Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-1pjwt4r@ostopovice-events
+DTSTAMP:20261206T133300Z
+DTSTART:20261209T170000Z
+DTEND:20261209T180000Z
+SUMMARY:Mše svatá
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Sv. Jana Didaka Cuauhtlatoatzina\nÚmysl: na poděkování za d
+ ar života s prosbou o požehnání a dary Ducha svatého a za zemřelou M
+ arii Kubovou\n\nZdroj: Nezařazené
+URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
 CATEGORIES:Církev
 END:VEVENT
 BEGIN:VEVENT

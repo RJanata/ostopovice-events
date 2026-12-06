@@ -6607,14 +6607,14 @@
    "categories": [
     "deti"
    ],
-   "originalLocation": "",
-   "originalStart": "2026-12-05",
-   "originalEnd": "2026-12-05",
-   "originalAllDay": true,
    "alsoIn": [
     "pripravovane"
    ],
-   "added": "2026-12-01T06:54:14.529Z"
+   "added": "2026-12-01T06:54:14.529Z",
+   "originalLocation": "",
+   "originalStart": "2026-12-05",
+   "originalEnd": "2026-12-05",
+   "originalAllDay": true
   },
   {
    "id": "knihovna-1yrslfp",
@@ -6824,6 +6824,26 @@
     "cirkev"
    ],
    "added": "2026-10-08T08:57:48.000Z"
+  },
+  {
+   "id": "nezarazene-1pjwt4r",
+   "source": "nezarazene",
+   "title": "Mše svatá",
+   "start": "2026-12-09T17:00:00.000Z",
+   "end": "2026-12-09T18:00:00.000Z",
+   "allDay": false,
+   "location": "Kaple Ostopovice",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
+   "description": "Sv. Jana Didaka Cuauhtlatoatzina\nÚmysl: na poděkování za dar života s prosbou o požehnání a dary Ducha svatého a za zemřelou Marii Kubovou",
+   "image": "",
+   "tagCategories": [
+    "cirkev"
+   ],
+   "categories": [
+    "cirkev"
+   ],
+   "feed": "farnost-troubsko",
+   "added": "2026-12-06T13:33:00.136Z"
   },
   {
    "id": "nezarazene-1tzallt",
