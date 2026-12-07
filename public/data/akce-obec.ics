@@ -170,7 +170,7 @@ BEGIN:VEVENT
 UID:obec-3uu75f@ostopovice-events
 DTSTAMP:20261106T172551Z
 DTSTART:20261117T160000Z
-DTEND:20261117T160000Z
+DTEND:20261117T180000Z
 SUMMARY:Oslavy 17. listopadu - lampionový průvod
 DESCRIPTION:17:00 lampionový průvod (Kaple) | 17:30 pietní shromážděn
  í (Pomník padlých) | 18:00 sousedské setkání (Knihovna) | 19:00 proj
@@ -201,6 +201,18 @@ URL:https://www.ostopovice.cz/odpadove-hospodarstvi
 CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT
+UID:obec-ja1cre@ostopovice-events
+DTSTAMP:20261122T214743Z
+DTSTART:20261129T143000Z
+DTEND:20261129T170000Z
+SUMMARY:Rozsvícení vánočního stromu a adventní jarmark
+DESCRIPTION:15:30 Jarmark | 16:30 Vystoupení dětí MŠ/ZŠ | 17:00 slovo 
+ faráře a starosty a rozsvícení stromu\n\nZdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/rozsviceni-vanocniho-stromu-a-a
+ dventni-jarmark
+CATEGORIES:Kultura/Umění,Pro děti,Obec,Církev
+END:VEVENT
+BEGIN:VEVENT
 UID:nezarazene-mcnjny@ostopovice-events
 DTSTAMP:20261012T101029Z
 DTSTART;VALUE=DATE:20261208
@@ -221,6 +233,36 @@ URL:https://www.ostopovice.cz/odpadove-hospodarstvi
 CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT
+UID:obec-1fjtm9h@ostopovice-events
+DTSTAMP:20261202T080024Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Na vánoce dlúhý noce
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/na-vanoce-dluhy-noce
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-1dr94ua@ostopovice-events
+DTSTAMP:20261130T153018Z
+DTSTART:20261216T153000Z
+DTEND:20261216T153000Z
+SUMMARY:Zasedání zastupitelstva obce
+LOCATION:Knihovna
+DESCRIPTION:Zdroj: Nezařazené
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
+UID:obec-5prnis@ostopovice-events
+DTSTAMP:20261207T152643Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Betlémské světlo v Ostopovicích
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/betlemske-svetlo-v-ostopovicich
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
 UID:nezarazene-1pqulka@ostopovice-events
 DTSTAMP:20261012T101029Z
 DTSTART;VALUE=DATE:20261222
@@ -235,6 +277,46 @@ UID:nezarazene-mxxab3@ostopovice-events
 DTSTAMP:20261012T101029Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
+SUMMARY:Svoz komunálního odpadu
+DESCRIPTION:Zdroj: Nezařazené
+URL:https://www.ostopovice.cz/odpadove-hospodarstvi
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-yewcg2@ostopovice-events
+DTSTAMP:20261012T101029Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Svoz pytlového odpadu
+DESCRIPTION:Zdroj: Nezařazené
+URL:https://www.ostopovice.cz/odpadove-hospodarstvi#pytlovy_sber_odpadu
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-18lvp2h@ostopovice-events
+DTSTAMP:20261012T101029Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Svoz komunálního odpadu
+DESCRIPTION:Zdroj: Nezařazené
+URL:https://www.ostopovice.cz/odpadove-hospodarstvi
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-1xxc44r@ostopovice-events
+DTSTAMP:20261012T101029Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Svoz pytlového odpadu
+DESCRIPTION:Zdroj: Nezařazené
+URL:https://www.ostopovice.cz/odpadove-hospodarstvi#pytlovy_sber_odpadu
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-f6vijh@ostopovice-events
+DTSTAMP:20261012T101029Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
 SUMMARY:Svoz komunálního odpadu
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://www.ostopovice.cz/odpadove-hospodarstvi

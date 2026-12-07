@@ -81,22 +81,6 @@
       "editedAt": "2026-11-11T00:32:34.621Z"
     },
     {
-      "id": "xmwbi8vfu2yg",
-      "places": [
-        "svareci-technika-krejcik",
-        "d-studio-fit",
-        "cistirna-peri",
-        "autoservis-suchy",
-        "richtmoto"
-      ],
-      "from": "2026-11-17",
-      "to": "2026-11-17",
-      "hours": [],
-      "note": "",
-      "editedBy": "Radek",
-      "editedAt": "2026-11-11T02:33:40.600Z"
-    },
-    {
       "id": "xmwbdpapbp2u",
       "places": [
         "posta"
@@ -125,6 +109,32 @@
       "editedAt": "2026-11-11T00:27:01.097Z"
     },
     {
+      "id": "xmxao17gp6cx",
+      "places": [
+        "u-volejniku"
+      ],
+      "from": "2026-12-04",
+      "to": "2026-12-04",
+      "hours": [
+        "11:00-14:00"
+      ],
+      "note": "odpoledne uzavřená společnost",
+      "editedBy": "Radek",
+      "editedAt": "2026-12-05T17:07:36.637Z"
+    },
+    {
+      "id": "xmxao1kjciph",
+      "places": [
+        "u-volejniku"
+      ],
+      "from": "2026-12-06",
+      "to": "2026-12-06",
+      "hours": [],
+      "note": "uzavřená společnost",
+      "editedBy": "Radek",
+      "editedAt": "2026-12-05T17:07:53.454Z"
+    },
+    {
       "id": "xmwbg4lb4349",
       "places": [
         "obecni-urad",
@@ -138,22 +148,6 @@
       "note": "",
       "editedBy": "Radek",
       "editedAt": "2026-11-11T01:34:21.372Z"
-    },
-    {
-      "id": "xmwbgmmzfuc6",
-      "places": [
-        "svareci-technika-krejcik",
-        "d-studio-fit",
-        "cistirna-peri",
-        "autoservis-suchy",
-        "richtmoto"
-      ],
-      "from": "2026-12-24",
-      "to": "2026-12-26",
-      "hours": [],
-      "note": "",
-      "editedBy": "Radek",
-      "editedAt": "2026-11-11T01:48:23.460Z"
     }
   ]
 }

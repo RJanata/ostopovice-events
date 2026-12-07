@@ -10,6 +10,31 @@
       "hidden": false,
       "editedBy": "Radek",
       "editedAt": "2026-11-06T18:39:00.000Z"
+    },
+    "sokol|Národní házená: Starší přípravka · TJ Sokol Ostopovice B – TJ Sokol Ostopovice A": {
+      "hidden": true,
+      "editedBy": "Radek",
+      "editedAt": "2026-11-21T14:55:07.047Z"
+    },
+    "sokol|Národní házená: Starší přípravka · TJ Sokol Ostopovice B – 1. NH BRNO": {
+      "hidden": true,
+      "editedBy": "Radek",
+      "editedAt": "2026-11-21T14:55:25.313Z"
+    },
+    "sokol|Národní házená: Starší přípravka · TJ Sokol Ostopovice A – TJ Miroslav": {
+      "hidden": true,
+      "editedBy": "Radek",
+      "editedAt": "2026-11-21T14:55:46.970Z"
+    },
+    "sokol|Národní házená: Starší přípravka · TJ Sokol Ostopovice B – Draken Brno": {
+      "hidden": true,
+      "editedBy": "Radek",
+      "editedAt": "2026-11-21T14:55:52.178Z"
+    },
+    "pripravovane|Mikulášská nadílka": {
+      "location": "U Kaple",
+      "editedBy": "Radek",
+      "editedAt": "2026-11-30T12:47:50.473Z"
     }
   },
   "events": {
@@ -174,10 +199,10 @@
       ],
       "note": "17:00 lampionový průvod (Kaple) | 17:30 pietní shromáždění (Pomník padlých) | 18:00 sousedské setkání (Knihovna) | 19:00 projekce dokumentu (Knihovna) | 4.-20.11. výstava (Stodola školy)",
       "start": "2026-11-17T16:00:00.000Z",
-      "end": "2026-11-17T16:00:00.000Z",
+      "end": "2026-11-17T18:00:00.000Z",
       "allDay": false,
       "editedBy": "Radek",
-      "editedAt": "2026-11-08T20:00:44.660Z"
+      "editedAt": "2026-11-17T21:57:33.489Z"
     },
     "obec-18d4zls": {
       "hidden": true,
@@ -247,9 +272,9 @@
       "editedAt": "2026-11-16T03:10:36.027Z"
     },
     "pripravovane-7nr8c": {
-      "title": "Adventní jarmark a rozsvícení vánočního stromečku",
+      "hidden": true,
       "editedBy": "Radek",
-      "editedAt": "2026-11-16T03:12:58.158Z"
+      "editedAt": "2026-11-23T11:52:54.182Z"
     },
     "seniori-1vg2pxf": {
       "categories": [
@@ -272,6 +297,109 @@
       "hidden": true,
       "editedBy": "Radek",
       "editedAt": "2026-11-16T15:00:21.766Z"
+    },
+    "sokol-1y2z6pk": {
+      "hidden": true,
+      "editedBy": "Radek",
+      "editedAt": "2026-11-21T14:55:29.613Z"
+    },
+    "sokol-1go3ni": {
+      "hidden": true,
+      "editedBy": "Radek",
+      "editedAt": "2026-11-21T14:55:42.324Z"
+    },
+    "sokol-16lcgk": {
+      "hidden": true,
+      "editedBy": "Radek",
+      "editedAt": "2026-11-21T14:55:56.526Z"
+    },
+    "sokol-wwa4rc": {
+      "hidden": true,
+      "editedBy": "Radek",
+      "editedAt": "2026-11-21T14:56:00.898Z"
+    },
+    "obec-ja1cre": {
+      "categories": [
+        "kultura",
+        "deti",
+        "obec",
+        "cirkev"
+      ],
+      "note": "15:30 Jarmark | 16:30 Vystoupení dětí MŠ/ZŠ | 17:00 slovo faráře a starosty a rozsvícení stromu",
+      "start": "2026-11-29T14:30:00.000Z",
+      "end": "2026-11-29T17:00:00.000Z",
+      "allDay": false,
+      "editedBy": "Radek",
+      "editedAt": "2026-12-05T18:03:59.554Z"
+    },
+    "pripravovane-14ym9v0": {
+      "hidden": true,
+      "editedBy": "Radek",
+      "editedAt": "2026-11-23T11:55:16.509Z"
+    },
+    "obec-rp57wb": {
+      "title": "Vánoce s Karlem: Fashion Strings a Karel Hegner",
+      "location": "Knihovna",
+      "categories": [
+        "kultura"
+      ],
+      "note": "Vstupenky k dispozici na GOOUT (https://goout.net/cs/vanoce-s-karlem/szswnpy).",
+      "start": "2026-12-11T16:00:00.000Z",
+      "end": "2026-12-11T16:00:00.000Z",
+      "allDay": false,
+      "editedBy": "Radek",
+      "editedAt": "2026-11-23T11:59:42.373Z"
+    },
+    "obec-1n8squd": {
+      "hidden": true,
+      "editedBy": "Radek",
+      "editedAt": "2026-11-23T13:46:49.254Z"
+    },
+    "obec-1ou2a3b": {
+      "hidden": true,
+      "editedBy": "Radek",
+      "editedAt": "2026-11-23T13:47:11.764Z"
+    },
+    "skola-w89hn0": {
+      "categories": [
+        "kultura",
+        "deti"
+      ],
+      "start": "2026-12-22T10:15:00.000Z",
+      "end": "2026-12-22T10:15:00.000Z",
+      "allDay": false,
+      "editedBy": "Radek",
+      "editedAt": "2026-11-30T23:19:11.733Z"
+    },
+    "obec-3ncbk5": {
+      "location": "U Kaple",
+      "start": "2026-12-05T16:00:00.000Z",
+      "end": "2026-12-05T16:00:00.000Z",
+      "allDay": false,
+      "editedBy": "Radek",
+      "editedAt": "2026-12-05T17:57:39.543Z"
+    },
+    "pripravovane-vdnv5i": {
+      "start": "2026-12-24T09:00:00.000Z",
+      "end": "2026-12-24T10:30:00.000Z",
+      "allDay": false,
+      "editedBy": "Radek",
+      "editedAt": "2026-12-05T17:59:34.893Z"
+    },
+    "pripravovane-1jk17de": {
+      "start": "2026-12-26T14:00:00.000Z",
+      "end": "2026-12-26T17:00:00.000Z",
+      "allDay": false,
+      "editedBy": "Radek",
+      "editedAt": "2026-12-05T18:11:21.060Z"
+    },
+    "pripravovane-1w5yr9q": {
+      "note": "sraz u Sokolovny",
+      "start": "2027-01-01T09:00:00.000Z",
+      "end": "2027-01-01T09:00:00.000Z",
+      "allDay": false,
+      "editedBy": "Radek",
+      "editedAt": "2026-12-05T18:11:35.907Z"
     }
   }
 }

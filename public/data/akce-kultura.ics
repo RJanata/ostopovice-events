@@ -8,64 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:knihovna-1cms3ic@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20260920T170000Z
-DTEND:20260920T180000Z
-SUMMARY:Listování: Legenda Z+H
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:LiStOVáNí vyjímá z pestrobarevné žánrové palety jednu v
- ýjimku – cestopis. Navíc\, jeho autory jsou opravdové legendy\, Miros
- lav Zikmund a Jiří Hanzelka. Popasovat se s knihami\, které více než 
- po padesáti letech upravil Miroslav Zikmund\, je opravdová výzva.\n\nZd
- roj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
- istovani-legenda-z-h
-CATEGORIES:Kultura/Umění
-END:VEVENT
-BEGIN:VEVENT
-UID:seniori-qedjwj@ostopovice-events
-DTSTAMP:20261008T014605Z
-DTSTART;VALUE=DATE:20260924
-DTEND;VALUE=DATE:20260925
-SUMMARY:Poznávací procházka Brnem
-DESCRIPTION:Náplavkou Od Ronda k Anthroposu\n\nZdroj: Klub seniorů
-URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
-CATEGORIES:Senioři,Kultura/Umění,Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-1nuh5w8@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20261003T160000Z
-DTEND:20261003T173000Z
-SUMMARY:Film a architektura 2026 / The Silo and Us
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Obří opuštěné betonové silo již řadu let hyzdí panoram
- a malého poklidného přímořského městečka na jihu Dánska. Když u
- ž to vypadá\, že město budovu jednou provždy srovná se zemí\, objev
- í se skupina umělců a podnikatelů v kultuře\, jejichž cílem je pře
- měnit tento trn v oku řady místních obyvatel (...)\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/f
- ilm-a-architektura-2026-the-silo-and-us
-CATEGORIES:Kultura/Umění
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-1uv165i@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20261005T160000Z
-DTEND:20261005T173000Z
-SUMMARY:Divadlo Feste: Osmdesátdevět aneb trenažér jedné revoluce
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Projekt Osmdesátdevět je nejdéle reprízovanou událostí Di
- vadla Feste. Vznikl již v roce 2008\, tedy dva roky po vzniku divadla. Od
-  té doby prošel vývojem podobně\, jako samotné Divadlo Feste\, aby dr
- amaturgicky reflektoval aktuální přístupy k dokumentárnímu divadlu\,
-  a dá se tedy označit za (...)\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/d
- ivadlo-feste-osmdesatdevet-aneb-trenazer-jedne-revoluce
-CATEGORIES:Kultura/Umění
-END:VEVENT
-BEGIN:VEVENT
 UID:obec-c0pv8v@ostopovice-events
 DTSTAMP:20261007T224336Z
 DTSTART;VALUE=DATE:20261010
@@ -219,7 +161,7 @@ BEGIN:VEVENT
 UID:obec-3uu75f@ostopovice-events
 DTSTAMP:20261106T172551Z
 DTSTART:20261117T160000Z
-DTEND:20261117T160000Z
+DTEND:20261117T180000Z
 SUMMARY:Oslavy 17. listopadu - lampionový průvod
 DESCRIPTION:17:00 lampionový průvod (Kaple) | 17:30 pietní shromážděn
  í (Pomník padlých) | 18:00 sousedské setkání (Knihovna) | 19:00 proj
@@ -279,14 +221,16 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/j
 CATEGORIES:Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
-UID:pripravovane-7nr8c@ostopovice-events
-DTSTAMP:20261008T001317Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Adventní jarmark a rozsvícení vánočního stromečku
-LOCATION:U Kaple
-DESCRIPTION:Zdroj: Připravované akce
-CATEGORIES:Kultura/Umění,Pro děti
+UID:obec-ja1cre@ostopovice-events
+DTSTAMP:20261122T214743Z
+DTSTART:20261129T143000Z
+DTEND:20261129T170000Z
+SUMMARY:Rozsvícení vánočního stromu a adventní jarmark
+DESCRIPTION:15:30 Jarmark | 16:30 Vystoupení dětí MŠ/ZŠ | 17:00 slovo 
+ faráře a starosty a rozsvícení stromu\n\nZdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/rozsviceni-vanocniho-stromu-a-a
+ dventni-jarmark
+CATEGORIES:Kultura/Umění,Pro děti,Obec,Církev
 END:VEVENT
 BEGIN:VEVENT
 UID:skola-ulrkua@ostopovice-events
@@ -297,7 +241,7 @@ SUMMARY:Vystoupení dětí: Adventní jarmark a rozsvícení vánočního s
  tromu
 LOCATION:U Kaple
 DESCRIPTION:Zdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
 CATEGORIES:Pro děti,Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
@@ -342,19 +286,23 @@ LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
 DESCRIPTION:Vánoční koncert opřený o ojedinělý výběr nejkrásněj
  ších a současně méně známých českých\, moravských a slezských 
  koled v originálních aranžích zazpívá Eva Kratochvílová a účastn
- íci dílny Zpívárium.\n\nZdroj: Knihovna
+ íci dílny Zpívárium\, na cimbál je doprovodí Barbora Jagošová.\n\n
+ Zdroj: Knihovna
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/z
  pivarium-koledy-adventni-koncert
 CATEGORIES:Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
-UID:pripravovane-14ym9v0@ostopovice-events
-DTSTAMP:20261008T142643Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Vánoce s Karlem: Fashion Strings & Karel Hegner
-LOCATION:Knihovna Ostopovice
-DESCRIPTION:Zdroj: Připravované akce
+UID:obec-rp57wb@ostopovice-events
+DTSTAMP:20261123T115140Z
+DTSTART:20261211T160000Z
+DTEND:20261211T160000Z
+SUMMARY:Vánoce s Karlem: Fashion Strings a Karel Hegner
+LOCATION:Knihovna
+DESCRIPTION:Vstupenky k dispozici na GOOUT (https://goout.net/cs/vanoce-s-k
+ arlem/szswnpy).\n\nZdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/vanoce-s-karlem-fashion-strings
+ -a-karel-hegner
 CATEGORIES:Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
@@ -372,7 +320,7 @@ UID:knihovna-8ulhgu@ostopovice-events
 DTSTAMP:20261107T110525Z
 DTSTART:20261215T170000Z
 DTEND:20261215T183000Z
-SUMMARY:Vánoce známé neznámé / přednáška
+SUMMARY:Vánoce známé\, neznámé / přednáška
 LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
 DESCRIPTION:Označení Vánoce se často používá pro širší čas zahrn
  ující dobu adventu\, vánočních svátků i následujícího období a
@@ -382,6 +330,19 @@ DESCRIPTION:Označení Vánoce se často používá pro širší čas zahrn
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/v
  anoce-zname-nezname-prednaska
 CATEGORIES:Kultura/Umění,Vzdělávání
+END:VEVENT
+BEGIN:VEVENT
+UID:skola-1ut5jg@ostopovice-events
+DTSTAMP:20261202T080024Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Přišli jsme k vám na koledu
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:4. a 5. ročník\nNávštěva ostopovických seniorů.\n\nZdroj
+ : Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Pro děti,Kultura/Umění,Senioři
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-fb3yam@ostopovice-events
@@ -399,10 +360,48 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/t
 CATEGORIES:Kultura/Umění,Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:skola-tictsv@ostopovice-events
+DTSTAMP:20261202T080024Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Oslava slunovratu
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:2. ročník\nZačátek po divadelním představení\, s možnos
+ tí přespání ve škole.\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Pro děti,Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
+UID:skola-1xqjplu@ostopovice-events
+DTSTAMP:20261202T080024Z
+DTSTART:20261221T160000Z
+DTEND:20261221T160000Z
+SUMMARY:O dvanácti měsíčkách
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:Vystoupení OKD pro rodiče i děti\, od 17:00\,\n(délka před
+ stavení cca 30 minut).\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Pro děti,Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
+UID:skola-w89hn0@ostopovice-events
+DTSTAMP:20261130T153018Z
+DTSTART:20261222T101500Z
+DTEND:20261222T101500Z
+SUMMARY:Společné setkání ve stodole
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:Krátký společný program od 11.15.\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Kultura/Umění,Pro děti
+END:VEVENT
+BEGIN:VEVENT
 UID:pripravovane-1jk17de@ostopovice-events
 DTSTAMP:20261116T030036Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+DTSTART:20261226T140000Z
+DTEND:20261226T170000Z
 SUMMARY:Výstava ostopovického betlému
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Připravované akce
@@ -420,6 +419,22 @@ DESCRIPTION:Workshop zaměřený na kreativní psaní se spisovatelkou Mark
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
  isu-kreslim-zaznamy-kazdodennosti-denikovy-workshop
 CATEGORIES:Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-fl14kx@ostopovice-events
+DTSTAMP:20261203T123817Z
+DTSTART:20270126T170000Z
+DTEND:20270126T183000Z
+SUMMARY:Josef Koudelka v denících / přednáška
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Tomáš Pospěch\, kurátor Uměleckoprůmyslového musea v Pra
+ ze\, který se stará o sbírku Josefa Koudelky\, a editor knihy Josef Kou
+ delka: Deníky bude vyprávět o okolnostech vzniku knih\, o spolupráci s
+  Josefem Koudelkou na dalších projektech i o společném cestování Jos
+ efa Koudelky s Jaroslavem Pulicarem.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/j
+ osef-koudelka-v-denicich-prednaska
+CATEGORIES:Kultura/Umění,Vzdělávání
 END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-151pfly@ostopovice-events
@@ -583,5 +598,15 @@ SUMMARY:Adventní jarmark a rozsvícení vánočního stromečku
 LOCATION:U Kaple
 DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Pro děti,Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
+UID:pripravovane-eqtgwy@ostopovice-events
+DTSTAMP:20261121T124108Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Výstava ostopovického betlému
+LOCATION:Kaple sv. Jana Křtitele
+DESCRIPTION:Zdroj: Připravované akce
+CATEGORIES:Pro děti,Církev,Kultura/Umění
 END:VEVENT
 END:VCALENDAR

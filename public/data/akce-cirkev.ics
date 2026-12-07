@@ -8,22 +8,11 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:nezarazene-ubr66k@ostopovice-events
-DTSTAMP:20261008T085748Z
-DTSTART:20261007T160000Z
-DTEND:20261007T170000Z
-SUMMARY:Bohoslužba: Mše svatá
-LOCATION:Kaple sv. Jana Křtitele
-DESCRIPTION:Zdroj: Nezařazené
-URL:https://farnost.troubsko.cz/
-CATEGORIES:Církev
-END:VEVENT
-BEGIN:VEVENT
 UID:nezarazene-a7wk58@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261014T160000Z
 DTEND:20261014T170000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
@@ -46,7 +35,7 @@ UID:nezarazene-1jf6wtg@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261021T160000Z
 DTEND:20261021T170000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
@@ -70,7 +59,7 @@ UID:nezarazene-lne1qq@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261028T170000Z
 DTEND:20261028T180000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
@@ -81,7 +70,7 @@ UID:nezarazene-1j4sg4t@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261104T170000Z
 DTEND:20261104T180000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
@@ -133,7 +122,7 @@ UID:nezarazene-tdf4vb@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261111T170000Z
 DTEND:20261111T180000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
@@ -156,7 +145,7 @@ UID:nezarazene-1ukocgo@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261118T170000Z
 DTEND:20261118T180000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
@@ -179,10 +168,72 @@ UID:nezarazene-1lcdi2k@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261125T170000Z
 DTEND:20261125T180000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
+CATEGORIES:Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-4suete@ostopovice-events
+DTSTAMP:20261122T214743Z
+DTSTART:20261125T170000Z
+DTEND:20261125T180000Z
+SUMMARY:Mše svatá
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Sv. Kateřiny Alexandrijské\, panny a mučednice\nÚmysl: za J
+ osefa a Františku Pernických\, děti\, rodiče Burianovy\, syna Zdeňka 
+ a vnuka\n\nZdroj: Nezařazené
+URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
+CATEGORIES:Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:obec-ja1cre@ostopovice-events
+DTSTAMP:20261122T214743Z
+DTSTART:20261129T143000Z
+DTEND:20261129T170000Z
+SUMMARY:Rozsvícení vánočního stromu a adventní jarmark
+DESCRIPTION:15:30 Jarmark | 16:30 Vystoupení dětí MŠ/ZŠ | 17:00 slovo 
+ faráře a starosty a rozsvícení stromu\n\nZdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/rozsviceni-vanocniho-stromu-a-a
+ dventni-jarmark
+CATEGORIES:Kultura/Umění,Pro děti,Obec,Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-stid38@ostopovice-events
+DTSTAMP:20261129T224125Z
+DTSTART:20261130T170000Z
+DTEND:20261130T180000Z
+SUMMARY:Mše svatá
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Svátek sv. Ondřeje\, apoštola\nÚmysl: Mše svatá – slou
+ ží P. Jiří Kuba\n\nZdroj: Nezařazené
+URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
+CATEGORIES:Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-1wrxij5@ostopovice-events
+DTSTAMP:20261129T224125Z
+DTSTART:20261201T060000Z
+DTEND:20261201T070000Z
+SUMMARY:Mše svatá
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Sv. Edmunda Kampiána\, kněze a mučedníka\nÚmysl: Mše svat
+ á – slouží P. Jiří Kuba\n\nZdroj: Nezařazené
+URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
+CATEGORIES:Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-dqsu6b@ostopovice-events
+DTSTAMP:20261129T224125Z
+DTSTART:20261201T170000Z
+DTEND:20261201T180000Z
+SUMMARY:Mše svatá
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Sv. Edmunda Kampiána\, kněze a mučedníka\nÚmysl: za rodič
+ e Holomkovy\, Hodinkovy\, syny Pavla a Antonína\, vnuka Martina a dvě sn
+ achy\n\nZdroj: Nezařazené
+URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
 CATEGORIES:Církev
 END:VEVENT
 BEGIN:VEVENT
@@ -190,10 +241,22 @@ UID:nezarazene-t6lsf0@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261202T170000Z
 DTEND:20261202T180000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
+CATEGORIES:Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-1na6x9q@ostopovice-events
+DTSTAMP:20261129T224125Z
+DTSTART:20261202T170000Z
+DTEND:20261202T180000Z
+SUMMARY:Mše svatá
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Úmysl: za Amálii a Františka Motlíčkovy\n\nZdroj: Nezařaz
+ ené
+URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
 CATEGORIES:Církev
 END:VEVENT
 BEGIN:VEVENT
@@ -201,10 +264,23 @@ UID:nezarazene-1fepbq5@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261209T170000Z
 DTEND:20261209T180000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
+CATEGORIES:Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-1pjwt4r@ostopovice-events
+DTSTAMP:20261206T133300Z
+DTSTART:20261209T170000Z
+DTEND:20261209T180000Z
+SUMMARY:Mše svatá
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Sv. Jana Didaka Cuauhtlatoatzina\nÚmysl: na poděkování za d
+ ar života s prosbou o požehnání a dary Ducha svatého a za zemřelou M
+ arii Kubovou\n\nZdroj: Nezařazené
+URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
 CATEGORIES:Církev
 END:VEVENT
 BEGIN:VEVENT
@@ -212,7 +288,7 @@ UID:nezarazene-y8rz9p@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261216T170000Z
 DTEND:20261216T180000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
@@ -223,7 +299,7 @@ UID:nezarazene-18rc5up@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261223T170000Z
 DTEND:20261223T180000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
@@ -232,8 +308,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-vdnv5i@ostopovice-events
 DTSTAMP:20261008T142643Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
+DTSTART:20261224T090000Z
+DTEND:20261224T103000Z
 SUMMARY:Betlémské světlo
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Připravované akce
@@ -242,8 +318,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-1jk17de@ostopovice-events
 DTSTAMP:20261116T030036Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+DTSTART:20261226T140000Z
+DTEND:20261226T170000Z
 SUMMARY:Výstava ostopovického betlému
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Připravované akce
@@ -254,7 +330,7 @@ UID:nezarazene-13no6kx@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261230T170000Z
 DTEND:20261230T180000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
@@ -268,5 +344,25 @@ DTEND;VALUE=DATE:20270110
 SUMMARY:Tříkrálová sbírka
 DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Pro děti,Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:pripravovane-zjaazp@ostopovice-events
+DTSTAMP:20261119T131230Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Betlémské světlo
+LOCATION:Kaple sv. Jana Křtitele
+DESCRIPTION:Zdroj: Připravované akce
+CATEGORIES:Pro děti,Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:pripravovane-eqtgwy@ostopovice-events
+DTSTAMP:20261121T124108Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Výstava ostopovického betlému
+LOCATION:Kaple sv. Jana Křtitele
+DESCRIPTION:Zdroj: Připravované akce
+CATEGORIES:Pro děti,Církev,Kultura/Umění
 END:VEVENT
 END:VCALENDAR

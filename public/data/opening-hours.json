@@ -21,30 +21,6 @@
  ],
  "important": [
   {
-   "day": "2026-11-10",
-   "time": "",
-   "title": "Svoz pytlového odpadu",
-   "icon": "moneybag"
-  },
-  {
-   "day": "2026-11-11",
-   "time": "",
-   "title": "Svoz komunálního odpadu",
-   "icon": "trash"
-  },
-  {
-   "day": "2026-11-24",
-   "time": "",
-   "title": "Svoz pytlového odpadu",
-   "icon": "moneybag"
-  },
-  {
-   "day": "2026-11-25",
-   "time": "",
-   "title": "Svoz komunálního odpadu",
-   "icon": "trash"
-  },
-  {
    "day": "2026-12-08",
    "time": "",
    "title": "Svoz pytlového odpadu",
@@ -64,6 +40,30 @@
   },
   {
    "day": "2026-12-23",
+   "time": "",
+   "title": "Svoz komunálního odpadu",
+   "icon": "trash"
+  },
+  {
+   "day": "2027-01-05",
+   "time": "",
+   "title": "Svoz pytlového odpadu",
+   "icon": "moneybag"
+  },
+  {
+   "day": "2027-01-06",
+   "time": "",
+   "title": "Svoz komunálního odpadu",
+   "icon": "trash"
+  },
+  {
+   "day": "2027-01-19",
+   "time": "",
+   "title": "Svoz pytlového odpadu",
+   "icon": "moneybag"
+  },
+  {
+   "day": "2027-01-20",
    "time": "",
    "title": "Svoz komunálního odpadu",
    "icon": "trash"
@@ -121,66 +121,6 @@
    },
    "events": [
     {
-     "day": "2026-11-10",
-     "time": "16:00",
-     "title": "Beseda, setkání a oslava jubilejí seniorů"
-    },
-    {
-     "day": "2026-11-11",
-     "time": "8:30",
-     "title": "Lit jóga"
-    },
-    {
-     "day": "2026-11-12",
-     "time": "15:00",
-     "title": "Knihovna dětem"
-    },
-    {
-     "day": "2026-11-14",
-     "time": "10:00",
-     "title": "Terapeutická jóga s Klárou / workshop"
-    },
-    {
-     "day": "2026-11-17",
-     "time": "19:00",
-     "title": "Charta 77: Souhlasím s Prohlášením / Měsíc Příběhů bezpráví"
-    },
-    {
-     "day": "2026-11-21",
-     "time": "18:00",
-     "title": "Radost je biologická nutnost"
-    },
-    {
-     "day": "2026-11-23",
-     "time": "19:00",
-     "title": "Pilates & zdravá záda"
-    },
-    {
-     "day": "2026-11-24",
-     "time": "10:00",
-     "title": "Chytře internetem / workshop pro seniory"
-    },
-    {
-     "day": "2026-11-24",
-     "time": "18:00",
-     "title": "Jaká veřejnoprávní média chceme mít? / debata"
-    },
-    {
-     "day": "2026-11-26",
-     "time": "15:00",
-     "title": "Knihovna dětem"
-    },
-    {
-     "day": "2026-11-26",
-     "time": "18:00",
-     "title": "Tajemství brněnského podzemí: Jakubské náměstí a Kostnice u sv. Jakuba II."
-    },
-    {
-     "day": "2026-11-28",
-     "time": "14:00",
-     "title": "Den pro dětskou knihu 2026"
-    },
-    {
      "day": "2026-11-30",
      "time": "19:00",
      "title": "Pilates & zdravá záda"
@@ -231,11 +171,6 @@
      "title": "Knihovna dětem"
     },
     {
-     "day": "2026-12-11",
-     "time": "",
-     "title": "Vánoce s Karlem: Fashion Strings & Karel Hegner"
-    },
-    {
      "day": "2026-12-14",
      "time": "19:00",
      "title": "Pilates & zdravá záda"
@@ -243,7 +178,7 @@
     {
      "day": "2026-12-15",
      "time": "18:00",
-     "title": "Vánoce známé neznámé / přednáška"
+     "title": "Vánoce známé, neznámé / přednáška"
     },
     {
      "day": "2026-12-17",
@@ -296,12 +231,27 @@
      "title": "Lit jóga"
     },
     {
+     "day": "2027-01-26",
+     "time": "18:00",
+     "title": "Josef Koudelka v denících / přednáška"
+    },
+    {
      "day": "2027-01-27",
      "time": "8:30",
      "title": "Lit jóga"
     },
     {
      "day": "2027-02-03",
+     "time": "18:00",
+     "title": "Výborová schůze"
+    },
+    {
+     "day": "2027-03-04",
+     "time": "18:00",
+     "title": "Tajemství brněnského podzemí: Jakubské náměstí a Kostnice u sv. Jakuba III."
+    },
+    {
+     "day": "2027-03-19",
      "time": "18:00",
      "title": "Výborová schůze"
     }
@@ -454,14 +404,14 @@
    },
    "events": [
     {
-     "day": "2026-11-11",
-     "time": "16:00",
-     "title": "Martinské dostaveníčko"
-    },
-    {
      "day": "2026-12-05",
      "time": "16:00",
      "title": "Mikulášské posezení"
+    },
+    {
+     "day": "2027-03-19",
+     "time": "16:00",
+     "title": "Oslava jara"
     }
    ]
   },
@@ -619,107 +569,31 @@
    },
    "social": {
     "facebook": "https://www.facebook.com/vechtrovna.official"
-   },
-   "events": [
-    {
-     "day": "2026-11-13",
-     "time": "19:00",
-     "title": "Vechtrovna: Hudební večer – BG JAM, D.U.H.A Band"
-    }
-   ]
+   }
   }
  ],
  "exceptions": [
   {
-   "id": "xmwc22lmkxrj",
+   "id": "xmxao17gp6cx",
    "places": [
-    "posta"
+    "u-volejniku"
    ],
-   "from": "2026-11-11",
-   "to": "2026-11-11",
+   "from": "2026-12-04",
+   "to": "2026-12-04",
    "hours": [
-    "09:00-12:00",
-    "14:00-18:00"
+    "11:00-14:00"
    ],
-   "note": ""
+   "note": "odpoledne uzavřená společnost"
   },
   {
-   "id": "xmwdc5dkqscx",
+   "id": "xmxao1kjciph",
    "places": [
-    "vinoteka-pavel"
+    "u-volejniku"
    ],
-   "from": "2026-11-11",
-   "to": "2026-11-14",
-   "hours": [
-    "16:00-18:00"
-   ],
-   "note": "nemoc"
-  },
-  {
-   "id": "xmwbffajx1te",
-   "places": [
-    "vechtrovna"
-   ],
-   "from": "2026-11-14",
-   "to": "2026-11-14",
+   "from": "2026-12-06",
+   "to": "2026-12-06",
    "hours": [],
-   "note": "soukromá akce"
-  },
-  {
-   "id": "xmwbdos5t07i",
-   "places": [
-    "posta"
-   ],
-   "from": "2026-11-16",
-   "to": "2026-11-16",
-   "hours": [
-    "12:00-15:00"
-   ],
-   "note": ""
-  },
-  {
-   "id": "xmwbdq8iakjh",
-   "places": [
-    "posta"
-   ],
-   "from": "2026-11-17",
-   "to": "2026-11-17",
-   "hours": [],
-   "note": ""
-  },
-  {
-   "id": "xmwbdx56xjwr",
-   "places": [
-    "obecni-urad"
-   ],
-   "from": "2026-11-17",
-   "to": "2026-11-17",
-   "hours": [],
-   "note": ""
-  },
-  {
-   "id": "xmwbdpapbp2u",
-   "places": [
-    "posta"
-   ],
-   "from": "2026-11-18",
-   "to": "2026-11-18",
-   "hours": [
-    "12:00-15:00"
-   ],
-   "note": ""
-  },
-  {
-   "id": "xmwbdpznsc1s",
-   "places": [
-    "posta"
-   ],
-   "from": "2026-11-19",
-   "to": "2026-11-20",
-   "hours": [
-    "09:00-12:00"
-   ],
-   "note": ""
+   "note": "uzavřená společnost"
   },
   {
    "id": "xmwbg4lb4349",
@@ -736,9 +610,6 @@
   }
  ],
  "holidays": {
-  "2026-11-17": [
-   "Den boje za svobodu a demokracii"
-  ],
   "2026-12-24": [
    "Štědrý den"
   ],
@@ -749,8 +620,8 @@
    "2. svátek vánoční"
   ],
   "2027-01-01": [
-   "Den obnovy samostatného českého státu",
-   "Nový rok"
+   "Nový rok",
+   "Den obnovy samostatného českého státu"
   ],
   "2027-03-26": [
    "Velký pátek"

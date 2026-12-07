@@ -8,78 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:knihovna-18abbrb@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20260921T140000Z
-DTEND:20260921T153000Z
-SUMMARY:Zpívárium / hlasový workshop
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Účastníci workshopu s Evou Kratochvílovou se dotknou zákla
- dů pěvecké techniky\, cesty k autentickému hlasovému projevu a improv
- izace. Zpívárium je prostor pro lidi. Jeden z nejcennějších darů\, 
- které můžeme sami sobě a svým dětem dát\, je společně a beze stra
- chu hrát\, zpívat a tancovat.\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/z
- pivarium-hlasovy-workshop-4
-CATEGORIES:Pro děti
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-wwawfq@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20260924T130000Z
-DTEND:20260924T150000Z
-SUMMARY:Knihovna dětem
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
- ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
- jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
- knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
- st.\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
- nihovna-detem-2026-09-24-15-00
-CATEGORIES:Pro děti
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-9ylsch@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20261001T130000Z
-DTEND:20261001T150000Z
-SUMMARY:Knihovna dětem
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
- ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
- jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
- knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
- st.\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
- nihovna-detem-2026-10-01-15-00
-CATEGORIES:Pro děti
-END:VEVENT
-BEGIN:VEVENT
-UID:sokol-yb369y@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20261003T070000Z
-DTEND:20261003T081500Z
-SUMMARY:Národní házená: Přípravky · turnaj
-LOCATION:TJ Sokol Ostopovice\, Osvobození 17/4\, Ostopovice
-DESCRIPTION:Zdroj: TJ Sokol
-URL:https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice
-CATEGORIES:Sport/Pohyb,Pro děti
-END:VEVENT
-BEGIN:VEVENT
-UID:skola-j0wy1x@ostopovice-events
-DTSTAMP:20261012T204902Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-SUMMARY:Dožínky ve stodole
-LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
-  Ostopovice
-DESCRIPTION:všechny třídy MŠ a ZŠ\nDopolední tématická výuka ve st
- odole.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
-CATEGORIES:Pro děti
-END:VEVENT
-BEGIN:VEVENT
 UID:knihovna-nmnfay@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20261008T130000Z
@@ -264,14 +192,14 @@ DESCRIPTION:Srdečně Vás zveme na charitativní polévku ve stodole! Naš
  ineste si s sebou prosím vlastní oblíbený hrnek a lžičku — ušetř
  íte nám práci a z Všeho vlastního hrníčku Vám bude chutnat lépe.\
  n\n2. ročník\nŠtědrost a laskavost v jednom hrnku.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
 CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
 UID:obec-3uu75f@ostopovice-events
 DTSTAMP:20261106T172551Z
 DTSTART:20261117T160000Z
-DTEND:20261117T160000Z
+DTEND:20261117T180000Z
 SUMMARY:Oslavy 17. listopadu - lampionový průvod
 DESCRIPTION:17:00 lampionový průvod (Kaple) | 17:30 pietní shromážděn
  í (Pomník padlých) | 18:00 sousedské setkání (Knihovna) | 19:00 proj
@@ -291,7 +219,7 @@ LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
   Ostopovice
 DESCRIPTION:Dílna\, 18.00 až 20.00\, školní jídlena\, pro přihlášen
  é.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
 CATEGORIES:Vzdělávání,Tvoření,Pro děti
 END:VEVENT
 BEGIN:VEVENT
@@ -326,14 +254,16 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/d
 CATEGORIES:Vzdělávání,Tvoření,Pro děti
 END:VEVENT
 BEGIN:VEVENT
-UID:pripravovane-7nr8c@ostopovice-events
-DTSTAMP:20261008T001317Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Adventní jarmark a rozsvícení vánočního stromečku
-LOCATION:U Kaple
-DESCRIPTION:Zdroj: Připravované akce
-CATEGORIES:Kultura/Umění,Pro děti
+UID:obec-ja1cre@ostopovice-events
+DTSTAMP:20261122T214743Z
+DTSTART:20261129T143000Z
+DTEND:20261129T170000Z
+SUMMARY:Rozsvícení vánočního stromu a adventní jarmark
+DESCRIPTION:15:30 Jarmark | 16:30 Vystoupení dětí MŠ/ZŠ | 17:00 slovo 
+ faráře a starosty a rozsvícení stromu\n\nZdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/rozsviceni-vanocniho-stromu-a-a
+ dventni-jarmark
+CATEGORIES:Kultura/Umění,Pro děti,Obec,Církev
 END:VEVENT
 BEGIN:VEVENT
 UID:skola-ulrkua@ostopovice-events
@@ -344,7 +274,7 @@ SUMMARY:Vystoupení dětí: Adventní jarmark a rozsvícení vánočního s
  tromu
 LOCATION:U Kaple
 DESCRIPTION:Zdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
 CATEGORIES:Pro děti,Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
@@ -373,13 +303,14 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
 CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
-UID:pripravovane-1tyoqhk@ostopovice-events
-DTSTAMP:20261008T002925Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+UID:obec-3ncbk5@ostopovice-events
+DTSTAMP:20261201T065414Z
+DTSTART:20261205T160000Z
+DTEND:20261205T160000Z
 SUMMARY:Mikulášská nadílka
-LOCATION:park na Osvobození
-DESCRIPTION:Zdroj: Připravované akce
+LOCATION:U Kaple
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/mikulasska-nadilka_26
 CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
@@ -400,13 +331,15 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/e
 CATEGORIES:Vzdělávání,Pro děti
 END:VEVENT
 BEGIN:VEVENT
-UID:nezarazene-k56p4y@ostopovice-events
-DTSTAMP:20261112T100031Z
+UID:skola-1fio1r5@ostopovice-events
+DTSTAMP:20261130T153018Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Den otevřených dveří ve škole
-LOCATION:ZŠ/MŠ Ostopovice
-DESCRIPTION:Zdroj: Nezařazené
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:Zdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
 CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
@@ -424,6 +357,19 @@ DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
  nihovna-detem-2026-12-10-15-00
 CATEGORIES:Pro děti
+END:VEVENT
+BEGIN:VEVENT
+UID:skola-1f02ck1@ostopovice-events
+DTSTAMP:20261130T153018Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Z 0 na 100
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:4. a 5. ročník + další zájemci\nBeseda s absolventem škol
+ y\,\nDaniel Tureček – český motocyklový závodník.\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Pro děti,Vzdělávání,Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-poaoty@ostopovice-events
@@ -452,10 +398,61 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
 CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
+UID:skola-1ut5jg@ostopovice-events
+DTSTAMP:20261202T080024Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Přišli jsme k vám na koledu
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:4. a 5. ročník\nNávštěva ostopovických seniorů.\n\nZdroj
+ : Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Pro děti,Kultura/Umění,Senioři
+END:VEVENT
+BEGIN:VEVENT
+UID:skola-tictsv@ostopovice-events
+DTSTAMP:20261202T080024Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Oslava slunovratu
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:2. ročník\nZačátek po divadelním představení\, s možnos
+ tí přespání ve škole.\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Pro děti,Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
+UID:skola-1xqjplu@ostopovice-events
+DTSTAMP:20261202T080024Z
+DTSTART:20261221T160000Z
+DTEND:20261221T160000Z
+SUMMARY:O dvanácti měsíčkách
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:Vystoupení OKD pro rodiče i děti\, od 17:00\,\n(délka před
+ stavení cca 30 minut).\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Pro děti,Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
+UID:skola-w89hn0@ostopovice-events
+DTSTAMP:20261130T153018Z
+DTSTART:20261222T101500Z
+DTEND:20261222T101500Z
+SUMMARY:Společné setkání ve stodole
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:Krátký společný program od 11.15.\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Kultura/Umění,Pro děti
+END:VEVENT
+BEGIN:VEVENT
 UID:pripravovane-vdnv5i@ostopovice-events
 DTSTAMP:20261008T142643Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
+DTSTART:20261224T090000Z
+DTEND:20261224T103000Z
 SUMMARY:Betlémské světlo
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Připravované akce
@@ -464,8 +461,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-1jk17de@ostopovice-events
 DTSTAMP:20261116T030036Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+DTSTART:20261226T140000Z
+DTEND:20261226T170000Z
 SUMMARY:Výstava ostopovického betlému
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Připravované akce
@@ -673,8 +670,28 @@ DTSTAMP:20261116T030036Z
 DTSTART;VALUE=DATE:20271205
 DTEND;VALUE=DATE:20271206
 SUMMARY:Mikulášská nadílka
-LOCATION:park na Osvobození
+LOCATION:U Kaple
 DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Pro děti
+END:VEVENT
+BEGIN:VEVENT
+UID:pripravovane-zjaazp@ostopovice-events
+DTSTAMP:20261119T131230Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Betlémské světlo
+LOCATION:Kaple sv. Jana Křtitele
+DESCRIPTION:Zdroj: Připravované akce
+CATEGORIES:Pro děti,Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:pripravovane-eqtgwy@ostopovice-events
+DTSTAMP:20261121T124108Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Výstava ostopovického betlému
+LOCATION:Kaple sv. Jana Křtitele
+DESCRIPTION:Zdroj: Připravované akce
+CATEGORIES:Pro děti,Církev,Kultura/Umění
 END:VEVENT
 END:VCALENDAR

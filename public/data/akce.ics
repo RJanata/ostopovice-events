@@ -8,355 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:knihovna-57htld@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20260918T063000Z
-DTEND:20260918T074000Z
-SUMMARY:Lit jóga
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Základy hatha a fyzio jógy\, principy zdravého pohybu s Adé
- lou Rujzl. Děti jako doprovod vítány. Vstupné 100 Kč (dítě zdarma).
- \n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
- it-joga-2026-09-18-08-30
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
-UID:sokol-r9judn@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20260920T090000Z
-DTEND:20260920T101500Z
-SUMMARY:Národní házená: 1. liga muži · Sokol Ostopovice – TJ Avia 
- Čakovice
-LOCATION:TJ Sokol Ostopovice\, Osvobození 17/4\, Ostopovice
-DESCRIPTION:Výsledek: 22:17\n\nZdroj: TJ Sokol
-URL:https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-1cms3ic@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20260920T170000Z
-DTEND:20260920T180000Z
-SUMMARY:Listování: Legenda Z+H
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:LiStOVáNí vyjímá z pestrobarevné žánrové palety jednu v
- ýjimku – cestopis. Navíc\, jeho autory jsou opravdové legendy\, Miros
- lav Zikmund a Jiří Hanzelka. Popasovat se s knihami\, které více než 
- po padesáti letech upravil Miroslav Zikmund\, je opravdová výzva.\n\nZd
- roj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
- istovani-legenda-z-h
-CATEGORIES:Kultura/Umění
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-18abbrb@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20260921T140000Z
-DTEND:20260921T153000Z
-SUMMARY:Zpívárium / hlasový workshop
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Účastníci workshopu s Evou Kratochvílovou se dotknou zákla
- dů pěvecké techniky\, cesty k autentickému hlasovému projevu a improv
- izace. Zpívárium je prostor pro lidi. Jeden z nejcennějších darů\, 
- které můžeme sami sobě a svým dětem dát\, je společně a beze stra
- chu hrát\, zpívat a tancovat.\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/z
- pivarium-hlasovy-workshop-4
-CATEGORIES:Pro děti
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-99mghm@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20260921T170000Z
-DTEND:20260921T180000Z
-SUMMARY:Pilates & zdravá záda
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
- kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
- ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
- á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
- zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
- ilates-zdrava-zada-2026-09-21-19-00
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
-UID:seniori-qedjwj@ostopovice-events
-DTSTAMP:20261008T014605Z
-DTSTART;VALUE=DATE:20260924
-DTEND;VALUE=DATE:20260925
-SUMMARY:Poznávací procházka Brnem
-DESCRIPTION:Náplavkou Od Ronda k Anthroposu\n\nZdroj: Klub seniorů
-URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
-CATEGORIES:Senioři,Kultura/Umění,Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-wwawfq@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20260924T130000Z
-DTEND:20260924T150000Z
-SUMMARY:Knihovna dětem
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
- ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
- jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
- knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
- st.\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
- nihovna-detem-2026-09-24-15-00
-CATEGORIES:Pro děti
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-etqh79@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20260925T063000Z
-DTEND:20260925T074000Z
-SUMMARY:Lit jóga
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Základy hatha a fyzio jógy\, principy zdravého pohybu s Adé
- lou Rujzl. Děti jako doprovod vítány. Vstupné 100 Kč (dítě zdarma).
- \n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
- it-joga-2026-09-25-08-30
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-1xbiz8z@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20260926T080000Z
-DTEND:20260926T100000Z
-SUMMARY:Terapeutická jóga s Klárou / workshop
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Téma solar\, moje hodnota (slinivka\, slezina). Skrze jógovou
-  praxi a různých vědomých technik si uvědomíme vlastní sílu a hodn
- otu. Orgány slinivka a slezina jsou úzce propojené se solárním energe
- tickym centrem. Znát svoji hodnotu a ustát si ji ve své síle je pro ty
- to orgány velice důležité.\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/t
- erapeuticka-joga-s-klarou-workshop
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-61m6q1@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20260928T170000Z
-DTEND:20260928T180000Z
-SUMMARY:Pilates & zdravá záda
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
- kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
- ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
- á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
- zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
- ilates-zdrava-zada-2026-09-28-19-00
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-5l594u@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20260929T160000Z
-DTEND:20260929T180000Z
-SUMMARY:Kosmická střelnice / přednáška Pavla Gabzdyla
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Stopy po kosmickém bombardování jsou všude kolem nás. Sta
- čí se jen dobře dívat. Přednáší popularizátor krás Sluneční so
- ustavy Pavel Gabzdyl.\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
- osmicka-strelnice-prednaska-pavla-gabzdyla
-CATEGORIES:Vzdělávání
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-9ylsch@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20261001T130000Z
-DTEND:20261001T150000Z
-SUMMARY:Knihovna dětem
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
- ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
- jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
- knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
- st.\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
- nihovna-detem-2026-10-01-15-00
-CATEGORIES:Pro děti
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-lg1p1d@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20261001T160000Z
-DTEND:20261001T173000Z
-SUMMARY:Den architektury 2026: Architektura vzdělávání / přednáška
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Publicista Petr Šmídek v ostopovické knihovně představí h
- istorické i současné příklady školních budov u nás i v zahraničí
- . Jaký otisk školy zanechají ve svých absolventech? Jak se vyvarovat j
- ednosměrného předávání informací? Jaké prostředí nejlépe stimul
- uje?\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/d
- en-architektury-2026-architektura-vzdelavani-prednaska
-CATEGORIES:Vzdělávání
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-1sc0v88@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20261002T063000Z
-DTEND:20261002T074000Z
-SUMMARY:Lit jóga
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Základy hatha a fyzio jógy\, principy zdravého pohybu s Adé
- lou Rujzl. Děti jako doprovod vítány. Vstupné 100 Kč (dítě zdarma).
- \n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
- it-joga-2026-10-02-08-30
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-1b2vb6l@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20261002T160000Z
-DTEND:20261002T173000Z
-SUMMARY:Zeptej se vědce: Hodinářem vnitřního času
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Tikají v nás a určují\, kdy budeme spát a kdy bdít\, kdy 
- jíst a kdy nejefektivněji cvičit – biologické hodiny. Evoluční mec
- hanismus\, který reaguje na rotaci Země kolem své osy\, na střídání
-  dne a noci. Najdeme je napříč rostlinnou i živočišnou říší. Ř
- ídí\, kdy budou rostliny fotosyntetizovat či (...)\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/z
- eptej-se-vedce-hodinarem-vnitrniho-casu
-CATEGORIES:Vzdělávání
-END:VEVENT
-BEGIN:VEVENT
-UID:sokol-yb369y@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20261003T070000Z
-DTEND:20261003T081500Z
-SUMMARY:Národní házená: Přípravky · turnaj
-LOCATION:TJ Sokol Ostopovice\, Osvobození 17/4\, Ostopovice
-DESCRIPTION:Zdroj: TJ Sokol
-URL:https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice
-CATEGORIES:Sport/Pohyb,Pro děti
-END:VEVENT
-BEGIN:VEVENT
-UID:sokol-p1n0tv@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20261003T140000Z
-DTEND:20261003T151500Z
-SUMMARY:Národní házená: 1. liga muži · Sokol Ostopovice – TJ Nýřa
- ny
-LOCATION:TJ Sokol Ostopovice\, Osvobození 17/4\, Ostopovice
-DESCRIPTION:Výsledek: 16:15\n\nZdroj: TJ Sokol
-URL:https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-1nuh5w8@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20261003T160000Z
-DTEND:20261003T173000Z
-SUMMARY:Film a architektura 2026 / The Silo and Us
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Obří opuštěné betonové silo již řadu let hyzdí panoram
- a malého poklidného přímořského městečka na jihu Dánska. Když u
- ž to vypadá\, že město budovu jednou provždy srovná se zemí\, objev
- í se skupina umělců a podnikatelů v kultuře\, jejichž cílem je pře
- měnit tento trn v oku řady místních obyvatel (...)\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/f
- ilm-a-architektura-2026-the-silo-and-us
-CATEGORIES:Kultura/Umění
-END:VEVENT
-BEGIN:VEVENT
-UID:sokol-rtm79k@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20261004T083000Z
-DTEND:20261004T094500Z
-SUMMARY:Národní házená: 1. liga muži · Sokol Ostopovice – TJ Příc
- hovice
-LOCATION:TJ Sokol Ostopovice\, Osvobození 17/4\, Ostopovice
-DESCRIPTION:Výsledek: 14:16\n\nZdroj: TJ Sokol
-URL:https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-1a51pdz@ostopovice-events
-DTSTAMP:20261012T123725Z
-DTSTART:20261004T140000Z
-DTEND:20261004T140000Z
-SUMMARY:Den architektury ve škole
-LOCATION:ZŠ a MŠ Ostopovice
-DESCRIPTION:Veřejná komentovaná prohlídka areálu\, průvodci - manžel
- é Eichlerovi\, architekti celé školy.\n\nZdroj: Nezařazené
-CATEGORIES:Vzdělávání
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-1uv165i@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20261005T160000Z
-DTEND:20261005T173000Z
-SUMMARY:Divadlo Feste: Osmdesátdevět aneb trenažér jedné revoluce
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Projekt Osmdesátdevět je nejdéle reprízovanou událostí Di
- vadla Feste. Vznikl již v roce 2008\, tedy dva roky po vzniku divadla. Od
-  té doby prošel vývojem podobně\, jako samotné Divadlo Feste\, aby dr
- amaturgicky reflektoval aktuální přístupy k dokumentárnímu divadlu\,
-  a dá se tedy označit za (...)\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/d
- ivadlo-feste-osmdesatdevet-aneb-trenazer-jedne-revoluce
-CATEGORIES:Kultura/Umění
-END:VEVENT
-BEGIN:VEVENT
-UID:skola-j0wy1x@ostopovice-events
-DTSTAMP:20261012T204902Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-SUMMARY:Dožínky ve stodole
-LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
-  Ostopovice
-DESCRIPTION:všechny třídy MŠ a ZŠ\nDopolední tématická výuka ve st
- odole.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
-CATEGORIES:Pro děti
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-ubr66k@ostopovice-events
-DTSTAMP:20261008T085748Z
-DTSTART:20261007T160000Z
-DTEND:20261007T170000Z
-SUMMARY:Bohoslužba: Mše svatá
-LOCATION:Kaple sv. Jana Křtitele
-DESCRIPTION:Zdroj: Nezařazené
-URL:https://farnost.troubsko.cz/
-CATEGORIES:Církev
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-qi21ye@ostopovice-events
-DTSTAMP:20261008T022826Z
-DTSTART:20261007T163000Z
-DTEND:20261007T163000Z
-SUMMARY:Společně pro Ostopovice: Společně na pivo (nebo limo)
-LOCATION:Restaurace U Volejníků
-DESCRIPTION:Zaujal vás náš volební program\, chcete se na něco zeptat 
- nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! T
- ěšíme se na viděnou!\n\nZdroj: Nezařazené
-URL:https://www.facebook.com/events/1454231353296252
-CATEGORIES:Ostatní
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-62g964@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20261007T163000Z
-DTEND:20261007T173000Z
-SUMMARY:Cvičení ženy
-LOCATION:Sokolovna
-DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
- roj: Nezařazené
-URL:https://www.ostopovice.cz/spolky-a-kluby
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
 UID:knihovna-nmnfay@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20261008T130000Z
@@ -525,7 +176,7 @@ UID:nezarazene-a7wk58@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261014T160000Z
 DTEND:20261014T170000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
@@ -734,7 +385,7 @@ UID:nezarazene-1jf6wtg@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261021T160000Z
 DTEND:20261021T170000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
@@ -899,7 +550,7 @@ UID:nezarazene-lne1qq@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261028T170000Z
 DTEND:20261028T180000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
@@ -1014,7 +665,7 @@ UID:nezarazene-1j4sg4t@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261104T170000Z
 DTEND:20261104T180000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
@@ -1228,7 +879,7 @@ UID:nezarazene-tdf4vb@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261111T170000Z
 DTEND:20261111T180000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
@@ -1355,14 +1006,14 @@ DESCRIPTION:Srdečně Vás zveme na charitativní polévku ve stodole! Naš
  ineste si s sebou prosím vlastní oblíbený hrnek a lžičku — ušetř
  íte nám práci a z Všeho vlastního hrníčku Vám bude chutnat lépe.\
  n\n2. ročník\nŠtědrost a laskavost v jednom hrnku.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
 CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
 UID:obec-3uu75f@ostopovice-events
 DTSTAMP:20261106T172551Z
 DTSTART:20261117T160000Z
-DTEND:20261117T160000Z
+DTEND:20261117T180000Z
 SUMMARY:Oslavy 17. listopadu - lampionový průvod
 DESCRIPTION:17:00 lampionový průvod (Kaple) | 17:30 pietní shromážděn
  í (Pomník padlých) | 18:00 sousedské setkání (Knihovna) | 19:00 proj
@@ -1394,7 +1045,7 @@ UID:nezarazene-1ukocgo@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261118T170000Z
 DTEND:20261118T180000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
@@ -1434,7 +1085,7 @@ LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
   Ostopovice
 DESCRIPTION:Dílna\, 18.00 až 20.00\, školní jídlena\, pro přihlášen
  é.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
 CATEGORIES:Vzdělávání,Tvoření,Pro děti
 END:VEVENT
 BEGIN:VEVENT
@@ -1561,10 +1212,23 @@ UID:nezarazene-1lcdi2k@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261125T170000Z
 DTEND:20261125T180000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
+CATEGORIES:Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-4suete@ostopovice-events
+DTSTAMP:20261122T214743Z
+DTSTART:20261125T170000Z
+DTEND:20261125T180000Z
+SUMMARY:Mše svatá
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Sv. Kateřiny Alexandrijské\, panny a mučednice\nÚmysl: za J
+ osefa a Františku Pernických\, děti\, rodiče Burianovy\, syna Zdeňka 
+ a vnuka\n\nZdroj: Nezařazené
+URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
 CATEGORIES:Církev
 END:VEVENT
 BEGIN:VEVENT
@@ -1628,14 +1292,16 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/d
 CATEGORIES:Vzdělávání,Tvoření,Pro děti
 END:VEVENT
 BEGIN:VEVENT
-UID:pripravovane-7nr8c@ostopovice-events
-DTSTAMP:20261008T001317Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Adventní jarmark a rozsvícení vánočního stromečku
-LOCATION:U Kaple
-DESCRIPTION:Zdroj: Připravované akce
-CATEGORIES:Kultura/Umění,Pro děti
+UID:obec-ja1cre@ostopovice-events
+DTSTAMP:20261122T214743Z
+DTSTART:20261129T143000Z
+DTEND:20261129T170000Z
+SUMMARY:Rozsvícení vánočního stromu a adventní jarmark
+DESCRIPTION:15:30 Jarmark | 16:30 Vystoupení dětí MŠ/ZŠ | 17:00 slovo 
+ faráře a starosty a rozsvícení stromu\n\nZdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/rozsviceni-vanocniho-stromu-a-a
+ dventni-jarmark
+CATEGORIES:Kultura/Umění,Pro děti,Obec,Církev
 END:VEVENT
 BEGIN:VEVENT
 UID:skola-ulrkua@ostopovice-events
@@ -1646,7 +1312,7 @@ SUMMARY:Vystoupení dětí: Adventní jarmark a rozsvícení vánočního s
  tromu
 LOCATION:U Kaple
 DESCRIPTION:Zdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
 CATEGORIES:Pro děti,Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
@@ -1671,6 +1337,18 @@ LOCATION:Sokolovna
 DESCRIPTION:cvičitelka Ivana Budíková\n\nZdroj: Nezařazené
 URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-stid38@ostopovice-events
+DTSTAMP:20261129T224125Z
+DTSTART:20261130T170000Z
+DTEND:20261130T180000Z
+SUMMARY:Mše svatá
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Svátek sv. Ondřeje\, apoštola\nÚmysl: Mše svatá – slou
+ ží P. Jiří Kuba\n\nZdroj: Nezařazené
+URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
+CATEGORIES:Církev
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-1jipog0@ostopovice-events
@@ -1698,6 +1376,31 @@ DESCRIPTION:Vánoční hra pro děti.\n\nZdroj: Připravované akce
 CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-1wrxij5@ostopovice-events
+DTSTAMP:20261129T224125Z
+DTSTART:20261201T060000Z
+DTEND:20261201T070000Z
+SUMMARY:Mše svatá
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Sv. Edmunda Kampiána\, kněze a mučedníka\nÚmysl: Mše svat
+ á – slouží P. Jiří Kuba\n\nZdroj: Nezařazené
+URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
+CATEGORIES:Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-dqsu6b@ostopovice-events
+DTSTAMP:20261129T224125Z
+DTSTART:20261201T170000Z
+DTEND:20261201T180000Z
+SUMMARY:Mše svatá
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Sv. Edmunda Kampiána\, kněze a mučedníka\nÚmysl: za rodič
+ e Holomkovy\, Hodinkovy\, syny Pavla a Antonína\, vnuka Martina a dvě sn
+ achy\n\nZdroj: Nezařazené
+URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
+CATEGORIES:Církev
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-z5c1kj@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20261202T073000Z
@@ -1716,10 +1419,22 @@ UID:nezarazene-t6lsf0@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261202T170000Z
 DTEND:20261202T180000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
+CATEGORIES:Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-1na6x9q@ostopovice-events
+DTSTAMP:20261129T224125Z
+DTSTART:20261202T170000Z
+DTEND:20261202T180000Z
+SUMMARY:Mše svatá
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Úmysl: za Amálii a Františka Motlíčkovy\n\nZdroj: Nezařaz
+ ené
+URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
 CATEGORIES:Církev
 END:VEVENT
 BEGIN:VEVENT
@@ -1767,16 +1482,6 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/j
 CATEGORIES:Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
-UID:pripravovane-1tyoqhk@ostopovice-events
-DTSTAMP:20261008T002925Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Mikulášská nadílka
-LOCATION:park na Osvobození
-DESCRIPTION:Zdroj: Připravované akce
-CATEGORIES:Pro děti
-END:VEVENT
-BEGIN:VEVENT
 UID:seniori-iul29j@ostopovice-events
 DTSTAMP:20261104T231522Z
 DTSTART:20261205T150000Z
@@ -1786,6 +1491,17 @@ LOCATION:Restaurace U Volejníků
 DESCRIPTION:Zdroj: Klub seniorů
 URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři,Zábava
+END:VEVENT
+BEGIN:VEVENT
+UID:obec-3ncbk5@ostopovice-events
+DTSTAMP:20261201T065414Z
+DTSTART:20261205T160000Z
+DTEND:20261205T160000Z
+SUMMARY:Mikulášská nadílka
+LOCATION:U Kaple
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/mikulasska-nadilka_26
+CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-1yrslfp@ostopovice-events
@@ -1825,7 +1541,8 @@ LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
 DESCRIPTION:Vánoční koncert opřený o ojedinělý výběr nejkrásněj
  ších a současně méně známých českých\, moravských a slezských 
  koled v originálních aranžích zazpívá Eva Kratochvílová a účastn
- íci dílny Zpívárium.\n\nZdroj: Knihovna
+ íci dílny Zpívárium\, na cimbál je doprovodí Barbora Jagošová.\n\n
+ Zdroj: Knihovna
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/z
  pivarium-koledy-adventni-koncert
 CATEGORIES:Kultura/Umění
@@ -1875,6 +1592,18 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:skola-1fio1r5@ostopovice-events
+DTSTAMP:20261130T153018Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Den otevřených dveří ve škole
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:Zdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Pro děti
+END:VEVENT
+BEGIN:VEVENT
 UID:nezarazene-mcnjny@ostopovice-events
 DTSTAMP:20261012T101029Z
 DTSTART;VALUE=DATE:20261208
@@ -1883,16 +1612,6 @@ SUMMARY:Svoz pytlového odpadu
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://www.ostopovice.cz/odpadove-hospodarstvi#pytlovy_sber_odpadu
 CATEGORIES:Obec
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-k56p4y@ostopovice-events
-DTSTAMP:20261112T100031Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Den otevřených dveří ve škole
-LOCATION:ZŠ/MŠ Ostopovice
-DESCRIPTION:Zdroj: Nezařazené
-CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
 UID:nezarazene-1lwap3v@ostopovice-events
@@ -1923,10 +1642,23 @@ UID:nezarazene-1fepbq5@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261209T170000Z
 DTEND:20261209T180000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
+CATEGORIES:Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-1pjwt4r@ostopovice-events
+DTSTAMP:20261206T133300Z
+DTSTART:20261209T170000Z
+DTEND:20261209T180000Z
+SUMMARY:Mše svatá
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Sv. Jana Didaka Cuauhtlatoatzina\nÚmysl: na poděkování za d
+ ar života s prosbou o požehnání a dary Ducha svatého a za zemřelou M
+ arii Kubovou\n\nZdroj: Nezařazené
+URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
 CATEGORIES:Církev
 END:VEVENT
 BEGIN:VEVENT
@@ -1958,14 +1690,40 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
 CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
-UID:pripravovane-14ym9v0@ostopovice-events
-DTSTAMP:20261008T142643Z
+UID:skola-1f02ck1@ostopovice-events
+DTSTAMP:20261130T153018Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:Vánoce s Karlem: Fashion Strings & Karel Hegner
-LOCATION:Knihovna Ostopovice
-DESCRIPTION:Zdroj: Připravované akce
+SUMMARY:Z 0 na 100
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:4. a 5. ročník + další zájemci\nBeseda s absolventem škol
+ y\,\nDaniel Tureček – český motocyklový závodník.\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Pro děti,Vzdělávání,Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:obec-rp57wb@ostopovice-events
+DTSTAMP:20261123T115140Z
+DTSTART:20261211T160000Z
+DTEND:20261211T160000Z
+SUMMARY:Vánoce s Karlem: Fashion Strings a Karel Hegner
+LOCATION:Knihovna
+DESCRIPTION:Vstupenky k dispozici na GOOUT (https://goout.net/cs/vanoce-s-k
+ arlem/szswnpy).\n\nZdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/vanoce-s-karlem-fashion-strings
+ -a-karel-hegner
 CATEGORIES:Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
+UID:obec-1fjtm9h@ostopovice-events
+DTSTAMP:20261202T080024Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Na vánoce dlúhý noce
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/na-vanoce-dluhy-noce
+CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-poaoty@ostopovice-events
@@ -2021,7 +1779,7 @@ UID:knihovna-8ulhgu@ostopovice-events
 DTSTAMP:20261107T110525Z
 DTSTART:20261215T170000Z
 DTEND:20261215T183000Z
-SUMMARY:Vánoce známé neznámé / přednáška
+SUMMARY:Vánoce známé\, neznámé / přednáška
 LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
 DESCRIPTION:Označení Vánoce se často používá pro širší čas zahrn
  ující dobu adventu\, vánočních svátků i následujícího období a
@@ -2033,11 +1791,21 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/v
 CATEGORIES:Kultura/Umění,Vzdělávání
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-1dr94ua@ostopovice-events
+DTSTAMP:20261130T153018Z
+DTSTART:20261216T153000Z
+DTEND:20261216T153000Z
+SUMMARY:Zasedání zastupitelstva obce
+LOCATION:Knihovna
+DESCRIPTION:Zdroj: Nezařazené
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
 UID:nezarazene-y8rz9p@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261216T170000Z
 DTEND:20261216T180000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
@@ -2070,6 +1838,29 @@ DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
  nihovna-detem-2026-12-17-15-00
 CATEGORIES:Pro děti
+END:VEVENT
+BEGIN:VEVENT
+UID:skola-1ut5jg@ostopovice-events
+DTSTAMP:20261202T080024Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Přišli jsme k vám na koledu
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:4. a 5. ročník\nNávštěva ostopovických seniorů.\n\nZdroj
+ : Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Pro děti,Kultura/Umění,Senioři
+END:VEVENT
+BEGIN:VEVENT
+UID:obec-5prnis@ostopovice-events
+DTSTAMP:20261207T152643Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Betlémské světlo v Ostopovicích
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/betlemske-svetlo-v-ostopovicich
+CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-fb3yam@ostopovice-events
@@ -2110,6 +1901,32 @@ URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:skola-tictsv@ostopovice-events
+DTSTAMP:20261202T080024Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Oslava slunovratu
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:2. ročník\nZačátek po divadelním představení\, s možnos
+ tí přespání ve škole.\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Pro děti,Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
+UID:skola-1xqjplu@ostopovice-events
+DTSTAMP:20261202T080024Z
+DTSTART:20261221T160000Z
+DTEND:20261221T160000Z
+SUMMARY:O dvanácti měsíčkách
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:Vystoupení OKD pro rodiče i děti\, od 17:00\,\n(délka před
+ stavení cca 30 minut).\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Pro děti,Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-l0efdh@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20261221T180000Z
@@ -2136,6 +1953,18 @@ URL:https://www.ostopovice.cz/odpadove-hospodarstvi#pytlovy_sber_odpadu
 CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT
+UID:skola-w89hn0@ostopovice-events
+DTSTAMP:20261130T153018Z
+DTSTART:20261222T101500Z
+DTEND:20261222T101500Z
+SUMMARY:Společné setkání ve stodole
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:Krátký společný program od 11.15.\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
+CATEGORIES:Kultura/Umění,Pro děti
+END:VEVENT
+BEGIN:VEVENT
 UID:nezarazene-mxxab3@ostopovice-events
 DTSTAMP:20261012T101029Z
 DTSTART;VALUE=DATE:20261223
@@ -2150,7 +1979,7 @@ UID:nezarazene-18rc5up@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261223T170000Z
 DTEND:20261223T180000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
@@ -2171,8 +2000,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-vdnv5i@ostopovice-events
 DTSTAMP:20261008T142643Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
+DTSTART:20261224T090000Z
+DTEND:20261224T103000Z
 SUMMARY:Betlémské světlo
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Připravované akce
@@ -2181,8 +2010,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-1jk17de@ostopovice-events
 DTSTAMP:20261116T030036Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+DTSTART:20261226T140000Z
+DTEND:20261226T170000Z
 SUMMARY:Výstava ostopovického betlému
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Připravované akce
@@ -2232,7 +2061,7 @@ UID:nezarazene-13no6kx@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261230T170000Z
 DTEND:20261230T180000Z
-SUMMARY:Bohoslužba: Mše svatá
+SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/
@@ -2253,11 +2082,54 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-1w5yr9q@ostopovice-events
 DTSTAMP:20261116T025316Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART:20270101T090000Z
+DTEND:20270101T090000Z
 SUMMARY:Novoroční procházka
-DESCRIPTION:Zdroj: Připravované akce
+DESCRIPTION:sraz u Sokolovny\n\nZdroj: Připravované akce
 CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-2qxy33@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270103T160000Z
+DTEND:20270103T173000Z
+SUMMARY:Malá kopaná
+LOCATION:Sokolovna (venkovní hřiště)
+DESCRIPTION:Marek Vašák tel. +420 724 063 294 - muži všech věkových k
+ ategorií.\n\n #fotbal\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-1on61ys@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270103T180000Z
+DTEND:20270103T190000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:cvičitelka Ivana Budíková\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-yewcg2@ostopovice-events
+DTSTAMP:20261012T101029Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Svoz pytlového odpadu
+DESCRIPTION:Zdroj: Nezařazené
+URL:https://www.ostopovice.cz/odpadove-hospodarstvi#pytlovy_sber_odpadu
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-18lvp2h@ostopovice-events
+DTSTAMP:20261012T101029Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Svoz komunálního odpadu
+DESCRIPTION:Zdroj: Nezařazené
+URL:https://www.ostopovice.cz/odpadove-hospodarstvi
+CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-z4wk20@ostopovice-events
@@ -2285,6 +2157,18 @@ URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-1rj80xj@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270106T173000Z
+DTEND:20270106T183000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
+ roj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:pripravovane-1u78fs0@ostopovice-events
 DTSTAMP:20261112T193807Z
 DTSTART;VALUE=DATE:20270109
@@ -2292,6 +2176,17 @@ DTEND;VALUE=DATE:20270110
 SUMMARY:Tříkrálová sbírka
 DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Pro děti,Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-8du8v4@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270110T180000Z
+DTEND:20270110T190000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:cvičitelka Ivana Budíková\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-1ulvu99@ostopovice-events
@@ -2325,6 +2220,18 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-9gn7ml@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270113T173000Z
+DTEND:20270113T183000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
+ roj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:pripravovane-133uvg@ostopovice-events
 DTSTAMP:20261007T224336Z
 DTSTART;VALUE=DATE:20270116
@@ -2348,6 +2255,37 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
 CATEGORIES:Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-19fr7wp@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270117T180000Z
+DTEND:20270117T190000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:cvičitelka Ivana Budíková\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-1xxc44r@ostopovice-events
+DTSTAMP:20261012T101029Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Svoz pytlového odpadu
+DESCRIPTION:Zdroj: Nezařazené
+URL:https://www.ostopovice.cz/odpadove-hospodarstvi#pytlovy_sber_odpadu
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-f6vijh@ostopovice-events
+DTSTAMP:20261012T101029Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Svoz komunálního odpadu
+DESCRIPTION:Zdroj: Nezařazené
+URL:https://www.ostopovice.cz/odpadove-hospodarstvi
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-8n0zo0@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270120T073000Z
@@ -2362,6 +2300,18 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-1uh1nmn@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270120T173000Z
+DTEND:20270120T183000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
+ roj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:seniori-ea44zn@ostopovice-events
 DTSTAMP:20261104T231522Z
 DTSTART:20270123T150000Z
@@ -2371,6 +2321,33 @@ LOCATION:Sokolovna
 DESCRIPTION:Zdroj: Klub seniorů
 URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři,Zábava
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-e4xl2b@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270124T180000Z
+DTEND:20270124T190000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:cvičitelka Ivana Budíková\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-fl14kx@ostopovice-events
+DTSTAMP:20261203T123817Z
+DTSTART:20270126T170000Z
+DTEND:20270126T183000Z
+SUMMARY:Josef Koudelka v denících / přednáška
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Tomáš Pospěch\, kurátor Uměleckoprůmyslového musea v Pra
+ ze\, který se stará o sbírku Josefa Koudelky\, a editor knihy Josef Kou
+ delka: Deníky bude vyprávět o okolnostech vzniku knih\, o spolupráci s
+  Josefem Koudelkou na dalších projektech i o společném cestování Jos
+ efa Koudelky s Jaroslavem Pulicarem.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/j
+ osef-koudelka-v-denicich-prednaska
+CATEGORIES:Kultura/Umění,Vzdělávání
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-6ivxg9@ostopovice-events
@@ -2384,6 +2361,29 @@ DESCRIPTION:Základy hatha a fyzio jógy\, principy zdravého pohybu s Adé
  \n\nZdroj: Knihovna
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
  it-joga-2027-01-27-08-30
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-1bo4td6@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270127T173000Z
+DTEND:20270127T183000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
+ roj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-k0toct@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270131T180000Z
+DTEND:20270131T190000Z
+SUMMARY:Cvičení ženy
+LOCATION:Sokolovna
+DESCRIPTION:cvičitelka Ivana Budíková\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
@@ -2417,6 +2417,23 @@ DESCRIPTION:komentovaná prohlídka\, židovské památky a synagoga\, tech
  nické památky\, vily atd.\n\nZdroj: Klub seniorů
 URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři,Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-1vjgdu5@ostopovice-events
+DTSTAMP:20261117T233129Z
+DTSTART:20270304T170000Z
+DTEND:20270304T190000Z
+SUMMARY:Tajemství brněnského podzemí: Jakubské náměstí a Kostnice u
+  sv. Jakuba III.
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Třetí část přednášky Aleše Svobody o nejbizarnějším 
+ nálezu brněnského podzemí. Historie objevení kostnice pod bývalým s
+ vatojakubským hřbitovem\, který byl založen na místě dnešního Jaku
+ bského náměstí\, i zajímavosti související s pohřbíváním a poh
+ řebními rituály.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/t
+ ajemstvi-brnenskeho-podzemi-jakubske-namesti-a-kostnice-u-sv-jakuba-iii
+CATEGORIES:Vzdělávání
 END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-o73ikv@ostopovice-events
@@ -2999,7 +3016,7 @@ DTSTAMP:20261116T030036Z
 DTSTART;VALUE=DATE:20271205
 DTEND;VALUE=DATE:20271206
 SUMMARY:Mikulášská nadílka
-LOCATION:park na Osvobození
+LOCATION:U Kaple
 DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Pro děti
 END:VEVENT
@@ -3026,5 +3043,25 @@ DESCRIPTION:Soutěž o nejlepší koláč\, "Co upeče trouba"\n\nZdroj: Kl
  ub seniorů
 URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři,Zábava
+END:VEVENT
+BEGIN:VEVENT
+UID:pripravovane-zjaazp@ostopovice-events
+DTSTAMP:20261119T131230Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Betlémské světlo
+LOCATION:Kaple sv. Jana Křtitele
+DESCRIPTION:Zdroj: Připravované akce
+CATEGORIES:Pro děti,Církev
+END:VEVENT
+BEGIN:VEVENT
+UID:pripravovane-eqtgwy@ostopovice-events
+DTSTAMP:20261121T124108Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Výstava ostopovického betlému
+LOCATION:Kaple sv. Jana Křtitele
+DESCRIPTION:Zdroj: Připravované akce
+CATEGORIES:Pro děti,Církev,Kultura/Umění
 END:VEVENT
 END:VCALENDAR

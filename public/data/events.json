@@ -203,272 +203,6 @@
  ],
  "events": [
   {
-   "id": "knihovna-eisw0c",
-   "source": "knihovna",
-   "title": "English Time for Little Ones / angličtina pro nejmenší s rodiči",
-   "start": "2025-10-13T08:00:00.000Z",
-   "end": "2025-10-13T09:00:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/english-time-for-little-ones-anglictina-pro-nejmensi-s-rodici-2025-10-13-10-00",
-   "description": "Hravý kurz angličtiny určený pro děti od 1 do 4 let v doprovodu rodičů. Společně se ponoříme do světa anglického příběhu, který si nejen přečteme, ale i prožijeme skrze pohybové hry, písničky a jednoduché tvoření.",
-   "image": "https://static.wixstatic.com/media/6e4a73_e86924b6dccb43059ccace9f1c216536~mv2.jpg",
-   "recurring": true,
-   "categories": [
-    "vzdelavani",
-    "deti"
-   ],
-   "added": "2026-10-08T02:14:18.000Z"
-  },
-  {
-   "id": "knihovna-ilaa21",
-   "source": "knihovna",
-   "title": "Stop úrazům / interaktivní preventivní přednáška",
-   "start": "2025-10-13T16:00:00.000Z",
-   "end": "2025-10-13T17:30:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/stop-urazum-interaktivni-preventivni-prednaska",
-   "description": "Napadlo vás někdy, jaké to je žít s ochrnutím? Věděli jste, že být vozíčkářem neznamená jen nehýbat nohama? Kolo, motorka, lyže, skoky do vody, automobil... nejen tady může pár vteřin definovat zbytek života.",
-   "image": "https://static.wixstatic.com/media/949c5aef51724256b31ea56be6b3690c.jpg",
-   "categories": [
-    "vzdelavani"
-   ],
-   "added": "2026-10-07T22:43:36.000Z"
-  },
-  {
-   "id": "knihovna-bepbig",
-   "source": "knihovna",
-   "title": "Pilates & zdravá záda",
-   "start": "2025-10-15T17:00:00.000Z",
-   "end": "2025-10-15T18:00:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/pilates-zdrava-zada-2025-10-15-19-00",
-   "description": "Pravidelné pondělní lekce pilates pro zdravá záda s lektorkou Marií Pražákovou. Cena za lekci je 100,-, prosíme o platbu v hotovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezená, prosíme nejlépe o rezervaci místa předem vyplněním formuláře zde.\n\nKontakt na lektorku: 723 370 423",
-   "image": "https://static.wixstatic.com/media/6e4a73_acb7384564b8458aa26d817ed39d2dfc~mv2.jpg",
-   "recurring": true,
-   "categories": [
-    "sport"
-   ],
-   "added": "2026-10-08T02:14:18.000Z"
-  },
-  {
-   "id": "knihovna-vvag70",
-   "source": "knihovna",
-   "title": "Hravý klub pro školčátka (3-6)",
-   "start": "2025-10-16T14:00:00.000Z",
-   "end": "2025-10-16T15:00:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/hravy-klub-pro-skolcatka-3-6-2025-10-16-16-00",
-   "description": "Klub je určen pro každého ve věku od 3 do 6 let, kdo se chce zábavnou a hravou formou\nseznámit s knihovnou a různými literárními žánry.\n\nKlub je určen pro každého ve věku od 6 do 15 let, kdo se chce zábavnou a hravou formou seznámit s knihovnou a různými literárními žánry. V každé hodině budeme číst něco jiného, a proto na sobě hodiny nebudou závislé. Budeme si číst knížky, které nás baví, povídat si o nich, hrát a něco malého si vyrobíme. Scházet se budeme každý čtvrtek odpoledne, kdy bude knihovna jen a jen naše.\n\nKlub je zdarma. Kapacita je omezená na 10 dětí ve věku od 6 do 15 let.…",
-   "image": "https://static.wixstatic.com/media/11062b_34a2fde861eb4f0cbe0cccd8faca563c~mv2.jpg",
-   "recurring": true,
-   "categories": [
-    "deti"
-   ],
-   "added": "2026-10-08T02:14:18.000Z"
-  },
-  {
-   "id": "knihovna-1j074ty",
-   "source": "knihovna",
-   "title": "Mikro-teatro: Když na podzim vlaštovičky / divadlo pro děti",
-   "start": "2025-10-17T14:30:00.000Z",
-   "end": "2025-10-17T15:30:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/mikro-teatro-kdyz-na-podzim-vlastovicky-divadlo-pro-deti",
-   "description": "Na jaře ze semínka vyrostla rostlina, v létě nám darovala plody a na podzim pomalu ztrácí svou krásu a sílu. Věrka už ví, že je to přirozený koloběh přírody. Zorka však dělá všechno pro to, aby rostlinu zachránila. Zorka se nemůže smířit s tím, že přichází podzim a příroda se ukládá ke spánku.",
-   "image": "https://static.wixstatic.com/media/6e4a73_ed428f14c74e4541a57cc893289454bd~mv2.jpg",
-   "categories": [
-    "kultura",
-    "vzdelavani",
-    "deti"
-   ],
-   "added": "2026-10-07T22:43:36.000Z"
-  },
-  {
-   "id": "knihovna-1pf109y",
-   "source": "knihovna",
-   "title": "Dýňobraní",
-   "start": "2025-10-20T14:30:00.000Z",
-   "end": "2025-10-20T17:30:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/dynobrani-1",
-   "description": "Oslava podzimu pro celou rodinu. Dýně, dýně a zase dýně. Přijďte dlabat, tvořit, hodovat, kochat se okrasnými kousky, zahřát se pumpkin spice latté a dalšími kávovými speciály, užít si hřejivou hygge atmosféru a možná si z ní kousek odnést i k sobě domů.",
-   "image": "https://static.wixstatic.com/media/11062b_229adfdd1de74b3785697fa7fc4c7606~mv2.jpeg",
-   "categories": [
-    "kultura"
-   ],
-   "added": "2026-10-07T22:43:36.000Z"
-  },
-  {
-   "id": "knihovna-yy8g0v",
-   "source": "knihovna",
-   "title": "Hernička mezi knihami / pohybovky",
-   "start": "2025-10-21T07:00:00.000Z",
-   "end": "2025-10-21T09:00:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/hernicka-mezi-knihami-pohybovky-4",
-   "description": "Pravidelné dopolední herničky pro nejmenší děti. Setkávání plné tvoření, hudby, tance, hraní a radosti z pohybu.\n\nProgram je určený pro děti od 0 do 3 let v doprovodu dospělého. Dospělý zodpovídá za doprovázené dítě.\n\nS sebou: přezůvky, deku nebo podložku na sezení a válení na zemi, svačinu pro děti.\n\nMinimální doporučený příspěvek: 50,-\n\nAktivity připravuje Anna Juklová.",
-   "image": "https://static.wixstatic.com/media/9efc7356ddba4f339859809959fdeef9.jpg",
-   "categories": [
-    "deti"
-   ],
-   "added": "2026-10-07T22:43:36.000Z"
-  },
-  {
-   "id": "knihovna-8ebr9c",
-   "source": "knihovna",
-   "title": "Historie Ostopovic: Lidová kultura v Ostopovicích",
-   "start": "2025-10-21T16:00:00.000Z",
-   "end": "2025-10-21T17:30:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/historie-ostopovic-lidova-kultura-v-ostopovicich",
-   "description": "Přednáška se bude věnovat nejen tzv. tradiční lidové kultuře v Ostopovicích, ale i současným podobám etnokulturních tradic v této obci, pohybovat se tedy bude v období 19.–21. století. Posluchače seznámí jednak se základními fakty o nejdůležitějších oblastech lidové kultury, jednak s prameny, (...)",
-   "image": "https://static.wixstatic.com/media/11062b_f58acb44b9804d3db227197cb5c97c61~mv2.jpg",
-   "categories": [
-    "vzdelavani"
-   ],
-   "added": "2026-10-07T22:43:36.000Z"
-  },
-  {
-   "id": "knihovna-v742w6",
-   "source": "knihovna",
-   "title": "Tajemství brněnského podzemí: Zelný trh (I.)",
-   "start": "2025-10-22T16:00:00.000Z",
-   "end": "2025-10-22T17:30:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/tajemstvi-brnenskeho-podzemi-zelny-trh-i",
-   "description": "Přednáška znalce brněnského podzemí Aleše Svobody odhalí nejvíce podsklepenou část historického jádra Brna. Hosty provede sklepením, které je dnes částečně přístupné jako Labyrint pod Zelným trhem, ale i nepřístupnými sklepeními Lídlova domu, objektu divadla Na provázku a kašny Parnas.",
-   "image": "https://static.wixstatic.com/media/6e4a73_66e17b8b69aa4d839df5bd5c277d9b58~mv2.jpg",
-   "categories": [
-    "kultura",
-    "vzdelavani"
-   ],
-   "added": "2026-10-07T22:43:36.000Z"
-  },
-  {
-   "id": "knihovna-hoi055",
-   "source": "knihovna",
-   "title": "Hravý klub pro školáky (6+)",
-   "start": "2025-10-23T14:00:00.000Z",
-   "end": "2025-10-23T15:00:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/hravy-klub-pro-skolaky-6-2025-10-23-16-00",
-   "description": "Klub je určen pro každého ve věku od 6 do 15 let, kdo se chce zábavnou a hravou formou\nseznámit s knihovnou a různými literárními žánry.\n\nKlub je určen pro každého ve věku od 6 do 15 let, kdo se chce zábavnou a hravou formou seznámit s knihovnou a různými literárními žánry. V každé hodině budeme číst něco jiného, a proto na sobě hodiny nebudou závislé. Budeme si číst knížky, které nás baví, povídat si o nich, hrát a něco malého si vyrobíme. Scházet se budeme každý čtvrtek odpoledne, kdy bude knihovna jen a jen naše.\n\nKlub je zdarma. Kapacita je omezená na 10 dětí ve věku od 6 do 15 let.…",
-   "image": "https://static.wixstatic.com/media/11062b_34a2fde861eb4f0cbe0cccd8faca563c~mv2.jpg",
-   "recurring": true,
-   "categories": [
-    "deti"
-   ],
-   "added": "2026-10-08T02:14:18.000Z"
-  },
-  {
-   "id": "knihovna-1xf15pp",
-   "source": "knihovna",
-   "title": "Pilates & zdravá záda",
-   "start": "2025-10-23T17:00:00.000Z",
-   "end": "2025-10-23T18:00:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/pilates-zdrava-zada-2025-10-23-19-00",
-   "description": "Pravidelné pondělní lekce pilates pro zdravá záda s lektorkou Marií Pražákovou. Cena za lekci je 100,-, prosíme o platbu v hotovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezená, prosíme nejlépe o rezervaci místa předem vyplněním formuláře zde.\n\nKontakt na lektorku: 723 370 423",
-   "image": "https://static.wixstatic.com/media/6e4a73_acb7384564b8458aa26d817ed39d2dfc~mv2.jpg",
-   "recurring": true,
-   "categories": [
-    "sport"
-   ],
-   "added": "2026-10-08T02:14:18.000Z"
-  },
-  {
-   "id": "svatky-aajr37",
-   "source": "svatky",
-   "title": "Den vzniku samostatného československého státu",
-   "start": "2025-10-28",
-   "end": "2025-10-28",
-   "allDay": true,
-   "location": "",
-   "url": "",
-   "description": "Státní svátek",
-   "image": "",
-   "categories": [],
-   "added": "2026-10-07T22:43:36.000Z"
-  },
-  {
-   "id": "knihovna-1e8eruo",
-   "source": "knihovna",
-   "title": "Pilates & zdravá záda",
-   "start": "2025-10-29T18:00:00.000Z",
-   "end": "2025-10-29T19:00:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/pilates-zdrava-zada-2025-10-29-19-00",
-   "description": "Pravidelné pondělní lekce pilates pro zdravá záda s lektorkou Marií Pražákovou. Cena za lekci je 100,-, prosíme o platbu v hotovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezená, prosíme nejlépe o rezervaci místa předem vyplněním formuláře zde.\n\nKontakt na lektorku: 723 370 423",
-   "image": "https://static.wixstatic.com/media/6e4a73_acb7384564b8458aa26d817ed39d2dfc~mv2.jpg",
-   "recurring": true,
-   "categories": [
-    "sport"
-   ],
-   "added": "2026-10-08T02:14:18.000Z"
-  },
-  {
-   "id": "seniori-155rrnq",
-   "source": "seniori",
-   "title": "Zájezd ... Cesta za vínem - Olbramovice",
-   "start": "2025-10-30",
-   "end": "2025-10-30",
-   "allDay": true,
-   "location": "",
-   "url": "https://www.klub-senioru-ostopovice.cz/clanky/program.html",
-   "description": "",
-   "image": "",
-   "categories": [
-    "seniori",
-    "kultura"
-   ],
-   "added": "2026-10-08T01:46:05.000Z"
-  },
-  {
-   "id": "knihovna-9so8pp",
-   "source": "knihovna",
-   "title": "Hravý klub pro školčátka (3-6)",
-   "start": "2025-10-30T15:00:00.000Z",
-   "end": "2025-10-30T16:00:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/hravy-klub-pro-skolcatka-3-6-2025-10-30-16-00",
-   "description": "Klub je určen pro každého ve věku od 3 do 6 let, kdo se chce zábavnou a hravou formou\nseznámit s knihovnou a různými literárními žánry.\n\nKlub je určen pro každého ve věku od 6 do 15 let, kdo se chce zábavnou a hravou formou seznámit s knihovnou a různými literárními žánry. V každé hodině budeme číst něco jiného, a proto na sobě hodiny nebudou závislé. Budeme si číst knížky, které nás baví, povídat si o nich, hrát a něco malého si vyrobíme. Scházet se budeme každý čtvrtek odpoledne, kdy bude knihovna jen a jen naše.\n\nKlub je zdarma. Kapacita je omezená na 10 dětí ve věku od 6 do 15 let.…",
-   "image": "https://static.wixstatic.com/media/11062b_34a2fde861eb4f0cbe0cccd8faca563c~mv2.jpg",
-   "recurring": true,
-   "categories": [
-    "deti"
-   ],
-   "added": "2026-10-08T02:14:18.000Z"
-  },
-  {
-   "id": "knihovna-1x6tq6",
-   "source": "knihovna",
-   "title": "Ke kořenům / jógový workshop s Klárou",
-   "start": "2025-11-01T09:00:00.000Z",
-   "end": "2025-11-01T11:00:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/ke-korenum-jogovy-workshop-s-klarou",
-   "description": "Blíží se období dušiček, a tak je dobré se na chvíli zastavit a uvědomit si, že jsme tu díky našim předkům. Spojit se s nimi v tiché meditaci a zapustit své kořeny hlouběji do země.",
-   "image": "https://static.wixstatic.com/media/6e4a73_0dc814c32f6849d1bb7a9ca505c5e60f~mv2.jpg",
-   "categories": [
-    "sport"
-   ],
-   "added": "2026-10-07T22:43:36.000Z"
-  },
-  {
    "id": "knihovna-1tx4uf5",
    "source": "knihovna",
    "title": "Pilates & zdravá záda",
@@ -1092,9 +826,9 @@
    "added": "2026-10-08T01:46:05.000Z"
   },
   {
-   "id": "svatky-228dsr",
+   "id": "svatky-1qa1ho1",
    "source": "svatky",
-   "title": "Nový rok",
+   "title": "Den obnovy samostatného českého státu",
    "start": "2026-01-01",
    "end": "2026-01-01",
    "allDay": true,
@@ -1106,9 +840,9 @@
    "added": "2026-10-07T22:43:36.000Z"
   },
   {
-   "id": "svatky-1qa1ho1",
+   "id": "svatky-228dsr",
    "source": "svatky",
-   "title": "Den obnovy samostatného českého státu",
+   "title": "Nový rok",
    "start": "2026-01-01",
    "end": "2026-01-01",
    "allDay": true,
@@ -3186,7 +2920,7 @@
    "end": "2026-09-01T06:00:00.000Z",
    "allDay": false,
    "location": "",
-   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#3",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#4",
    "description": "Od 8.00 zahájení školního roku pro rodiče, děti i žáky u stodoly.",
    "image": "",
    "categories": [
@@ -3241,7 +2975,7 @@
    "end": "2026-09-07T15:00:00.000Z",
    "allDay": false,
    "location": "",
-   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#3",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#4",
    "description": "4. ročník\nTřídní schůzka, od 17.00, učebna 4. ročníku.",
    "image": "",
    "categories": [
@@ -3326,7 +3060,7 @@
    "end": "2026-09-14T14:00:00.000Z",
    "allDay": false,
    "location": "",
-   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#3",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#4",
    "description": "3. ročník\nOd 16.00 v učebně 3. ročníku.",
    "image": "",
    "categories": [
@@ -3343,7 +3077,7 @@
    "end": "2026-09-14T15:00:00.000Z",
    "allDay": false,
    "location": "",
-   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#3",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#4",
    "description": "1. ročník, třídy A i B\nTřídní schůzka, od 17.00, učebny 1. tříd.",
    "image": "",
    "categories": [
@@ -3437,6 +3171,149 @@
    "added": "2026-10-08T02:14:18.000Z"
   },
   {
+   "id": "sokol-hwbse",
+   "source": "sokol",
+   "title": "Národní házená: Mladší přípravka · TJ Sokol Ostopovice – TJ Miroslav",
+   "start": "2026-09-19T07:00:00.000Z",
+   "end": "2026-09-19T08:15:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice",
+   "description": "Výsledek: 3:3",
+   "image": "",
+   "extra": {
+    "competition": "Mladší přípravka",
+    "teams": "TJ Sokol Ostopovice – TJ Miroslav",
+    "score": "3:3"
+   },
+   "shortTitle": "Mladší přípravka · TJ Sokol Ostopovice – TJ Miroslav",
+   "categories": [
+    "sport",
+    "kultura",
+    "deti"
+   ],
+   "added": "2026-11-21T12:41:08.498Z"
+  },
+  {
+   "id": "sokol-stsb6x",
+   "source": "sokol",
+   "title": "Národní házená: Starší přípravka · TJ Sokol Ostopovice B – TJ Sokol Ostopovice A",
+   "start": "2026-09-19T07:18:00.000Z",
+   "end": "2026-09-19T08:33:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice",
+   "description": "Výsledek: 1:8",
+   "image": "",
+   "extra": {
+    "competition": "Starší přípravka",
+    "teams": "TJ Sokol Ostopovice B – TJ Sokol Ostopovice A",
+    "score": "1:8"
+   },
+   "shortTitle": "Starší přípravka · TJ Sokol Ostopovice B – TJ Sokol Ostopovice A",
+   "categories": [
+    "sport",
+    "deti"
+   ],
+   "added": "2026-11-21T12:41:08.498Z",
+   "hidden": true
+  },
+  {
+   "id": "sokol-t3rwvw",
+   "source": "sokol",
+   "title": "Národní házená: Starší přípravka · TJ Sokol Ostopovice A – TJ Sokol Vracov",
+   "start": "2026-09-19T08:12:00.000Z",
+   "end": "2026-09-19T09:27:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice",
+   "description": "Výsledek: 7:6",
+   "image": "",
+   "extra": {
+    "competition": "Starší přípravka",
+    "teams": "TJ Sokol Ostopovice A – TJ Sokol Vracov",
+    "score": "7:6"
+   },
+   "shortTitle": "Starší přípravka · TJ Sokol Ostopovice A – TJ Sokol Vracov",
+   "categories": [
+    "sport",
+    "deti"
+   ],
+   "added": "2026-11-21T12:41:08.498Z"
+  },
+  {
+   "id": "sokol-txqpyt",
+   "source": "sokol",
+   "title": "Národní házená: Starší přípravka · TJ Sokol Ostopovice B – Draken Brno",
+   "start": "2026-09-19T08:30:00.000Z",
+   "end": "2026-09-19T09:45:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice",
+   "description": "Výsledek: 3:4",
+   "image": "",
+   "extra": {
+    "competition": "Starší přípravka",
+    "teams": "TJ Sokol Ostopovice B – Draken Brno",
+    "score": "3:4"
+   },
+   "shortTitle": "Starší přípravka · TJ Sokol Ostopovice B – Draken Brno",
+   "categories": [
+    "sport",
+    "deti"
+   ],
+   "added": "2026-11-21T12:41:08.498Z",
+   "hidden": true
+  },
+  {
+   "id": "sokol-1luqka",
+   "source": "sokol",
+   "title": "Národní házená: Mladší přípravka · TJ Sokol Ostopovice – TJ Sokol Vracov",
+   "start": "2026-09-19T09:24:00.000Z",
+   "end": "2026-09-19T10:39:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice",
+   "description": "Výsledek: 6:2",
+   "image": "",
+   "extra": {
+    "competition": "Mladší přípravka",
+    "teams": "TJ Sokol Ostopovice – TJ Sokol Vracov",
+    "score": "6:2"
+   },
+   "shortTitle": "Mladší přípravka · TJ Sokol Ostopovice – TJ Sokol Vracov",
+   "categories": [
+    "sport",
+    "deti"
+   ],
+   "added": "2026-11-21T12:41:08.498Z"
+  },
+  {
+   "id": "sokol-zhfmca",
+   "source": "sokol",
+   "title": "Národní házená: Starší přípravka · TJ Sokol Ostopovice A – TJ Miroslav",
+   "start": "2026-09-19T09:42:00.000Z",
+   "end": "2026-09-19T10:57:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice",
+   "description": "Výsledek: 10:3",
+   "image": "",
+   "extra": {
+    "competition": "Starší přípravka",
+    "teams": "TJ Sokol Ostopovice A – TJ Miroslav",
+    "score": "10:3"
+   },
+   "shortTitle": "Starší přípravka · TJ Sokol Ostopovice A – TJ Miroslav",
+   "categories": [
+    "sport",
+    "kultura",
+    "deti"
+   ],
+   "added": "2026-11-21T12:41:08.498Z",
+   "hidden": true
+  },
+  {
    "id": "sokol-r9judn",
    "source": "sokol",
    "title": "Národní házená: 1. liga muži · Sokol Ostopovice – TJ Avia Čakovice",
@@ -3498,7 +3375,7 @@
    "end": "2026-09-21T14:30:00.000Z",
    "allDay": false,
    "location": "",
-   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#3",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#4",
    "description": "5. ročník\nOd 16.30 v učebně 5. ročníku.",
    "image": "",
    "categories": [
@@ -3515,7 +3392,7 @@
    "end": "2026-09-21T15:00:00.000Z",
    "allDay": false,
    "location": "",
-   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#3",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#4",
    "description": "2. ročník\nTřídní schůzka, od 17.00, s možností přítomnosti dětí.",
    "image": "",
    "categories": [
@@ -3746,6 +3623,124 @@
    "added": "2026-10-07T22:43:36.000Z"
   },
   {
+   "id": "sokol-11vj6c",
+   "source": "sokol",
+   "title": "Národní házená: Mladší přípravka · TJ Sokol Ostopovice – TJ Miroslav",
+   "start": "2026-10-03T07:00:00.000Z",
+   "end": "2026-10-03T08:15:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice",
+   "description": "Výsledek: 14:1",
+   "image": "",
+   "extra": {
+    "competition": "Mladší přípravka",
+    "teams": "TJ Sokol Ostopovice – TJ Miroslav",
+    "score": "14:1"
+   },
+   "shortTitle": "Mladší přípravka · TJ Sokol Ostopovice – TJ Miroslav",
+   "categories": [
+    "sport",
+    "kultura",
+    "deti"
+   ],
+   "added": "2026-11-21T12:41:08.498Z"
+  },
+  {
+   "id": "sokol-zrf819",
+   "source": "sokol",
+   "title": "Národní házená: Starší přípravka · TJ Sokol Ostopovice B – TJ Sokol Ostopovice A",
+   "start": "2026-10-03T07:00:00.000Z",
+   "end": "2026-10-03T08:15:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice",
+   "description": "Výsledek: 3:7",
+   "image": "",
+   "extra": {
+    "competition": "Starší přípravka",
+    "teams": "TJ Sokol Ostopovice B – TJ Sokol Ostopovice A",
+    "score": "3:7"
+   },
+   "shortTitle": "Starší přípravka · TJ Sokol Ostopovice B – TJ Sokol Ostopovice A",
+   "categories": [
+    "sport",
+    "deti"
+   ],
+   "added": "2026-11-21T12:41:08.498Z",
+   "hidden": true
+  },
+  {
+   "id": "sokol-ydh7ke",
+   "source": "sokol",
+   "title": "Národní házená: Starší přípravka · TJ Sokol Ostopovice A – Draken Brno",
+   "start": "2026-10-03T07:54:00.000Z",
+   "end": "2026-10-03T09:09:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice",
+   "description": "Výsledek: 12:2",
+   "image": "",
+   "extra": {
+    "competition": "Starší přípravka",
+    "teams": "TJ Sokol Ostopovice A – Draken Brno",
+    "score": "12:2"
+   },
+   "shortTitle": "Starší přípravka · TJ Sokol Ostopovice A – Draken Brno",
+   "categories": [
+    "sport",
+    "deti"
+   ],
+   "added": "2026-11-21T12:41:08.498Z"
+  },
+  {
+   "id": "sokol-y3hlvf",
+   "source": "sokol",
+   "title": "Národní házená: Starší přípravka · TJ Sokol Ostopovice A – TJ Sokol Vracov",
+   "start": "2026-10-03T08:48:00.000Z",
+   "end": "2026-10-03T10:03:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice",
+   "description": "Výsledek: 8:9",
+   "image": "",
+   "extra": {
+    "competition": "Starší přípravka",
+    "teams": "TJ Sokol Ostopovice A – TJ Sokol Vracov",
+    "score": "8:9"
+   },
+   "shortTitle": "Starší přípravka · TJ Sokol Ostopovice A – TJ Sokol Vracov",
+   "categories": [
+    "sport",
+    "deti"
+   ],
+   "added": "2026-11-21T12:41:08.498Z"
+  },
+  {
+   "id": "sokol-x9issi",
+   "source": "sokol",
+   "title": "Národní házená: Starší přípravka · TJ Sokol Ostopovice B – 1. NH BRNO",
+   "start": "2026-10-03T09:06:00.000Z",
+   "end": "2026-10-03T10:21:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice",
+   "description": "Výsledek: 6:5",
+   "image": "",
+   "extra": {
+    "competition": "Starší přípravka",
+    "teams": "TJ Sokol Ostopovice B – 1. NH BRNO",
+    "score": "6:5"
+   },
+   "shortTitle": "Starší přípravka · TJ Sokol Ostopovice B – 1. NH BRNO",
+   "categories": [
+    "sport",
+    "deti"
+   ],
+   "added": "2026-11-21T12:41:08.498Z",
+   "hidden": true
+  },
+  {
    "id": "sokol-p1n0tv",
    "source": "sokol",
    "title": "Národní házená: 1. liga muži · Sokol Ostopovice – TJ Nýřany",
@@ -3848,7 +3843,7 @@
    "end": "2026-10-06",
    "allDay": true,
    "location": "",
-   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#3",
    "description": "všechny třídy MŠ a ZŠ\nDopolední tématická výuka ve stodole.",
    "image": "",
    "categories": [
@@ -3859,7 +3854,7 @@
   {
    "id": "nezarazene-ubr66k",
    "source": "nezarazene",
-   "title": "Bohoslužba: Mše svatá",
+   "title": "Mše svatá",
    "start": "2026-10-07T16:00:00.000Z",
    "end": "2026-10-07T17:00:00.000Z",
    "allDay": false,
@@ -4178,7 +4173,7 @@
   {
    "id": "nezarazene-a7wk58",
    "source": "nezarazene",
-   "title": "Bohoslužba: Mše svatá",
+   "title": "Mše svatá",
    "start": "2026-10-14T16:00:00.000Z",
    "end": "2026-10-14T17:00:00.000Z",
    "allDay": false,
@@ -4492,7 +4487,7 @@
   {
    "id": "nezarazene-1jf6wtg",
    "source": "nezarazene",
-   "title": "Bohoslužba: Mše svatá",
+   "title": "Mše svatá",
    "start": "2026-10-21T16:00:00.000Z",
    "end": "2026-10-21T17:00:00.000Z",
    "allDay": false,
@@ -4760,7 +4755,7 @@
   {
    "id": "nezarazene-lne1qq",
    "source": "nezarazene",
-   "title": "Bohoslužba: Mše svatá",
+   "title": "Mše svatá",
    "start": "2026-10-28T17:00:00.000Z",
    "end": "2026-10-28T18:00:00.000Z",
    "allDay": false,
@@ -4934,7 +4929,7 @@
   {
    "id": "nezarazene-1j4sg4t",
    "source": "nezarazene",
-   "title": "Bohoslužba: Mše svatá",
+   "title": "Mše svatá",
    "start": "2026-11-04T17:00:00.000Z",
    "end": "2026-11-04T18:00:00.000Z",
    "allDay": false,
@@ -5284,7 +5279,7 @@
   {
    "id": "nezarazene-tdf4vb",
    "source": "nezarazene",
-   "title": "Bohoslužba: Mše svatá",
+   "title": "Mše svatá",
    "start": "2026-11-11T17:00:00.000Z",
    "end": "2026-11-11T18:00:00.000Z",
    "allDay": false,
@@ -5491,10 +5486,10 @@
    "categories": [
     "obec"
    ],
+   "added": "2026-11-09T12:54:20.903Z",
    "hidden": true,
    "long": true,
-   "originalLong": null,
-   "added": "2026-11-09T12:54:20.903Z"
+   "originalLong": null
   },
   {
    "id": "skola-1hropan",
@@ -5504,7 +5499,7 @@
    "end": "2026-11-16T11:30:00.000Z",
    "allDay": false,
    "location": "Školní stodola",
-   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2",
    "description": "2. ročník\nŠtědrost a laskavost v jednom hrnku.",
    "image": "",
    "categories": [
@@ -5531,8 +5526,8 @@
    "categories": [
     "deti"
    ],
-   "hidden": true,
-   "added": "2026-11-16T11:03:13.794Z"
+   "added": "2026-11-16T11:03:13.794Z",
+   "hidden": true
   },
   {
    "id": "svatky-1nmjbe3",
@@ -5553,7 +5548,7 @@
    "source": "obec",
    "title": "Oslavy 17. listopadu - lampionový průvod",
    "start": "2026-11-17T16:00:00.000Z",
-   "end": "2026-11-17T16:00:00.000Z",
+   "end": "2026-11-17T18:00:00.000Z",
    "allDay": false,
    "location": "",
    "url": "https://www.ostopovice.cz/kalendar-akci/oslavy-17-listopadu-lampionovy-pruvod",
@@ -5564,11 +5559,11 @@
     "deti",
     "obec"
    ],
+   "added": "2026-11-06T17:25:51.053Z",
    "note": "17:00 lampionový průvod (Kaple) | 17:30 pietní shromáždění (Pomník padlých) | 18:00 sousedské setkání (Knihovna) | 19:00 projekce dokumentu (Knihovna) | 4.-20.11. výstava (Stodola školy)",
    "originalStart": "2026-11-17",
    "originalEnd": "2026-11-17",
-   "originalAllDay": true,
-   "added": "2026-11-06T17:25:51.053Z"
+   "originalAllDay": true
   },
   {
    "id": "nezarazene-1ixvp6o",
@@ -5619,7 +5614,7 @@
   {
    "id": "nezarazene-1ukocgo",
    "source": "nezarazene",
-   "title": "Bohoslužba: Mše svatá",
+   "title": "Mše svatá",
    "start": "2026-11-18T17:00:00.000Z",
    "end": "2026-11-18T18:00:00.000Z",
    "allDay": false,
@@ -5685,7 +5680,7 @@
    "end": "2026-11-19T19:00:00.000Z",
    "allDay": false,
    "location": "",
-   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2",
    "description": "Dílna, 18.00 až 20.00, školní jídlena, pro přihlášené.",
    "image": "",
    "categories": [
@@ -5711,6 +5706,200 @@
     "kultura"
    ],
    "added": "2026-10-14T20:12:52.748Z"
+  },
+  {
+   "id": "sokol-5tjic",
+   "source": "sokol",
+   "title": "Národní házená: Starší přípravka · TJ Sokol Ostopovice B – TJ Sokol Ostopovice A",
+   "start": "2026-11-22T08:13:00.000Z",
+   "end": "2026-11-22T09:28:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice",
+   "description": "Výsledek: 1:5",
+   "image": "",
+   "extra": {
+    "competition": "Starší přípravka",
+    "teams": "TJ Sokol Ostopovice B – TJ Sokol Ostopovice A",
+    "score": "1:5"
+   },
+   "shortTitle": "Starší přípravka · TJ Sokol Ostopovice B – TJ Sokol Ostopovice A",
+   "categories": [
+    "sport",
+    "deti"
+   ],
+   "added": "2026-11-21T12:41:08.498Z",
+   "hidden": true
+  },
+  {
+   "id": "sokol-1ywxzsh",
+   "source": "sokol",
+   "title": "Národní házená: Starší přípravka · TJ Sokol Ostopovice B – 1. NH BRNO",
+   "start": "2026-11-22T08:52:00.000Z",
+   "end": "2026-11-22T10:07:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice",
+   "description": "Výsledek: 4:6",
+   "image": "",
+   "extra": {
+    "competition": "Starší přípravka",
+    "teams": "TJ Sokol Ostopovice B – 1. NH BRNO",
+    "score": "4:6"
+   },
+   "shortTitle": "Starší přípravka · TJ Sokol Ostopovice B – 1. NH BRNO",
+   "categories": [
+    "sport",
+    "deti"
+   ],
+   "added": "2026-11-21T12:41:08.498Z",
+   "hidden": true
+  },
+  {
+   "id": "sokol-1y2z6pk",
+   "source": "sokol",
+   "title": "Národní házená: Starší přípravka · TJ Sokol Ostopovice A – TJ Sokol Vracov B",
+   "start": "2026-11-22T09:05:00.000Z",
+   "end": "2026-11-22T10:20:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice",
+   "description": "Výsledek: 8:4",
+   "image": "",
+   "extra": {
+    "competition": "Starší přípravka",
+    "teams": "TJ Sokol Ostopovice A – TJ Sokol Vracov B",
+    "score": "8:4"
+   },
+   "shortTitle": "Starší přípravka · TJ Sokol Ostopovice A – TJ Sokol Vracov B",
+   "categories": [
+    "sport",
+    "deti"
+   ],
+   "added": "2026-11-21T12:41:08.498Z",
+   "hidden": true
+  },
+  {
+   "id": "sokol-1go3ni",
+   "source": "sokol",
+   "title": "Národní házená: Mladší přípravka · TJ Sokol Ostopovice – TJ Miroslav A",
+   "start": "2026-11-22T09:57:00.000Z",
+   "end": "2026-11-22T11:12:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice",
+   "description": "Výsledek: 8:2",
+   "image": "",
+   "extra": {
+    "competition": "Mladší přípravka",
+    "teams": "TJ Sokol Ostopovice – TJ Miroslav A",
+    "score": "8:2"
+   },
+   "shortTitle": "Mladší přípravka · TJ Sokol Ostopovice – TJ Miroslav A",
+   "categories": [
+    "sport",
+    "kultura",
+    "deti"
+   ],
+   "added": "2026-11-21T12:41:08.498Z",
+   "hidden": true
+  },
+  {
+   "id": "sokol-1sjaac3",
+   "source": "sokol",
+   "title": "Národní házená: Starší přípravka · TJ Sokol Ostopovice A – TJ Miroslav",
+   "start": "2026-11-22T09:57:00.000Z",
+   "end": "2026-11-22T11:12:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice",
+   "description": "Výsledek: 10:2",
+   "image": "",
+   "extra": {
+    "competition": "Starší přípravka",
+    "teams": "TJ Sokol Ostopovice A – TJ Miroslav",
+    "score": "10:2"
+   },
+   "shortTitle": "Starší přípravka · TJ Sokol Ostopovice A – TJ Miroslav",
+   "categories": [
+    "sport",
+    "kultura",
+    "deti"
+   ],
+   "added": "2026-11-21T12:41:08.498Z",
+   "hidden": true
+  },
+  {
+   "id": "sokol-1ur73vv",
+   "source": "sokol",
+   "title": "Národní házená: Starší přípravka · TJ Sokol Ostopovice B – Draken Brno",
+   "start": "2026-11-22T11:41:00.000Z",
+   "end": "2026-11-22T12:56:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice",
+   "description": "Výsledek: 5:8",
+   "image": "",
+   "extra": {
+    "competition": "Starší přípravka",
+    "teams": "TJ Sokol Ostopovice B – Draken Brno",
+    "score": "5:8"
+   },
+   "shortTitle": "Starší přípravka · TJ Sokol Ostopovice B – Draken Brno",
+   "categories": [
+    "sport",
+    "deti"
+   ],
+   "added": "2026-11-21T12:41:08.498Z",
+   "hidden": true
+  },
+  {
+   "id": "sokol-16lcgk",
+   "source": "sokol",
+   "title": "Národní házená: Mladší přípravka · TJ Sokol Ostopovice – TJ Sokol Vracov A",
+   "start": "2026-11-22T12:07:00.000Z",
+   "end": "2026-11-22T13:22:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice",
+   "description": "Výsledek: 6:2",
+   "image": "",
+   "extra": {
+    "competition": "Mladší přípravka",
+    "teams": "TJ Sokol Ostopovice – TJ Sokol Vracov A",
+    "score": "6:2"
+   },
+   "shortTitle": "Mladší přípravka · TJ Sokol Ostopovice – TJ Sokol Vracov A",
+   "categories": [
+    "sport",
+    "deti"
+   ],
+   "added": "2026-11-21T12:41:08.498Z",
+   "hidden": true
+  },
+  {
+   "id": "sokol-wwa4rc",
+   "source": "sokol",
+   "title": "Národní házená: Starší přípravka · TJ Sokol Ostopovice A – TJ Sokol Vracov A",
+   "start": "2026-11-22T12:07:00.000Z",
+   "end": "2026-11-22T13:22:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice",
+   "description": "Výsledek: 6:8",
+   "image": "",
+   "extra": {
+    "competition": "Starší přípravka",
+    "teams": "TJ Sokol Ostopovice A – TJ Sokol Vracov A",
+    "score": "6:8"
+   },
+   "shortTitle": "Starší přípravka · TJ Sokol Ostopovice A – TJ Sokol Vracov A",
+   "categories": [
+    "sport",
+    "deti"
+   ],
+   "added": "2026-11-21T12:41:08.498Z",
+   "hidden": true
   },
   {
    "id": "nezarazene-1qmi2ry",
@@ -5770,6 +5959,23 @@
     "sport"
    ],
    "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "obec-1n8squd",
+   "source": "obec",
+   "title": "Jaká veřejnoprávní media chceme mít?",
+   "start": "2026-11-24",
+   "end": "2026-11-24",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.ostopovice.cz/kalendar-akci/jaka-verejnopravni-media-chceme-mit",
+   "description": "",
+   "image": "https://www.ostopovice.cz/image.php?nid=18899&oid=14098374&width=1215&height=1519",
+   "categories": [
+    "obec"
+   ],
+   "added": "2026-11-23T11:51:40.155Z",
+   "hidden": true
   },
   {
    "id": "nezarazene-tgptrf",
@@ -5879,18 +6085,18 @@
    "categories": [
     "tvoreni"
    ],
+   "added": "2026-11-06T17:25:51.053Z",
    "note": "Výroba adventních věnců a vánočních dekorací. Nutná rezervace do 22.11.2026. Více informací v odkaze.",
    "originalTitle": "Adventní dílna",
    "originalLocation": "",
    "originalStart": "2026-11-25",
    "originalEnd": "2026-11-25",
-   "originalAllDay": true,
-   "added": "2026-11-06T17:25:51.053Z"
+   "originalAllDay": true
   },
   {
    "id": "nezarazene-1lcdi2k",
    "source": "nezarazene",
-   "title": "Bohoslužba: Mše svatá",
+   "title": "Mše svatá",
    "start": "2026-11-25T17:00:00.000Z",
    "end": "2026-11-25T18:00:00.000Z",
    "allDay": false,
@@ -5929,6 +6135,26 @@
    "added": "2026-11-06T10:48:43.168Z"
   },
   {
+   "id": "nezarazene-4suete",
+   "source": "nezarazene",
+   "title": "Mše svatá",
+   "start": "2026-11-25T17:00:00.000Z",
+   "end": "2026-11-25T18:00:00.000Z",
+   "allDay": false,
+   "location": "Kaple Ostopovice",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
+   "description": "Sv. Kateřiny Alexandrijské, panny a mučednice\nÚmysl: za Josefa a Františku Pernických, děti, rodiče Burianovy, syna Zdeňka a vnuka",
+   "image": "",
+   "tagCategories": [
+    "cirkev"
+   ],
+   "categories": [
+    "cirkev"
+   ],
+   "feed": "farnost-troubsko",
+   "added": "2026-11-22T21:47:43.160Z"
+  },
+  {
    "id": "nezarazene-1p8xtg0",
    "source": "nezarazene",
    "title": "Cvičení ženy",
@@ -5948,6 +6174,23 @@
     "sport"
    ],
    "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "obec-1ou2a3b",
+   "source": "obec",
+   "title": "Tajemství brněnského podzemí: kostnice",
+   "start": "2026-11-26",
+   "end": "2026-11-26",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.ostopovice.cz/kalendar-akci/tajemstvi-brnenskeho-podzemi-kostnece",
+   "description": "",
+   "image": "https://www.ostopovice.cz/image.php?nid=18899&oid=14098456&width=1215&height=1719",
+   "categories": [
+    "obec"
+   ],
+   "added": "2026-11-23T11:51:40.155Z",
+   "hidden": true
   },
   {
    "id": "knihovna-1lwh7mo",
@@ -6020,7 +6263,31 @@
     "kultura",
     "deti"
    ],
+   "hidden": true,
    "added": "2026-10-08T00:13:17.000Z"
+  },
+  {
+   "id": "obec-ja1cre",
+   "source": "obec",
+   "title": "Rozsvícení vánočního stromu a adventní jarmark",
+   "start": "2026-11-29T14:30:00.000Z",
+   "end": "2026-11-29T17:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.ostopovice.cz/kalendar-akci/rozsviceni-vanocniho-stromu-a-adventni-jarmark",
+   "description": "",
+   "image": "https://www.ostopovice.cz/image.php?nid=18899&oid=14099380&width=1213&height=1716",
+   "categories": [
+    "kultura",
+    "deti",
+    "obec",
+    "cirkev"
+   ],
+   "added": "2026-11-22T21:47:43.160Z",
+   "note": "15:30 Jarmark | 16:30 Vystoupení dětí MŠ/ZŠ | 17:00 slovo faráře a starosty a rozsvícení stromu",
+   "originalStart": "2026-11-29",
+   "originalEnd": "2026-11-29",
+   "originalAllDay": true
   },
   {
    "id": "skola-ulrkua",
@@ -6030,7 +6297,7 @@
    "end": "2026-11-29T15:30:00.000Z",
    "allDay": false,
    "location": "U Kaple",
-   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2",
    "description": "",
    "image": "",
    "categories": [
@@ -6087,6 +6354,26 @@
    "added": "2026-10-08T02:14:18.000Z"
   },
   {
+   "id": "nezarazene-stid38",
+   "source": "nezarazene",
+   "title": "Mše svatá",
+   "start": "2026-11-30T17:00:00.000Z",
+   "end": "2026-11-30T18:00:00.000Z",
+   "allDay": false,
+   "location": "Kaple Ostopovice",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
+   "description": "Svátek sv. Ondřeje, apoštola\nÚmysl: Mše svatá – slouží P. Jiří Kuba",
+   "image": "",
+   "tagCategories": [
+    "cirkev"
+   ],
+   "categories": [
+    "cirkev"
+   ],
+   "feed": "farnost-troubsko",
+   "added": "2026-11-29T22:41:25.616Z"
+  },
+  {
    "id": "knihovna-1jipog0",
    "source": "knihovna",
    "title": "Pilates & zdravá záda",
@@ -6123,6 +6410,46 @@
    "added": "2026-10-08T02:44:23.000Z"
   },
   {
+   "id": "nezarazene-1wrxij5",
+   "source": "nezarazene",
+   "title": "Mše svatá",
+   "start": "2026-12-01T06:00:00.000Z",
+   "end": "2026-12-01T07:00:00.000Z",
+   "allDay": false,
+   "location": "Kaple Ostopovice",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
+   "description": "Sv. Edmunda Kampiána, kněze a mučedníka\nÚmysl: Mše svatá – slouží P. Jiří Kuba",
+   "image": "",
+   "tagCategories": [
+    "cirkev"
+   ],
+   "categories": [
+    "cirkev"
+   ],
+   "feed": "farnost-troubsko",
+   "added": "2026-11-29T22:41:25.616Z"
+  },
+  {
+   "id": "nezarazene-dqsu6b",
+   "source": "nezarazene",
+   "title": "Mše svatá",
+   "start": "2026-12-01T17:00:00.000Z",
+   "end": "2026-12-01T18:00:00.000Z",
+   "allDay": false,
+   "location": "Kaple Ostopovice",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
+   "description": "Sv. Edmunda Kampiána, kněze a mučedníka\nÚmysl: za rodiče Holomkovy, Hodinkovy, syny Pavla a Antonína, vnuka Martina a dvě snachy",
+   "image": "",
+   "tagCategories": [
+    "cirkev"
+   ],
+   "categories": [
+    "cirkev"
+   ],
+   "feed": "farnost-troubsko",
+   "added": "2026-11-29T22:41:25.616Z"
+  },
+  {
    "id": "knihovna-z5c1kj",
    "source": "knihovna",
    "title": "Lit jóga",
@@ -6142,7 +6469,7 @@
   {
    "id": "nezarazene-t6lsf0",
    "source": "nezarazene",
-   "title": "Bohoslužba: Mše svatá",
+   "title": "Mše svatá",
    "start": "2026-12-02T17:00:00.000Z",
    "end": "2026-12-02T18:00:00.000Z",
    "allDay": false,
@@ -6158,6 +6485,26 @@
     "cirkev"
    ],
    "added": "2026-10-08T08:57:48.000Z"
+  },
+  {
+   "id": "nezarazene-1na6x9q",
+   "source": "nezarazene",
+   "title": "Mše svatá",
+   "start": "2026-12-02T17:00:00.000Z",
+   "end": "2026-12-02T18:00:00.000Z",
+   "allDay": false,
+   "location": "Kaple Ostopovice",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
+   "description": "Úmysl: za Amálii a Františka Motlíčkovy",
+   "image": "",
+   "tagCategories": [
+    "cirkev"
+   ],
+   "categories": [
+    "cirkev"
+   ],
+   "feed": "farnost-troubsko",
+   "added": "2026-11-29T22:41:25.616Z"
   },
   {
    "id": "nezarazene-fhd90",
@@ -6214,25 +6561,6 @@
    "added": "2026-11-07T11:05:25.278Z"
   },
   {
-   "id": "pripravovane-1tyoqhk",
-   "source": "pripravovane",
-   "title": "Mikulášská nadílka",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "allDay": true,
-   "location": "park na Osvobození",
-   "url": "",
-   "description": "",
-   "image": "",
-   "tagCategories": [
-    "deti"
-   ],
-   "categories": [
-    "deti"
-   ],
-   "added": "2026-10-08T00:29:25.000Z"
-  },
-  {
    "id": "seniori-iul29j",
    "source": "seniori",
    "title": "Mikulášské posezení",
@@ -6248,6 +6576,29 @@
     "zabava"
    ],
    "added": "2026-11-04T23:15:22.171Z"
+  },
+  {
+   "id": "obec-3ncbk5",
+   "source": "obec",
+   "title": "Mikulášská nadílka",
+   "start": "2026-12-05T16:00:00.000Z",
+   "end": "2026-12-05T16:00:00.000Z",
+   "allDay": false,
+   "location": "U Kaple",
+   "url": "https://www.ostopovice.cz/kalendar-akci/mikulasska-nadilka_26",
+   "description": "",
+   "image": "https://www.ostopovice.cz/image.php?nid=18899&oid=14124934&width=1215&height=1718",
+   "categories": [
+    "deti"
+   ],
+   "alsoIn": [
+    "pripravovane"
+   ],
+   "added": "2026-12-01T06:54:14.529Z",
+   "originalLocation": "",
+   "originalStart": "2026-12-05",
+   "originalEnd": "2026-12-05",
+   "originalAllDay": true
   },
   {
    "id": "knihovna-1yrslfp",
@@ -6295,7 +6646,7 @@
    "allDay": false,
    "location": "",
    "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/zpivarium-koledy-adventni-koncert",
-   "description": "Vánoční koncert opřený o ojedinělý výběr nejkrásnějších a současně méně známých českých, moravských a slezských koled v originálních aranžích zazpívá Eva Kratochvílová a účastníci dílny Zpívárium.",
+   "description": "Vánoční koncert opřený o ojedinělý výběr nejkrásnějších a současně méně známých českých, moravských a slezských koled v originálních aranžích zazpívá Eva Kratochvílová a účastníci dílny Zpívárium, na cimbál je doprovodí Barbora Jagošová.",
    "image": "https://static.wixstatic.com/media/6e4a73_9aa3664a3daa442093ba079aca275ebc~mv2.jpeg",
    "categories": [
     "kultura"
@@ -6359,6 +6710,25 @@
    "added": "2026-10-08T02:14:18.000Z"
   },
   {
+   "id": "skola-1fio1r5",
+   "source": "skola",
+   "title": "Den otevřených dveří ve škole",
+   "start": "2026-12-08",
+   "end": "2026-12-08",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1",
+   "description": "",
+   "image": "",
+   "categories": [
+    "deti"
+   ],
+   "alsoIn": [
+    "nezarazene"
+   ],
+   "added": "2026-11-30T15:30:18.443Z"
+  },
+  {
    "id": "nezarazene-mcnjny",
    "source": "nezarazene",
    "title": "Svoz pytlového odpadu",
@@ -6379,25 +6749,6 @@
     "obec"
    ],
    "added": "2026-10-12T10:10:29.283Z"
-  },
-  {
-   "id": "nezarazene-k56p4y",
-   "source": "nezarazene",
-   "title": "Den otevřených dveří ve škole",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "allDay": true,
-   "location": "ZŠ/MŠ Ostopovice",
-   "url": "",
-   "description": "",
-   "image": "",
-   "tagCategories": [
-    "deti"
-   ],
-   "categories": [
-    "deti"
-   ],
-   "added": "2026-11-12T10:00:31.201Z"
   },
   {
    "id": "nezarazene-1lwap3v",
@@ -6441,7 +6792,7 @@
   {
    "id": "nezarazene-1fepbq5",
    "source": "nezarazene",
-   "title": "Bohoslužba: Mše svatá",
+   "title": "Mše svatá",
    "start": "2026-12-09T17:00:00.000Z",
    "end": "2026-12-09T18:00:00.000Z",
    "allDay": false,
@@ -6457,6 +6808,26 @@
     "cirkev"
    ],
    "added": "2026-10-08T08:57:48.000Z"
+  },
+  {
+   "id": "nezarazene-1pjwt4r",
+   "source": "nezarazene",
+   "title": "Mše svatá",
+   "start": "2026-12-09T17:00:00.000Z",
+   "end": "2026-12-09T18:00:00.000Z",
+   "allDay": false,
+   "location": "Kaple Ostopovice",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
+   "description": "Sv. Jana Didaka Cuauhtlatoatzina\nÚmysl: na poděkování za dar života s prosbou o požehnání a dary Ducha svatého a za zemřelou Marii Kubovou",
+   "image": "",
+   "tagCategories": [
+    "cirkev"
+   ],
+   "categories": [
+    "cirkev"
+   ],
+   "feed": "farnost-troubsko",
+   "added": "2026-12-06T13:33:00.136Z"
   },
   {
    "id": "nezarazene-1tzallt",
@@ -6497,6 +6868,24 @@
    "added": "2026-10-08T02:14:18.000Z"
   },
   {
+   "id": "skola-1f02ck1",
+   "source": "skola",
+   "title": "Z 0 na 100",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1",
+   "description": "4. a 5. ročník + další zájemci\nBeseda s absolventem školy,\nDaniel Tureček – český motocyklový závodník.",
+   "image": "",
+   "categories": [
+    "deti",
+    "vzdelavani",
+    "sport"
+   ],
+   "added": "2026-11-30T15:30:18.443Z"
+  },
+  {
    "id": "pripravovane-14ym9v0",
    "source": "pripravovane",
    "title": "Vánoce s Karlem: Fashion Strings & Karel Hegner",
@@ -6514,7 +6903,46 @@
    "categories": [
     "kultura"
    ],
+   "hidden": true,
    "added": "2026-10-08T14:26:43.000Z"
+  },
+  {
+   "id": "obec-rp57wb",
+   "source": "obec",
+   "title": "Vánoce s Karlem: Fashion Strings a Karel Hegner",
+   "start": "2026-12-11T16:00:00.000Z",
+   "end": "2026-12-11T16:00:00.000Z",
+   "allDay": false,
+   "location": "Knihovna",
+   "url": "https://www.ostopovice.cz/kalendar-akci/vanoce-s-karlem-fashion-strings-a-karel-hegner",
+   "description": "",
+   "image": "https://www.ostopovice.cz/image.php?nid=18899&oid=14098482&width=1215&height=1719",
+   "categories": [
+    "kultura"
+   ],
+   "note": "Vstupenky k dispozici na GOOUT (https://goout.net/cs/vanoce-s-karlem/szswnpy).",
+   "originalTitle": "Vánoce s Karlem: Fashion strings a Karel Hegner",
+   "originalLocation": "",
+   "originalStart": "2026-12-11",
+   "originalEnd": "2026-12-11",
+   "originalAllDay": true,
+   "added": "2026-11-23T11:51:40.155Z"
+  },
+  {
+   "id": "obec-1fjtm9h",
+   "source": "obec",
+   "title": "Na vánoce dlúhý noce",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.ostopovice.cz/kalendar-akci/na-vanoce-dluhy-noce",
+   "description": "",
+   "image": "https://www.ostopovice.cz/image.php?nid=18899&oid=14127090&width=1215&height=900",
+   "categories": [
+    "obec"
+   ],
+   "added": "2026-12-02T08:00:24.353Z"
   },
   {
    "id": "pripravovane-poaoty",
@@ -6599,7 +7027,7 @@
   {
    "id": "knihovna-8ulhgu",
    "source": "knihovna",
-   "title": "Vánoce známé neznámé / přednáška",
+   "title": "Vánoce známé, neznámé / přednáška",
    "start": "2026-12-15T17:00:00.000Z",
    "end": "2026-12-15T18:30:00.000Z",
    "allDay": false,
@@ -6614,9 +7042,25 @@
    "added": "2026-11-07T11:05:25.278Z"
   },
   {
+   "id": "nezarazene-1dr94ua",
+   "source": "nezarazene",
+   "title": "Zasedání zastupitelstva obce",
+   "start": "2026-12-16T15:30:00.000Z",
+   "end": "2026-12-16T15:30:00.000Z",
+   "allDay": false,
+   "location": "Knihovna",
+   "url": "",
+   "description": "",
+   "image": "",
+   "categories": [
+    "obec"
+   ],
+   "added": "2026-11-30T15:30:18.443Z"
+  },
+  {
    "id": "nezarazene-y8rz9p",
    "source": "nezarazene",
-   "title": "Bohoslužba: Mše svatá",
+   "title": "Mše svatá",
    "start": "2026-12-16T17:00:00.000Z",
    "end": "2026-12-16T18:00:00.000Z",
    "allDay": false,
@@ -6670,6 +7114,40 @@
     "deti"
    ],
    "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "skola-1ut5jg",
+   "source": "skola",
+   "title": "Přišli jsme k vám na koledu",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1",
+   "description": "4. a 5. ročník\nNávštěva ostopovických seniorů.",
+   "image": "",
+   "categories": [
+    "deti",
+    "kultura",
+    "seniori"
+   ],
+   "added": "2026-12-02T08:00:24.353Z"
+  },
+  {
+   "id": "obec-5prnis",
+   "source": "obec",
+   "title": "Betlémské světlo v Ostopovicích",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.ostopovice.cz/kalendar-akci/betlemske-svetlo-v-ostopovicich",
+   "description": "",
+   "image": "https://www.ostopovice.cz/image.php?nid=18899&oid=14151465&width=590&height=796",
+   "categories": [
+    "obec"
+   ],
+   "added": "2026-12-07T15:26:43.159Z"
   },
   {
    "id": "knihovna-fb3yam",
@@ -6731,6 +7209,40 @@
    "added": "2026-10-08T02:14:18.000Z"
   },
   {
+   "id": "skola-tictsv",
+   "source": "skola",
+   "title": "Oslava slunovratu",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1",
+   "description": "2. ročník\nZačátek po divadelním představení, s možností přespání ve škole.",
+   "image": "",
+   "categories": [
+    "deti",
+    "kultura"
+   ],
+   "added": "2026-12-02T08:00:24.353Z"
+  },
+  {
+   "id": "skola-1xqjplu",
+   "source": "skola",
+   "title": "O dvanácti měsíčkách",
+   "start": "2026-12-21T16:00:00.000Z",
+   "end": "2026-12-21T16:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1",
+   "description": "Vystoupení OKD pro rodiče i děti, od 17:00,\n(délka představení cca 30 minut).",
+   "image": "",
+   "categories": [
+    "deti",
+    "kultura"
+   ],
+   "added": "2026-12-02T08:00:24.353Z"
+  },
+  {
    "id": "knihovna-l0efdh",
    "source": "knihovna",
    "title": "Pilates & zdravá záda",
@@ -6770,6 +7282,26 @@
    "added": "2026-10-12T10:10:29.283Z"
   },
   {
+   "id": "skola-w89hn0",
+   "source": "skola",
+   "title": "Společné setkání ve stodole",
+   "start": "2026-12-22T10:15:00.000Z",
+   "end": "2026-12-22T10:15:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1",
+   "description": "Krátký společný program od 11.15.",
+   "image": "",
+   "categories": [
+    "kultura",
+    "deti"
+   ],
+   "originalStart": "2026-12-22",
+   "originalEnd": "2026-12-22",
+   "originalAllDay": true,
+   "added": "2026-11-30T15:30:18.443Z"
+  },
+  {
    "id": "nezarazene-mxxab3",
    "source": "nezarazene",
    "title": "Svoz komunálního odpadu",
@@ -6794,7 +7326,7 @@
   {
    "id": "nezarazene-18rc5up",
    "source": "nezarazene",
-   "title": "Bohoslužba: Mše svatá",
+   "title": "Mše svatá",
    "start": "2026-12-23T17:00:00.000Z",
    "end": "2026-12-23T18:00:00.000Z",
    "allDay": false,
@@ -6850,9 +7382,9 @@
    "id": "pripravovane-vdnv5i",
    "source": "pripravovane",
    "title": "Betlémské světlo",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "allDay": true,
+   "start": "2026-12-24T09:00:00.000Z",
+   "end": "2026-12-24T10:30:00.000Z",
+   "allDay": false,
    "location": "Kaple sv. Jana Křtitele",
    "url": "",
    "description": "",
@@ -6866,6 +7398,9 @@
     "cirkev",
     "deti"
    ],
+   "originalStart": "2026-12-24",
+   "originalEnd": "2026-12-24",
+   "originalAllDay": true,
    "added": "2026-10-08T14:26:43.000Z"
   },
   {
@@ -6900,9 +7435,9 @@
    "id": "pripravovane-1jk17de",
    "source": "pripravovane",
    "title": "Výstava ostopovického betlému",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "allDay": true,
+   "start": "2026-12-26T14:00:00.000Z",
+   "end": "2026-12-26T17:00:00.000Z",
+   "allDay": false,
    "location": "Kaple sv. Jana Křtitele",
    "url": "",
    "description": "",
@@ -6917,6 +7452,9 @@
     "cirkev",
     "kultura"
    ],
+   "originalStart": "2026-12-26",
+   "originalEnd": "2026-12-26",
+   "originalAllDay": true,
    "added": "2026-11-16T03:00:36.548Z"
   },
   {
@@ -6981,7 +7519,7 @@
   {
    "id": "nezarazene-13no6kx",
    "source": "nezarazene",
-   "title": "Bohoslužba: Mše svatá",
+   "title": "Mše svatá",
    "start": "2026-12-30T17:00:00.000Z",
    "end": "2026-12-30T18:00:00.000Z",
    "allDay": false,
@@ -7020,20 +7558,6 @@
    "added": "2026-10-08T02:14:18.000Z"
   },
   {
-   "id": "svatky-1czmhhu",
-   "source": "svatky",
-   "title": "Den obnovy samostatného českého státu",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "allDay": true,
-   "location": "",
-   "url": "",
-   "description": "Státní svátek",
-   "image": "",
-   "categories": [],
-   "added": "2026-10-07T22:43:36.000Z"
-  },
-  {
    "id": "svatky-14rwgfa",
    "source": "svatky",
    "title": "Nový rok",
@@ -7048,12 +7572,26 @@
    "added": "2026-10-07T22:43:36.000Z"
   },
   {
-   "id": "pripravovane-1w5yr9q",
-   "source": "pripravovane",
-   "title": "Novoroční procházka",
+   "id": "svatky-1czmhhu",
+   "source": "svatky",
+   "title": "Den obnovy samostatného českého státu",
    "start": "2027-01-01",
    "end": "2027-01-01",
    "allDay": true,
+   "location": "",
+   "url": "",
+   "description": "Státní svátek",
+   "image": "",
+   "categories": [],
+   "added": "2026-10-07T22:43:36.000Z"
+  },
+  {
+   "id": "pripravovane-1w5yr9q",
+   "source": "pripravovane",
+   "title": "Novoroční procházka",
+   "start": "2027-01-01T09:00:00.000Z",
+   "end": "2027-01-01T09:00:00.000Z",
+   "allDay": false,
    "location": "",
    "url": "",
    "description": "",
@@ -7064,7 +7602,97 @@
    "categories": [
     "sport"
    ],
+   "note": "sraz u Sokolovny",
+   "originalStart": "2027-01-01",
+   "originalEnd": "2027-01-01",
+   "originalAllDay": true,
    "added": "2026-11-16T02:53:16.979Z"
+  },
+  {
+   "id": "nezarazene-2qxy33",
+   "source": "nezarazene",
+   "title": "Malá kopaná",
+   "start": "2027-01-03T16:00:00.000Z",
+   "end": "2027-01-03T17:30:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna (venkovní hřiště)",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "Marek Vašák tel. +420 724 063 294 - muži všech věkových kategorií.\n\n #fotbal",
+   "image": "",
+   "icon": "ball-football",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-1on61ys",
+   "source": "nezarazene",
+   "title": "Cvičení ženy",
+   "start": "2027-01-03T18:00:00.000Z",
+   "end": "2027-01-03T19:00:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "cvičitelka Ivana Budíková",
+   "image": "",
+   "icon": "stretching-2",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-yewcg2",
+   "source": "nezarazene",
+   "title": "Svoz pytlového odpadu",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.ostopovice.cz/odpadove-hospodarstvi#pytlovy_sber_odpadu",
+   "description": "",
+   "image": "",
+   "icon": "moneybag",
+   "important": true,
+   "recurring": true,
+   "tagCategories": [
+    "obec"
+   ],
+   "categories": [
+    "obec"
+   ],
+   "added": "2026-10-12T10:10:29.283Z"
+  },
+  {
+   "id": "nezarazene-18lvp2h",
+   "source": "nezarazene",
+   "title": "Svoz komunálního odpadu",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.ostopovice.cz/odpadove-hospodarstvi",
+   "description": "",
+   "image": "",
+   "icon": "trash",
+   "important": true,
+   "recurring": true,
+   "tagCategories": [
+    "obec"
+   ],
+   "categories": [
+    "obec"
+   ],
+   "added": "2026-10-12T10:10:29.283Z"
   },
   {
    "id": "knihovna-z4wk20",
@@ -7101,6 +7729,27 @@
    "added": "2026-11-04T23:15:22.171Z"
   },
   {
+   "id": "nezarazene-1rj80xj",
+   "source": "nezarazene",
+   "title": "Cvičení ženy",
+   "start": "2027-01-06T17:30:00.000Z",
+   "end": "2027-01-06T18:30:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "rehabilitační cvičení, cvičitelka Jana Spiříková",
+   "image": "",
+   "icon": "stretching-2",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
    "id": "pripravovane-1u78fs0",
    "source": "pripravovane",
    "title": "Tříkrálová sbírka",
@@ -7120,6 +7769,27 @@
     "cirkev"
    ],
    "added": "2026-11-12T19:38:07.486Z"
+  },
+  {
+   "id": "nezarazene-8du8v4",
+   "source": "nezarazene",
+   "title": "Cvičení ženy",
+   "start": "2027-01-10T18:00:00.000Z",
+   "end": "2027-01-10T19:00:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "cvičitelka Ivana Budíková",
+   "image": "",
+   "icon": "stretching-2",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
   },
   {
    "id": "knihovna-1ulvu99",
@@ -7151,6 +7821,27 @@
    "description": "Základy hatha a fyzio jógy, principy zdravého pohybu s Adélou Rujzl. Děti jako doprovod vítány. Vstupné 100 Kč (dítě zdarma).",
    "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
    "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-9gn7ml",
+   "source": "nezarazene",
+   "title": "Cvičení ženy",
+   "start": "2027-01-13T17:30:00.000Z",
+   "end": "2027-01-13T18:30:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "rehabilitační cvičení, cvičitelka Jana Spiříková",
+   "image": "",
+   "icon": "stretching-2",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
    "categories": [
     "sport"
    ],
@@ -7192,6 +7883,71 @@
    "added": "2026-11-17T00:15:28.587Z"
   },
   {
+   "id": "nezarazene-19fr7wp",
+   "source": "nezarazene",
+   "title": "Cvičení ženy",
+   "start": "2027-01-17T18:00:00.000Z",
+   "end": "2027-01-17T19:00:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "cvičitelka Ivana Budíková",
+   "image": "",
+   "icon": "stretching-2",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-1xxc44r",
+   "source": "nezarazene",
+   "title": "Svoz pytlového odpadu",
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.ostopovice.cz/odpadove-hospodarstvi#pytlovy_sber_odpadu",
+   "description": "",
+   "image": "",
+   "icon": "moneybag",
+   "important": true,
+   "recurring": true,
+   "tagCategories": [
+    "obec"
+   ],
+   "categories": [
+    "obec"
+   ],
+   "added": "2026-10-12T10:10:29.283Z"
+  },
+  {
+   "id": "nezarazene-f6vijh",
+   "source": "nezarazene",
+   "title": "Svoz komunálního odpadu",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.ostopovice.cz/odpadove-hospodarstvi",
+   "description": "",
+   "image": "",
+   "icon": "trash",
+   "important": true,
+   "recurring": true,
+   "tagCategories": [
+    "obec"
+   ],
+   "categories": [
+    "obec"
+   ],
+   "added": "2026-10-12T10:10:29.283Z"
+  },
+  {
    "id": "knihovna-8n0zo0",
    "source": "knihovna",
    "title": "Lit jóga",
@@ -7203,6 +7959,27 @@
    "description": "Základy hatha a fyzio jógy, principy zdravého pohybu s Adélou Rujzl. Děti jako doprovod vítány. Vstupné 100 Kč (dítě zdarma).",
    "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
    "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-1uh1nmn",
+   "source": "nezarazene",
+   "title": "Cvičení ženy",
+   "start": "2027-01-20T17:30:00.000Z",
+   "end": "2027-01-20T18:30:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "rehabilitační cvičení, cvičitelka Jana Spiříková",
+   "image": "",
+   "icon": "stretching-2",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
    "categories": [
     "sport"
    ],
@@ -7229,6 +8006,44 @@
    "added": "2026-11-04T23:15:22.171Z"
   },
   {
+   "id": "nezarazene-e4xl2b",
+   "source": "nezarazene",
+   "title": "Cvičení ženy",
+   "start": "2027-01-24T18:00:00.000Z",
+   "end": "2027-01-24T19:00:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "cvičitelka Ivana Budíková",
+   "image": "",
+   "icon": "stretching-2",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "knihovna-fl14kx",
+   "source": "knihovna",
+   "title": "Josef Koudelka v denících / přednáška",
+   "start": "2027-01-26T17:00:00.000Z",
+   "end": "2027-01-26T18:30:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/josef-koudelka-v-denicich-prednaska",
+   "description": "Tomáš Pospěch, kurátor Uměleckoprůmyslového musea v Praze, který se stará o sbírku Josefa Koudelky, a editor knihy Josef Koudelka: Deníky bude vyprávět o okolnostech vzniku knih, o spolupráci s Josefem Koudelkou na dalších projektech i o společném cestování Josefa Koudelky s Jaroslavem Pulicarem.",
+   "image": "https://static.wixstatic.com/media/6e4a73_7541946c908e44d8b3de04c2409297f9~mv2.jpg",
+   "categories": [
+    "kultura",
+    "vzdelavani"
+   ],
+   "added": "2026-12-03T12:38:17.342Z"
+  },
+  {
    "id": "knihovna-6ivxg9",
    "source": "knihovna",
    "title": "Lit jóga",
@@ -7240,6 +8055,48 @@
    "description": "Základy hatha a fyzio jógy, principy zdravého pohybu s Adélou Rujzl. Děti jako doprovod vítány. Vstupné 100 Kč (dítě zdarma).",
    "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
    "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-1bo4td6",
+   "source": "nezarazene",
+   "title": "Cvičení ženy",
+   "start": "2027-01-27T17:30:00.000Z",
+   "end": "2027-01-27T18:30:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "rehabilitační cvičení, cvičitelka Jana Spiříková",
+   "image": "",
+   "icon": "stretching-2",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-k0toct",
+   "source": "nezarazene",
+   "title": "Cvičení ženy",
+   "start": "2027-01-31T18:00:00.000Z",
+   "end": "2027-01-31T19:00:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "cvičitelka Ivana Budíková",
+   "image": "",
+   "icon": "stretching-2",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
    "categories": [
     "sport"
    ],
@@ -7299,6 +8156,22 @@
     "kultura"
    ],
    "added": "2026-11-04T23:15:22.171Z"
+  },
+  {
+   "id": "knihovna-1vjgdu5",
+   "source": "knihovna",
+   "title": "Tajemství brněnského podzemí: Jakubské náměstí a Kostnice u sv. Jakuba III.",
+   "start": "2027-03-04T17:00:00.000Z",
+   "end": "2027-03-04T19:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/tajemstvi-brnenskeho-podzemi-jakubske-namesti-a-kostnice-u-sv-jakuba-iii",
+   "description": "Třetí část přednášky Aleše Svobody o nejbizarnějším nálezu brněnského podzemí. Historie objevení kostnice pod bývalým svatojakubským hřbitovem, který byl založen na místě dnešního Jakubského náměstí, i zajímavosti související s pohřbíváním a pohřebními rituály.",
+   "image": "https://static.wixstatic.com/media/6e4a73_844158cb120744f1adca110551034ed7~mv2.jpg",
+   "categories": [
+    "vzdelavani"
+   ],
+   "added": "2026-11-17T23:31:29.219Z"
   },
   {
    "id": "pripravovane-o73ikv",
@@ -8473,7 +9346,7 @@
    "start": "2027-12-05",
    "end": "2027-12-05",
    "allDay": true,
-   "location": "park na Osvobození",
+   "location": "U Kaple",
    "url": "",
    "description": "",
    "image": "",
@@ -8483,6 +9356,7 @@
    "categories": [
     "deti"
    ],
+   "originalLocation": "park na Osvobození",
    "added": "2026-11-16T03:00:36.548Z"
   },
   {
@@ -8517,6 +9391,120 @@
     "zabava"
    ],
    "added": "2026-11-04T23:15:22.171Z"
+  },
+  {
+   "id": "svatky-1307yow",
+   "source": "svatky",
+   "title": "Štědrý den",
+   "start": "2027-12-24",
+   "end": "2027-12-24",
+   "allDay": true,
+   "location": "",
+   "url": "",
+   "description": "Státní svátek",
+   "image": "",
+   "categories": [],
+   "added": "2026-11-22T12:37:00.553Z"
+  },
+  {
+   "id": "pripravovane-zjaazp",
+   "source": "pripravovane",
+   "title": "Betlémské světlo",
+   "start": "2027-12-24",
+   "end": "2027-12-24",
+   "allDay": true,
+   "location": "Kaple sv. Jana Křtitele",
+   "url": "",
+   "description": "",
+   "image": "",
+   "tagCategories": [
+    "deti",
+    "cirkev"
+   ],
+   "categories": [
+    "deti",
+    "cirkev"
+   ],
+   "added": "2026-11-19T13:12:30.445Z"
+  },
+  {
+   "id": "svatky-uhotpv",
+   "source": "svatky",
+   "title": "1. svátek vánoční",
+   "start": "2027-12-25",
+   "end": "2027-12-25",
+   "allDay": true,
+   "location": "",
+   "url": "",
+   "description": "Státní svátek",
+   "image": "",
+   "categories": [],
+   "added": "2026-11-22T12:37:00.553Z"
+  },
+  {
+   "id": "svatky-n3px32",
+   "source": "svatky",
+   "title": "2. svátek vánoční",
+   "start": "2027-12-26",
+   "end": "2027-12-26",
+   "allDay": true,
+   "location": "",
+   "url": "",
+   "description": "Státní svátek",
+   "image": "",
+   "categories": [],
+   "added": "2026-11-22T12:37:00.553Z"
+  },
+  {
+   "id": "pripravovane-eqtgwy",
+   "source": "pripravovane",
+   "title": "Výstava ostopovického betlému",
+   "start": "2027-12-26",
+   "end": "2027-12-26",
+   "allDay": true,
+   "location": "Kaple sv. Jana Křtitele",
+   "url": "",
+   "description": "",
+   "image": "",
+   "tagCategories": [
+    "deti",
+    "cirkev",
+    "kultura"
+   ],
+   "categories": [
+    "deti",
+    "cirkev",
+    "kultura"
+   ],
+   "added": "2026-11-21T12:41:08.498Z"
+  },
+  {
+   "id": "svatky-1ahomgy",
+   "source": "svatky",
+   "title": "Den obnovy samostatného českého státu",
+   "start": "2028-01-01",
+   "end": "2028-01-01",
+   "allDay": true,
+   "location": "",
+   "url": "",
+   "description": "Státní svátek",
+   "image": "",
+   "categories": [],
+   "added": "2026-11-27T00:36:54.393Z"
+  },
+  {
+   "id": "svatky-s3cqgw",
+   "source": "svatky",
+   "title": "Nový rok",
+   "start": "2028-01-01",
+   "end": "2028-01-01",
+   "allDay": true,
+   "location": "",
+   "url": "",
+   "description": "Státní svátek",
+   "image": "",
+   "categories": [],
+   "added": "2026-11-27T00:36:54.393Z"
   }
  ]
 }
