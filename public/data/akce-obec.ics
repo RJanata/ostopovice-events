@@ -253,6 +253,16 @@ DESCRIPTION:Zdroj: Nezařazené
 CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT
+UID:obec-5prnis@ostopovice-events
+DTSTAMP:20261207T152643Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Betlémské světlo v Ostopovicích
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/betlemske-svetlo-v-ostopovicich
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
 UID:nezarazene-1pqulka@ostopovice-events
 DTSTAMP:20261012T101029Z
 DTSTART;VALUE=DATE:20261222

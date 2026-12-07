@@ -203,22 +203,6 @@
  ],
  "events": [
   {
-   "id": "knihovna-1x6tq6",
-   "source": "knihovna",
-   "title": "Ke kořenům / jógový workshop s Klárou",
-   "start": "2025-11-01T09:00:00.000Z",
-   "end": "2025-11-01T11:00:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/ke-korenum-jogovy-workshop-s-klarou",
-   "description": "Blíží se období dušiček, a tak je dobré se na chvíli zastavit a uvědomit si, že jsme tu díky našim předkům. Spojit se s nimi v tiché meditaci a zapustit své kořeny hlouběji do země.",
-   "image": "https://static.wixstatic.com/media/6e4a73_0dc814c32f6849d1bb7a9ca505c5e60f~mv2.jpg",
-   "categories": [
-    "sport"
-   ],
-   "added": "2026-10-07T22:43:36.000Z"
-  },
-  {
    "id": "knihovna-1tx4uf5",
    "source": "knihovna",
    "title": "Pilates & zdravá záda",
@@ -3888,6 +3872,22 @@
    "added": "2026-10-08T08:57:48.000Z"
   },
   {
+   "id": "nezarazene-qi21ye",
+   "source": "nezarazene",
+   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
+   "start": "2026-10-07T16:30:00.000Z",
+   "end": "2026-10-07T16:30:00.000Z",
+   "allDay": false,
+   "location": "Restaurace U Volejníků",
+   "url": "https://www.facebook.com/events/1454231353296252",
+   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
+   "image": "",
+   "categories": [
+    "ostatni"
+   ],
+   "added": "2026-10-08T02:28:26.000Z"
+  },
+  {
    "id": "nezarazene-62g964",
    "source": "nezarazene",
    "title": "Cvičení ženy",
@@ -3907,22 +3907,6 @@
     "sport"
    ],
    "added": "2026-10-08T02:14:18.000Z"
-  },
-  {
-   "id": "nezarazene-qi21ye",
-   "source": "nezarazene",
-   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
-   "start": "2026-10-07T16:30:00.000Z",
-   "end": "2026-10-07T16:30:00.000Z",
-   "allDay": false,
-   "location": "Restaurace U Volejníků",
-   "url": "https://www.facebook.com/events/1454231353296252",
-   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
-   "image": "",
-   "categories": [
-    "ostatni"
-   ],
-   "added": "2026-10-08T02:28:26.000Z"
   },
   {
    "id": "knihovna-nmnfay",
@@ -7148,6 +7132,22 @@
     "seniori"
    ],
    "added": "2026-12-02T08:00:24.353Z"
+  },
+  {
+   "id": "obec-5prnis",
+   "source": "obec",
+   "title": "Betlémské světlo v Ostopovicích",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.ostopovice.cz/kalendar-akci/betlemske-svetlo-v-ostopovicich",
+   "description": "",
+   "image": "https://www.ostopovice.cz/image.php?nid=18899&oid=14151465&width=590&height=796",
+   "categories": [
+    "obec"
+   ],
+   "added": "2026-12-07T15:26:43.159Z"
   },
   {
    "id": "knihovna-fb3yam",

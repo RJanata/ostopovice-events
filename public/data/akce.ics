@@ -8,42 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:nezarazene-ubr66k@ostopovice-events
-DTSTAMP:20261008T085748Z
-DTSTART:20261007T160000Z
-DTEND:20261007T170000Z
-SUMMARY:Mše svatá
-LOCATION:Kaple sv. Jana Křtitele
-DESCRIPTION:Zdroj: Nezařazené
-URL:https://farnost.troubsko.cz/
-CATEGORIES:Církev
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-62g964@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20261007T163000Z
-DTEND:20261007T173000Z
-SUMMARY:Cvičení ženy
-LOCATION:Sokolovna
-DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
- roj: Nezařazené
-URL:https://www.ostopovice.cz/spolky-a-kluby
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-qi21ye@ostopovice-events
-DTSTAMP:20261008T022826Z
-DTSTART:20261007T163000Z
-DTEND:20261007T163000Z
-SUMMARY:Společně pro Ostopovice: Společně na pivo (nebo limo)
-LOCATION:Restaurace U Volejníků
-DESCRIPTION:Zaujal vás náš volební program\, chcete se na něco zeptat 
- nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! T
- ěšíme se na viděnou!\n\nZdroj: Nezařazené
-URL:https://www.facebook.com/events/1454231353296252
-CATEGORIES:Ostatní
-END:VEVENT
-BEGIN:VEVENT
 UID:knihovna-nmnfay@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20261008T130000Z
@@ -1887,6 +1851,16 @@ DESCRIPTION:4. a 5. ročník\nNávštěva ostopovických seniorů.\n\nZdroj
  : Škola
 URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
 CATEGORIES:Pro děti,Kultura/Umění,Senioři
+END:VEVENT
+BEGIN:VEVENT
+UID:obec-5prnis@ostopovice-events
+DTSTAMP:20261207T152643Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Betlémské světlo v Ostopovicích
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/betlemske-svetlo-v-ostopovicich
+CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-fb3yam@ostopovice-events
