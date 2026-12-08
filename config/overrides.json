@@ -405,6 +405,14 @@
       "image": "https://d3mqxrp1uqbnr4.cloudfront.net/eyJidWNrZXQiOiJidWNrZXQtbXItYXBpLXAtcHJvZCIsImtleSI6ImltYWdlc1wvdGltZWxpbmVcLzIzOTFcLzJcLzQxMzMwNThfNmIxNmIzNjYzMTNmNS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjgwMCwiZml0IjoiaW5zaWRlIn19fQ==?signature=ebcdba10e57a07da657f9ec58ab84bb32ee92d207ee9789a1d59e190507a56bf",
       "editedBy": "Radek",
       "editedAt": "2026-12-08T01:02:23.810Z"
+    },
+    "obec-5prnis": {
+      "location": "vlaková zastávka Ostopovice",
+      "start": "2026-12-19T07:54:00.000Z",
+      "end": "2026-12-19T07:54:00.000Z",
+      "allDay": false,
+      "editedBy": "Radek",
+      "editedAt": "2026-12-08T01:03:19.670Z"
     }
   }
 }
