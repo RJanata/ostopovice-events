@@ -69,6 +69,10 @@ zdroje (RSS, Wix, rozpis hřiště, Google iCal)
   `seniori`) nebo pole „Zdroj (pořadatel)“ v adminu (overrides `source`, přednost; lze vybrat i původní
   zdroj = ignorovat `#source:`). Akce pak vypadá i filtruje se jako akce toho zdroje; původní zdroj je
   v `originalSource`, id akce i série úprav v adminu se řídí původním zdrojem. Neznámý zdroj se zaloguje.
+  `#source:` uzná i doplňkový kanál vlastního zdroje (`#source: farnost-troubsko` u Nezařazených):
+  akce má ikonu a název farnosti (`feed` + `feedTag`) a je jen zástupná — jakmile farnost zveřejní
+  stejnou akci (název + den), zobrazí se jen ta oficiální (s úmyslem, BEZ štítku pravidelné → je
+  i v nejbližších akcích na úvodu obce). Admin „Zdroj (pořadatel)“ kanály nenabízí.
   Důležitá akce pro občany (svoz odpadu): `#dulezite` v popisu — v seznamu akcí žlutá karta
   na začátku dne (i pravidelná, ne ve skupině „Pravidelné“), na stránce otevíracích dob
   žlutý pruh nad přehledem Dnes/Zítra a v týdnu ikonka u míst s `"showImportant": true`

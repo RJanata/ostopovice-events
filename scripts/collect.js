@@ -234,6 +234,10 @@ function applySourceRules(event, source, rules) {
     e.source = e.originalSource;
     delete e.originalSource;
   }
+  if (e.feedTag) {
+    delete e.feed;
+    delete e.feedTag;
+  }
   const hide = source.hideLocations || [];
   if (e.location && hide.some((pattern) => new RegExp(pattern, 'i').test(e.location))) e.location = '';
   e.categories = categorize(e, source, rules);
@@ -295,6 +299,9 @@ function overrideChanges(e, overrides) {
  * admin (overrides `source`) nebo „#source: obec“ v popisu ji přesune pod ten zdroj — ikona, název,
  * filtr i .ics jako u jeho akcí. Původní zdroj zůstane v `originalSource` (id akce se nemění).
  * Admin může vybrat i původní zdroj (= ignorovat #source:). Neznámý zdroj se jen zaloguje.
+ * „#source:“ s doplňkovým kanálem vlastního zdroje („#source: farnost-troubsko“ u Nezařazených)
+ * dá akci jeho ikonu a název (`feed`, `feedTag`) — je zástupná: když kanál stejnou akci (název + den)
+ * zveřejní, nahradí ji (dedupe). Pravidelné mše z Google kalendáře tak ustoupí oficiálním s úmyslem.
  */
 function withSource(e, overrides, sources) {
   const own = e.source;
@@ -304,13 +311,16 @@ function withSource(e, overrides, sources) {
   const changes = overrideChanges(e, overrides);
   const manual = 'source' in changes && (changes.source === own || official(changes.source)) ? changes.source : null;
   let tagged = null;
+  let feed = null;
   if (e.sourceTag !== undefined) {
     const bare = (id) => id.replace(/-/g, '');
     tagged = sources.find((s) => official(s.id) && bare(s.id) === bare(e.sourceTag))?.id || null;
-    if (!tagged) log(`  ! #source: neznámý zdroj „${e.sourceTag}“ (${e.title})`);
+    if (!tagged && !e.feed) feed = byId[own].extraFeeds?.find((f) => bare(f.id) === bare(e.sourceTag)) || null;
+    if (!tagged && !feed) log(`  ! #source: neznámý zdroj „${e.sourceTag}“ (${e.title})`);
   }
   const target = manual ?? tagged ?? own;
-  return target === own ? e : { ...e, source: target, originalSource: own };
+  if (target !== own) return { ...e, source: target, originalSource: own };
+  return feed && manual === null ? { ...e, feed: feed.id, feedTag: true } : e;
 }
 
 /**
@@ -368,6 +378,15 @@ function dedupe(events, sourceOrder) {
     }
     const key = dedupeKey(e);
     const existing = byKey.get(key);
+    // zástupná akce převedená pod kanál (#source: farnost-troubsko) ustoupí stejné akci z kanálu
+    if (existing && existing.source === e.source && existing.feed && existing.feed === e.feed
+      && Boolean(existing.feedTag) !== Boolean(e.feedTag)) {
+      if (existing.feedTag) {
+        result[result.indexOf(existing)] = e;
+        byKey.set(key, e);
+      }
+      continue;
+    }
     if (existing && existing.source !== e.source) {
       existing.alsoIn = [...new Set([...(existing.alsoIn || []), e.source])];
       continue;
