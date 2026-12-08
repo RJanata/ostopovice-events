@@ -401,10 +401,11 @@ BEGIN:VEVENT
 UID:nezarazene-1lcwo9o@ostopovice-events
 DTSTAMP:20261208T223745Z
 DTSTART:20261220T120000Z
-DTEND:20261221T113000Z
+DTEND:20261220T120000Z
 SUMMARY:Vánoční turnaj ve stolním tenise
 LOCATION:TJ Sokol Ostopovice\, Osvobození 17/4\, Ostopovice
-DESCRIPTION:Pro amatéry a děti.\n\nZdroj: TJ Sokol
+DESCRIPTION:Pro amatéry a děti. Pálku a vhodnou sálovou obuv s sebou.\n
+ #i---con:ping-pong\n\nZdroj: TJ Sokol
 URL:https://www.facebook.com/photo/?fbid=1607580454507066&set=pb.1000576537
  90909.-2207520000
 CATEGORIES:Sport/Pohyb,Pro děti
