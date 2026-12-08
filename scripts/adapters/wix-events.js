@@ -47,6 +47,20 @@ function makeEvent(source, { id, seriesId, title, slug, start, end, locationName
   };
 }
 
+/**
+ * Oficiální plakát akce: obrázek na konci popisu (za ním už jen prázdné odstavce) — knihovna ho
+ * dává na konec každé akce. Je-li, nahradí ilustrační obrázek (mainImage). Popis je v novém
+ * Wix Events „bohatý text“ (description.nodes), ne HTML.
+ */
+function posterUrl(description) {
+  const nodes = description?.nodes || [];
+  let i = nodes.length - 1;
+  while (i >= 0 && nodes[i].type === 'PARAGRAPH' && !nodes[i].nodes?.length) i--;
+  const src = i >= 0 && nodes[i].type === 'IMAGE' ? nodes[i].imageData?.image?.src : null;
+  if (src?.url) return src.url;
+  return src?.id ? `https://static.wixstatic.com/media/${src.id}` : '';
+}
+
 async function fetchViaApi(source, { from }) {
   const origin = new URL(source.url).origin;
   const tokens = JSON.parse(await fetchText(`${origin}/_api/v1/access-tokens`));
@@ -86,7 +100,7 @@ async function fetchViaApi(source, { from }) {
       locationName: e.location?.name,
       address: e.location?.address?.formattedAddress,
       description: [e.shortDescription, htmlToText(e.detailedDescription)].filter(Boolean).join('\n\n'),
-      image: e.mainImage?.url,
+      image: posterUrl(e.description) || e.mainImage?.url,
     }));
 }
 
