@@ -29,15 +29,28 @@ window.OpeningHours = (function () {
     return { hours: season?.hours || {}, season };
   }
 
-  /** Pravidelné intervaly v daný den: [{ from, to, note }], prázdné = zavřeno, null = neznámé. */
-  function regularIntervals(place, day) {
+  /** Položky pravidelné doby platné v daný den (sudý/lichý týden), null = neznámé. */
+  function regularItems(place, day) {
     const { hours } = regularHours(place, day);
     if (!hours) return null;
     const week = isoWeek(day);
     return (hours[DAYS[weekdayIndex(day)]] || [])
       .map((item) => (typeof item === 'string' ? { time: item } : item))
-      .filter((item) => !item.weeks || (item.weeks === 'even') === (week % 2 === 0))
+      .filter((item) => !item.weeks || (item.weeks === 'even') === (week % 2 === 0));
+  }
+
+  /** Pravidelné intervaly v daný den: [{ from, to, note }], prázdné = zavřeno, null = neznámé. */
+  function regularIntervals(place, day) {
+    const items = regularItems(place, day);
+    return items && items.filter((item) => item.time)
       .map((item) => ({ from: item.time.split('-')[0], to: item.time.split('-')[1], note: item.note || '' }));
+  }
+
+  /** Poznámka k běžně zavřenému dni: položka bez `time` ({ "weeks": "odd", "note": "(lichý týden)" }). */
+  function closedNote(place, day) {
+    const items = regularItems(place, day);
+    if (!items || items.some((item) => item.time)) return '';
+    return items.map((item) => item.note).filter(Boolean).join(' ');
   }
 
   /** Výjimka platná pro místo v daný den (exceptions s places, starší tvar s place). */
@@ -99,6 +112,6 @@ window.OpeningHours = (function () {
 
   return {
     bigShops, dayNotice, DAYS, DAY_SHORT, keyToDate, addDays, weekdayIndex, formatShort, toMinutes, formatTime,
-    isoWeek, regularHours, regularIntervals, exceptionOn, exceptionIntervals, hoursOn, exceptionChanges,
+    isoWeek, regularHours, regularIntervals, closedNote, exceptionOn, exceptionIntervals, hoursOn, exceptionChanges,
   };
 })();

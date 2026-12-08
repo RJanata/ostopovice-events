@@ -30,6 +30,8 @@ function checkHours(hours, where, log) {
   for (const [day, list] of Object.entries(hours)) {
     if (!DAYS.includes(day)) log(`  ! otevírací doby: ${where} má neznámý den „${day}“`);
     for (const item of list) {
+      // položka bez času = zavřeno s poznámkou ({ "weeks": "odd", "note": "(lichý týden)" })
+      if (typeof item === 'object' && item.time === undefined && item.note) continue;
       const time = typeof item === 'string' ? item : item.time;
       if (!INTERVAL.test(time || '')) log(`  ! otevírací doby: ${where}, ${day}: chybný čas „${time}“`);
     }

@@ -29,7 +29,7 @@ function pragueNow() {
 }
 
 const {
-  DAY_SHORT, addDays, weekdayIndex, formatShort, toMinutes, formatTime, isoWeek, regularHours, regularIntervals,
+  DAY_SHORT, addDays, weekdayIndex, formatShort, toMinutes, formatTime, isoWeek, regularHours, regularIntervals, closedNote,
 } = window.OpeningHours; // opening-hours-core.js
 
 /** „10.–16. 11.“, přes konec měsíce „30. 11. – 6. 12.“ */
@@ -170,11 +170,14 @@ const intervalsText = (list) => (list === null ? 'neznámá' : list.length
  * Časy dne. V kartě, kde má některý den dopoledne i odpoledne, jsou dva sloupce:
  * dopolední intervaly vlevo, odpolední vpravo — ať jsou stejné časy pod sebou.
  */
-function timesHtml(intervals, twoColumns, info = '', { spanFullDay = false } = {}) {
+function timesHtml(intervals, twoColumns, info = '', { spanFullDay = false, note = '' } = {}) {
   if (!intervals) return '<span class="hours-day__closed">?</span>';
   // info = text běžné doby u výjimky: ikonka „i“ vlevo od první (nebo jediné) hodnoty
-  // zavřeno výjimkou = slovem „zavřeno“, běžně zavřený den = dlouhá pomlčka
-  if (!intervals.length) return `<span class="hours-day__closed">${infoIcon(info)}${info ? 'zavřeno' : '—'}</span>`;
+  // zavřeno výjimkou = slovem „zavřeno“, běžně zavřený den = dlouhá pomlčka (s poznámkou pod ní jako u doby)
+  if (!intervals.length) {
+    return `<span class="hours-day__closed hours-day__interval">${infoIcon(info)}${info ? 'zavřeno' : '—'}`
+      + `${!info && note ? `<small>${escapeHtml(note)}</small>` : ''}</span>`;
+  }
   if (!twoColumns || intervals.length > 2) return intervals.map((i, n) => intervalHtml(i, n ? '' : info)).join('');
   // denní přehled: jedna doba přes poledne (od rána do odpoledne) uprostřed přes oba sloupce
   if (spanFullDay && intervals.length === 1 && toMinutes(intervals[0].from) < NOON && toMinutes(intervals[0].to) > NOON + 60) {
@@ -226,7 +229,7 @@ function placeCard(place, weekStart, now, { labelRow }) {
       ? ` data-day-key="${escapeHtml(key)}" role="button" tabindex="0" aria-expanded="${open}"` : '';
     return `<li class="${classes}${details ? ' hours-day--expandable' : ''}${open ? ' hours-day--open' : ''}" title="${escapeHtml(title)}"${expandable}>
         <span class="hours-day__name"><span class="hours-day__weekday">${DAY_SHORT[i]}</span><small class="hours-day__date"><span>${Number(day.slice(8))}.</span><span>${Number(day.slice(5, 7))}.</span></small>${importantIcons(place, day)}${eventsIcon(place, day)}</span>
-        <span class="hours-day__times"${regularInfo ? ` title="${escapeHtml(regularInfo)}"` : ''}>${timesHtml(intervals, twoColumns, regularInfo)}</span>
+        <span class="hours-day__times"${regularInfo ? ` title="${escapeHtml(regularInfo)}"` : ''}>${timesHtml(intervals, twoColumns, regularInfo, { note: closedNote(place, day) })}</span>
         ${exception?.note ? `<span class="hours-day__note">${escapeHtml(exception.note)}</span>` : ''}
         ${details ? `<ul class="hours-day__details"${open ? '' : ' hidden'}>${details}</ul>` : ''}
       </li>`;
@@ -342,7 +345,7 @@ function todayRow(place, day, now, { showStatus, twoColumns }) {
       <span class="today-row__icon">${categoryIcon(place)}</span>
       <span class="today-row__name">${title}${place.village ? ` <small>(${escapeHtml(place.village)})</small>` : ''}</span>
       <span class="today-row__status">${showStatus && known ? statusBadge(openStatus(place, now)) : ''}</span>
-      <span class="hours-day__times today-row__times"${regularInfo ? ` title="${escapeHtml(regularInfo)}"` : ''}>${known ? timesHtml(intervals, twoColumns, regularInfo, { spanFullDay: true }) : '<span class="hours-day__closed">neznámá</span>'}</span>
+      <span class="hours-day__times today-row__times"${regularInfo ? ` title="${escapeHtml(regularInfo)}"` : ''}>${known ? timesHtml(intervals, twoColumns, regularInfo, { spanFullDay: true, note: closedNote(place, day) }) : '<span class="hours-day__closed">neznámá</span>'}</span>
       ${events.length ? `<ul class="today-row__events">${events.map((e) => `<li><a href="./#d=${day}">${ICON_EVENT}${e.time ? `<span class="today-row__event-time">${escapeHtml(e.time)}</span> ` : ''}${escapeHtml(e.title)}</a></li>`).join('')}</ul>` : ''}
       ${exception?.note ? `<span class="hours-day__note">${escapeHtml(exception.note)}</span>` : ''}
       ${details ? `<ul class="hours-day__details"${open ? '' : ' hidden'}>${details}</ul>` : ''}

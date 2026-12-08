@@ -106,7 +106,8 @@ celý týden ukazuje panely míst se šipkami týdnů. Filtr Obec / Pohostinstv�
 
 - **`config/opening-hours.json`** — místa a pravidelná otevírací doba (upravuje se v gitu).
   `hours` = dny `mon`–`sun`, interval `"08:00-12:00"` nebo `{ "time", "weeks": "even"|"odd", "note" }`
-  (sudý/lichý ISO týden — sběrný dvůr v zimě); chybějící den = zavřeno, `hours: null` = zatím neznámé.
+  (sudý/lichý ISO týden — sběrný dvůr v zimě); položka bez `time`, jen s `note` (a `weeks`) = ten den
+  zavřeno s poznámkou pod pomlčkou; chybějící den = zavřeno, `hours: null` = zatím neznámé.
   `seasons` = jiná doba podle části roku (`from`/`to` jako `MM-DD`). `checked` = odkud a kdy je údaj
   převzatý (jen pro nás, na web nejde).
   Dál u místa: `address` (na webu jen číslo orientační, odkaz na mapu s celou adresou), `phone`, `web`,
