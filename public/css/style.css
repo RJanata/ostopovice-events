@@ -290,6 +290,7 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 
 .event {
   /* sloupec času: „17:00 / – 18:30“ se vejde, rozsah vícedenní akce se zalomí */
+  position: relative;
   display: grid; grid-template-columns: 68px 1fr; gap: 4px 12px;
   padding: 12px 14px; margin-bottom: 8px;
   background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--icon-color, var(--accent));
@@ -310,10 +311,14 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
   background: none; color: var(--muted); cursor: pointer;
 }
 .event__ics:has(+ .event__image) { margin-right: 0; }
+/* náhled plakátu: vpravo, stejně daleko od okraje karty zprava, shora i zdola (vycentrovaný; karta je
+   aspoň tak vysoká, u vysoké karty s rozbalenými podrobnostmi zůstane nahoře); text má vpravo místo.
+   --thumb-ratio nastaví app.js (fitThumb) u plakátu na šířku */
+.event--image { --thumb-h: 72px; --thumb-gap: 12px; min-height: calc(var(--thumb-h) + 2 * var(--thumb-gap) + 2px); }
+.event--image .event__body { padding-right: calc(var(--thumb-h) * var(--thumb-ratio, 1) + var(--thumb-gap)); }
 .event__image {
-  /* --thumb-ratio nastaví app.js (fitThumb) u plakátu na šířku */
-  --thumb-h: 72px;
-  display: block; flex: none; width: calc(var(--thumb-h) * var(--thumb-ratio, 1)); height: var(--thumb-h); padding: 0; margin: -4px -6px -4px 0;
+  position: absolute; right: var(--thumb-gap); top: clamp(var(--thumb-gap), calc(50% - var(--thumb-h) / 2), 20px);
+  display: block; width: calc(var(--thumb-h) * var(--thumb-ratio, 1)); height: var(--thumb-h); padding: 0; margin: 0;
   border: 1px solid var(--border); border-radius: 6px; overflow: hidden; background: var(--surface-2); cursor: zoom-in;
 }
 .event__image img { display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -577,7 +582,14 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
   .search { max-width: none; }
   .event { grid-template-columns: 1fr; }
   .event__aside { gap: 6px; margin-left: 8px; }
-  .event__image { --thumb-h: 56px; }
+  /* mobil: náhled nahoře vpravo (12 px shora i zprava) a text pod ním přes celou šířku (místo
+     pro náhled drží neviditelný plovoucí blok); vycentrování by kartu zbytečně natáhlo */
+  .event--image { --thumb-h: 56px; }
+  .event--image .event__body { padding-right: 0; }
+  .event--image .event__body::before {
+    content: ""; float: right; width: calc(var(--thumb-h) * var(--thumb-ratio, 1) + 8px); height: var(--thumb-h);
+  }
+  .event__image { top: var(--thumb-gap); }
   /* čas až pod názvem (event__when), sloupec s časem skrytý */
   .event__time { display: none; }
   .event__when { display: block; margin-top: 1px; font-variant-numeric: tabular-nums; font-weight: 600; font-size: 0.85rem; }
@@ -685,6 +697,8 @@ html.embed--upcoming body { font-size: 1rem; }
    názvy jako texty v ostatních boxech úvodu (25 px), v mobilním rozložení 18 px jako tam */
 html.embed--upcoming.embed--wide .event__title, html.embed--upcoming.embed--wide .event-strip__title { font-size: 1.4rem; }
 html.embed--upcoming.embed--wide .event-strip__title .cat-icon { width: 24px; height: 24px; }
+/* větší písmo = vyšší karta → větší náhled plakátu, ať má od okraje všude stejně */
+html.embed--upcoming.embed--wide .event--image { --thumb-h: 92px; }
 /* data a časy barvou dat na úvodu obce (Úřední deska), i u víkendů a svátků */
 html.embed--upcoming .day__heading > span:not(.day__relative):not(.day__holiday):not(.day__shops),
 html.embed--upcoming .event__time { color: rgb(61 129 140); }

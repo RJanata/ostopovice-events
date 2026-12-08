@@ -469,17 +469,16 @@ function eventCard(e, day, { withDate = false, calendarLink = false } = {}) {
     .map((id) => sourcesById[id]?.name).filter(Boolean);
   const description = e.description && normalize(e.description) !== normalize(e.title)
     ? `<details class="event__details"><summary>Podrobnosti</summary><p>${linkify(e.description)}</p></details>` : '';
-  const classes = ['event', e.important && 'event--important', e.cancelled && 'event--cancelled', e._last < today && 'event--past', withDate && 'event--dated'].filter(Boolean).join(' ');
+  const classes = ['event', e.important && 'event--important', e.cancelled && 'event--cancelled', e._last < today && 'event--past', withDate && 'event--dated', e.image && 'event--image'].filter(Boolean).join(' ');
 
   return `
     <article class="${classes}" style="--icon-color:${escapeHtml(source.color)}">
       <div class="event__time">${withDate ? dateBadge(e) : ''}${timeLabel(e, day)}</div>
       <div class="event__body">
-        ${ICS_LINKS_ENABLED || e.image ? `<div class="event__aside">
-          ${ICS_LINKS_ENABLED ? `<button type="button" class="event__ics" data-ics-event="${escapeHtml(e.id)}" title="Stáhnout akci do kalendáře" aria-label="Stáhnout akci do kalendáře">
+        ${ICS_LINKS_ENABLED ? `<div class="event__aside">
+          <button type="button" class="event__ics" data-ics-event="${escapeHtml(e.id)}" title="Stáhnout akci do kalendáře" aria-label="Stáhnout akci do kalendáře">
             <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M12 12.5v5M9.5 15l2.5 2.5 2.5-2.5"/></svg>
-          </button>` : ''}
-          ${imageThumb(e)}
+          </button>
         </div>` : ''}
         <h3 class="event__title">${eventIcon(e)}${title}</h3>
         ${mobileWhen(e, day)}
@@ -491,6 +490,7 @@ function eventCard(e, day, { withDate = false, calendarLink = false } = {}) {
         ${e.note ? `<p class="event__note">${linkify(e.note)}</p>` : ''}
         ${description}
       </div>
+      ${imageThumb(e)}
     </article>`;
 }
 
@@ -511,7 +511,14 @@ function imageUrl(url, size) {
  */
 function fitThumb(img) {
   const ratio = img.naturalWidth / img.naturalHeight;
-  if (ratio > 1.05) img.parentElement.style.setProperty('--thumb-ratio', Math.min(ratio, 2).toFixed(3));
+  // poměr na kartě: podle něj má text vpravo místo pro náhled
+  if (ratio > 1.05) (img.closest('.event') || img.parentElement).style.setProperty('--thumb-ratio', Math.min(ratio, 2).toFixed(3));
+}
+
+/** Náhled, který se nenačte (smazaný na webu zdroje, překlep v #img:), pryč i s místem pro něj. */
+function dropThumb(img) {
+  img.closest('.event')?.classList.remove('event--image');
+  img.parentElement.remove();
 }
 
 function imageThumb(e) {
@@ -1634,7 +1641,7 @@ function setupEvents() {
 
   // obrázek, který se nenačte (smazaný na webu zdroje, překlep v #img:), náhled schová
   document.getElementById('view').addEventListener('error', (ev) => {
-    if (ev.target.matches?.('.event__image img')) ev.target.parentElement.remove();
+    if (ev.target.matches?.('.event__image img')) dropThumb(ev.target);
   }, true);
   document.getElementById('view').addEventListener('load', (ev) => {
     if (ev.target.matches?.('.event__image img')) fitThumb(ev.target);
@@ -1696,7 +1703,7 @@ function setupEvents() {
 /** Karty mimo #view (obecní / nejbližší akce): obrázek, jeho náhled a stažení do kalendáře jako v seznamu. */
 function setupCardEvents(box) {
   box.addEventListener('error', (ev) => {
-    if (ev.target.matches?.('.event__image img')) ev.target.parentElement.remove();
+    if (ev.target.matches?.('.event__image img')) dropThumb(ev.target);
   }, true);
   box.addEventListener('load', (ev) => {
     if (ev.target.matches?.('.event__image img')) fitThumb(ev.target);
