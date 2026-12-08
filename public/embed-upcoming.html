@@ -1,0 +1,26 @@
+<!doctype html>
+<!-- Nejbližší akce pro úvodní stránku webu obce (iframe v sekci „Kalendář akcí“ na www.ostopovice.cz):
+     všechny akce dnes a zítra, doplněné dalšími nejbližšími do 5 (výběr v app.js upcomingSelection).
+     Jen seznam karet — nadpis a tlačítko „všechny události“ má stránka obce. Průhledné pozadí,
+     výšku obsahu hlásí rodičovské stránce (js/embed.js). -->
+<html lang="cs" class="embed embed--upcoming">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nejbližší akce v Ostopovicích</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://kalendar.prolidiostopovice.cz/">
+  <!-- odkazy otevírat v novém okně, ne uvnitř rámečku (odkaz do kalendáře přesměruje js/embed.js) -->
+  <base target="_blank">
+  <link rel="stylesheet" href="css/style.css?v=dev">
+  <script src="js/embed.js?v=dev" defer></script>
+  <script src="js/ics-export.js?v=dev" defer></script>
+  <script src="js/opening-hours-core.js?v=dev" defer></script>
+  <script src="js/app.js?v=dev" defer></script>
+</head>
+<body>
+  <main class="wrap">
+    <section class="upcoming" id="upcoming" aria-label="Nejbližší akce"><p class="empty">Načítám akce…</p></section>
+  </main>
+</body>
+</html>

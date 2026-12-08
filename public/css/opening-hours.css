@@ -188,6 +188,9 @@
 .today__group { padding: 8px 14px 10px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); }
 .today__group-title { margin: 2px 0 4px; font-size: 0.75rem; font-weight: 700; color: var(--chip-color); text-transform: uppercase; letter-spacing: 0.05em; }
 .today__rows { list-style: none; margin: 0; padding: 0; }
+/* vložené otevírací doby (web obce): hranaté panely, řádky i fazolky Otevřeno/Zavřeno */
+.embed .hours-status, .embed .hours-shops, .embed .hours-day, .embed .hours-upcoming, .embed .today-row,
+.embed .today__tab { border-radius: 0; }
 .today-row {
   /* pevný sloupec pro stav: fazolky jsou ve všech řádcích i panelech pod sebou */
   display: grid; grid-template-columns: 22px minmax(0, 12em) 6.4em minmax(max-content, 1fr); column-gap: 10px; align-items: baseline;

@@ -64,6 +64,44 @@ function escapeHtml(text) {
   return String(text ?? '').replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
 }
 
+/**
+ * Text s odkazy (poznámka akce): escapuje HTML a udělá odkazy z
+ *   [Název](https://…)  — markdown, odkaz s vlastním textem
+ *   <https://…>         — markdown, adresa v lomených závorkách
+ *   https://… a www.…   — holá adresa; interpunkce za ní (tečka na konci věty, závorka
+ *                         kolem adresy) do odkazu nepatří
+ */
+const LINK_PATTERN = /\[([^\]\n]+)\]\(((?:https?:\/\/|www\.)[^\s()]+(?:\([^\s()]*\)[^\s()]*)*)\)|<((?:https?:\/\/|www\.)[^\s<>]+)>|((?:https?:\/\/|www\.)[^\s<>"]+)/gi;
+
+function linkHtml(url, text) {
+  const href = /^www\./i.test(url) ? `https://${url}` : url;
+  return `<a href="${escapeHtml(href)}" target="_blank" rel="noopener">${escapeHtml(text)}</a>`;
+}
+
+function linkify(text) {
+  const source = String(text ?? '');
+  let html = '';
+  let last = 0;
+  for (const m of source.matchAll(LINK_PATTERN)) {
+    html += escapeHtml(source.slice(last, m.index));
+    last = m.index + m[0].length;
+    const [, title, titledUrl, bracketUrl, bareUrl] = m;
+    if (titledUrl) { html += linkHtml(titledUrl, title); continue; }
+    if (bracketUrl) { html += linkHtml(bracketUrl, bracketUrl); continue; }
+    let url = bareUrl;
+    let tail = '';
+    for (;;) {
+      const end = url.slice(-1);
+      if (/[.,;:!?'"]/.test(end) || (end === ')' && !url.includes('('))) {
+        tail = end + tail;
+        url = url.slice(0, -1);
+      } else break;
+    }
+    html += linkHtml(url, url) + escapeHtml(tail);
+  }
+  return html + escapeHtml(source.slice(last));
+}
+
 // ---------- Příprava dat ----------
 
 /** Doplní akci o dny, přes které vede, a text pro hledání. */
@@ -171,6 +209,16 @@ function writeHash() {
 }
 
 // ---------- Filtry ----------
+
+/**
+ * Zdroj akce pro zobrazení: akce z doplňkového zdroje (extraFeeds, např. bohoslužby farnosti
+ * Troubsko u Nezařazených) má jeho ikonu a název, jinak zdroj, pod který patří.
+ */
+function eventSource(e, fallback = {}) {
+  const source = sourcesById[e.source] || fallback;
+  const feed = e.feed && source.feeds?.find((f) => f.id === e.feed);
+  return feed ? { ...source, name: feed.fullName || source.name, icon: feed.icon || source.icon } : source;
+}
 
 function sourceIcon(source, small = false) {
   return `<span class="source-icon${small ? ' source-icon--small' : ''}"><img src="icons/${escapeHtml(source.icon)}" alt=""></span>`;
@@ -379,31 +427,60 @@ function dateBadge(e) {
     + `<span class="date-badge__month">${escapeHtml(month)}</span><span class="date-badge__day">${Number(day.slice(8))}</span></span>`;
 }
 
-function eventCard(e, day, { withDate = false } = {}) {
-  const source = sourcesById[e.source] || { name: e.source, color: '#888', icon: 'test.svg' };
+/**
+ * Důležitá akce (#dulezite — svoz odpadu) jako žlutý pruh na stránce Otevírací doby (Dnes/Zítra):
+ * ikona a název od začátku řádku, bez sloupce s časem, zdroje, kategorií a ikonky odkazu.
+ */
+function importantCard(e, day) {
+  const time = timeLabel(e, day);
+  const text = `${time ? `<span class="event-strip__time">${time}</span>` : ''}${escapeHtml(e.title)}`;
+  const title = e.url ? `<a href="${escapeHtml(e.url)}" target="_blank" rel="noopener">${text}</a>` : `<span>${text}</span>`;
+  const classes = ['event-strip', e.cancelled && 'event--cancelled', e._last < today && 'event--past'].filter(Boolean).join(' ');
+  return `
+    <article class="${classes}">
+      <h3 class="event-strip__title">${eventIcon(e)}${title}</h3>
+      ${e.note ? `<p class="event__note">${linkify(e.note)}</p>` : ''}
+    </article>`;
+}
+
+// neoficiální zdroj (sources.json `unofficial`); data ze starší verze sběru pole nemají → podle id
+const isUnofficial = (s) => s?.unofficial ?? ['nezarazene', 'pripravovane'].includes(s?.id);
+
+/**
+ * Karta akce. withDate: datum v rámečku vlevo (karty mimo seznam po dnech); calendarLink: název
+ * vede do kalendáře na den akce (#d=…, ve vloženém rámečku js/embed.js přesměruje na stránku webu obce).
+ */
+function eventCard(e, day, { withDate = false, calendarLink = false } = {}) {
+  if (e.important && !withDate) return importantCard(e, day);
+  const source = eventSource(e, { name: e.source, color: '#888', icon: 'test.svg' });
   const tags = e.categories
     .map((id) => categoriesById[id])
     .filter(Boolean)
     .map((c) => `<span class="tag" style="--chip-color:${escapeHtml(c.color)}">${categoryIcon(c)}${escapeHtml(c.label)}</span>`)
     .join('');
-  const title = e.url
-    ? `<a href="${escapeHtml(e.url)}" target="_blank" rel="noopener">${escapeHtml(e.title)}\u2060${ICON_LINK}</a>`
-    : escapeHtml(e.title);
-  const alsoIn = (e.alsoIn || []).map((id) => sourcesById[id]?.name).filter(Boolean);
+  const title = calendarLink
+    ? `<a href="./#d=${escapeHtml(day)}" title="Zobrazit v kalend\u00e1\u0159i akc\u00ed">${escapeHtml(e.title)}</a>`
+    : e.url
+      ? `<a href="${escapeHtml(e.url)}" target="_blank" rel="noopener">${escapeHtml(e.title)}\u2060${ICON_LINK}</a>`
+      : escapeHtml(e.title);
+  // akce z oficiálního zdroje: „(i Nezařazené / Připravované)“ nepsat, neoficiální akci nahradila
+  const alsoIn = (e.alsoIn || [])
+    .filter((id) => isUnofficial(source) || !isUnofficial(sourcesById[id]))
+    .map((id) => sourcesById[id]?.name).filter(Boolean);
   const description = e.description && normalize(e.description) !== normalize(e.title)
-    ? `<details class="event__details"><summary>Podrobnosti</summary><p>${escapeHtml(e.description)}</p></details>` : '';
+    ? `<details class="event__details"><summary>Podrobnosti</summary><p>${linkify(e.description)}</p></details>` : '';
   const classes = ['event', e.important && 'event--important', e.cancelled && 'event--cancelled', e._last < today && 'event--past', withDate && 'event--dated'].filter(Boolean).join(' ');
 
   return `
     <article class="${classes}" style="--icon-color:${escapeHtml(source.color)}">
       <div class="event__time">${withDate ? dateBadge(e) : ''}${timeLabel(e, day)}</div>
       <div class="event__body">
-        <div class="event__aside">
-          <button type="button" class="event__ics" data-ics-event="${escapeHtml(e.id)}" title="Stáhnout akci do kalendáře" aria-label="Stáhnout akci do kalendáře">
+        ${ICS_LINKS_ENABLED || e.image ? `<div class="event__aside">
+          ${ICS_LINKS_ENABLED ? `<button type="button" class="event__ics" data-ics-event="${escapeHtml(e.id)}" title="Stáhnout akci do kalendáře" aria-label="Stáhnout akci do kalendáře">
             <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M12 12.5v5M9.5 15l2.5 2.5 2.5-2.5"/></svg>
-          </button>
+          </button>` : ''}
           ${imageThumb(e)}
-        </div>
+        </div>` : ''}
         <h3 class="event__title">${eventIcon(e)}${title}</h3>
         ${mobileWhen(e, day)}
         <div class="event__meta">
@@ -411,7 +488,7 @@ function eventCard(e, day, { withDate = false } = {}) {
           ${e.location ? `<span>${ICON_PIN}${escapeHtml(e.location)}</span>` : ''}
           <span class="event__tags">${tags}</span>
         </div>
-        ${e.note ? `<p class="event__note">${escapeHtml(e.note)}</p>` : ''}
+        ${e.note ? `<p class="event__note">${linkify(e.note)}</p>` : ''}
         ${description}
       </div>
     </article>`;
@@ -426,6 +503,15 @@ function imageUrl(url, size) {
   const wix = url.match(/^(https:\/\/static\.wixstatic\.com\/media\/)([^/?#]+)$/);
   if (!wix) return url;
   return `${wix[1]}${wix[2]}/v1/fit/w_${size},h_${size},q_85,enc_auto/${wix[2]}`;
+}
+
+/**
+ * Plakát na šířku má náhled na šířku (výška stejná, poměr stran nejvýš 2:1); na výšku
+ * zůstává čtvercový výřez. Poměr známe až po stažení náhledu → posluchač 'load' v setupu.
+ */
+function fitThumb(img) {
+  const ratio = img.naturalWidth / img.naturalHeight;
+  if (ratio > 1.05) img.parentElement.style.setProperty('--thumb-ratio', Math.min(ratio, 2).toFixed(3));
 }
 
 function imageThumb(e) {
@@ -590,18 +676,18 @@ function groupLabel(name, count) {
  * Karty akcí jednoho dne. Pravidelné akce (cvičení, kurzy…) jsou sbalené do jednoho
  * řádku na konci dne; při hledání se rozbalí, aby bylo vidět, co se našlo.
  */
-function dayEvents(list, day) {
+function dayEvents(list, day, cardOptions = {}) {
   const sorted = [...list].sort(compareEvents);
   // důležité akce (#dulezite — svoz odpadu) první a zvýrazněné, i pravidelné (ve skupině by zapadly)
   const important = sorted.filter((e) => e.important);
   const single = sorted.filter((e) => !e.recurring && !e.important);
   const regular = sorted.filter((e) => e.recurring && !e.important);
-  let html = [...important, ...single].map((e) => eventCard(e, day)).join('');
+  let html = [...important, ...single].map((e) => eventCard(e, day, cardOptions)).join('');
   if (regular.length) {
     const names = [...new Set(regular.map((e) => e.title))].join(', ');
     html += `<details class="day__regular"${state.query ? ' open' : ''}>
         <summary>${groupLabel('Pravidelné', regular.length)}<span class="day__group-names">${escapeHtml(names)}</span></summary>
-        ${regular.map((e) => eventCard(e, day)).join('')}
+        ${regular.map((e) => eventCard(e, day, cardOptions)).join('')}
       </details>`;
   }
   return html;
@@ -910,7 +996,7 @@ function renderMonth(events, holidays) {
       }
       const { lane } = item;
       const { e } = item;
-      const src = sourcesById[e.source] || {};
+      const src = eventSource(e);
       const time = e.allDay || item.before ? '' : `${timeFormatter.format(new Date(e.start))} `;
       const classes = ['month__pill',
         item.to > item.from && 'month__pill--multi',
@@ -1121,6 +1207,78 @@ function renderMunicipal() {
     : '<p class="empty municipal__empty">Obec teď nemá naplánované žádné akce.</p>');
 }
 
+// ---------- Nejbližší akce (úvodní stránka webu obce, embed-upcoming.html) ----------
+
+const UPCOMING_MIN = 5;
+
+/**
+ * Všechny akce dnes a zítra; je-li jich méně než UPCOMING_MIN, doplní je další nejbližší akce.
+ * Jen „důležitější“ akce: bez pravidelných (cvičení, bohoslužby, svozy odpadu), bez skrytých
+ * a ze Sokola jen zápasy mužů (ne přípravky a žáci). Dlouhodobá akce (výstava…) jen v den
+ * začátku, jinak by měsíc zabírala místo.
+ */
+function upcomingSelection() {
+  const tomorrow = addDays(today, 1);
+  const candidates = data.events.filter((e) => !e.hidden && !e.recurring && e._last >= today
+    && sourcesById[e.source]?.display !== 'dayLabel'
+    && !(e.source === 'sokol' && !/muži/i.test(e.title)));
+  const shownDay = (e) => (e._first < today ? today : e._first);
+  const byDay = (a, b) => shownDay(a).localeCompare(shownDay(b)) || compareEvents(a, b);
+  const near = candidates.filter((e) => e._first <= tomorrow && (!e._long || e._first >= today)).sort(byDay);
+  const later = candidates.filter((e) => e._first > tomorrow).sort(byDay);
+  return [...near, ...later.slice(0, Math.max(0, UPCOMING_MIN - near.length))]
+    .map((e) => ({ event: e, day: shownDay(e) }));
+}
+
+/**
+ * Vybrané akce po dnech jako seznam pod kalendářem (Dnes/Zítra, datum, svátek, prodejny),
+ * k tomu svozy odpadu (#dulezite) ve dnech seznamu, ale vždy aspoň dnes a zítra; svozy se
+ * do počtu akcí nepočítají. Název akce vede do kalendáře na daný den.
+ */
+function renderUpcoming(box) {
+  const list = upcomingSelection();
+  const byDay = new Map();
+  const addTo = (day, e) => {
+    if (!byDay.has(day)) byDay.set(day, []);
+    byDay.get(day).push(e);
+  };
+  for (const { event, day } of list) addTo(day, event);
+  const lastDay = [...byDay.keys(), addDays(today, 1)].sort().at(-1);
+  for (const e of data.events) {
+    if (!e.important || e.hidden || e._last < today || e._first > lastDay) continue;
+    addTo(e._first < today ? today : e._first, e);
+  }
+  if (!byDay.size) {
+    box.innerHTML = '<p class="empty municipal__empty">Teď nejsou naplánované žádné akce.</p>';
+    return;
+  }
+  const holidays = holidayLabels();
+  box.innerHTML = [...byDay.keys()].sort().map((day) => `<section class="day" id="day-${day}">${dayHeading(day, holidays)}`
+    + `${dayEvents(byDay.get(day), day, { calendarLink: true })}</section>`).join('');
+}
+
+/** Stránka jen s nejbližšími akcemi: bez filtrů a měsíce, jen načíst data a vykreslit. */
+async function initUpcoming(box) {
+  try {
+    const response = await fetch('data/events.json', { cache: 'no-cache' });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    data = await response.json();
+  } catch (err) {
+    box.innerHTML = `<p class="empty">Akce se nepodařilo načíst (${escapeHtml(err.message)}).</p>`;
+    return;
+  }
+  sourcesById = Object.fromEntries(data.sources.map((s) => [s.id, s]));
+  categoriesById = Object.fromEntries(data.categories.map((c) => [c.id, c]));
+  data.events.forEach(prepareEvent);
+  renderUpcoming(box);
+  setupCardEvents(box);
+  // stránka obce zůstává otevřená dlouho → po půlnoci přepočítat „dnes a zítra“
+  setInterval(() => {
+    const now = dayKey(new Date());
+    if (now !== today) { today = now; renderUpcoming(box); }
+  }, 60 * 1000);
+}
+
 // ---------- Hlavní vykreslení ----------
 
 function update({ keepHash = false } = {}) {
@@ -1132,8 +1290,14 @@ function update({ keepHash = false } = {}) {
   const upcoming = upcomingAll.length; // i s pravidelnými (pro stažení výběru)
   const upcomingSingle = upcomingAll.filter((e) => !e.recurring).length;
   const regularCount = upcoming - upcomingSingle;
-  document.getElementById('result-count').textContent = `${upcomingSingle} nadcházejících akcí`
-    + (regularCount ? ` a ${regularCount} termínů pravidelných` : '');
+  const singleText = `${upcomingSingle} nadcházejících akcí`;
+  const regularText = regularCount ? ` a ${regularCount} termínů pravidelných` : '';
+  document.getElementById('result-count').textContent = singleText + regularText;
+  // sbalený panel: počet akcí i v liště (rozbalený ho má pod hledáním); na mobilu jen jednorázové
+  const toggleCount = document.getElementById('filters-count');
+  if (toggleCount) {
+    toggleCount.innerHTML = `${escapeHtml(singleText)}<span class="filters__toggle-count-regular">${escapeHtml(regularText)}</span>`;
+  }
   const downloadButton = document.getElementById('download-filtered');
   downloadButton.hidden = !CUSTOM_ICS_ENABLED || !isFilterActive() || !upcoming;
   refreshSubscribePanel?.();
@@ -1244,6 +1408,12 @@ function renderFooter() {
  */
 const CUSTOM_ICS_ENABLED = false;
 
+/**
+ * Odkazy na stažení / odběr kalendáře (Importovat kalendář v panelu filtrů, ikonka u akce)
+ * jsou dočasně skryté; true je vrátí.
+ */
+const ICS_LINKS_ENABLED = false;
+
 // Odběr jde přes náš server (api-server na NASu), který soubor jen přepošle z webu:
 // GitHub Pages nemá logy, takže jinak nejde zjistit, kolik zařízení kalendář odebírá.
 // Stará adresa data/akce.ics dál funguje (dřívější odběratelé).
@@ -1254,6 +1424,7 @@ let refreshSubscribePanel = null;
 
 function setupSubscribe() {
   const link = document.getElementById('subscribe-link');
+  if (!ICS_LINKS_ENABLED) { link.hidden = true; return; }
   let panel = null;
   link.addEventListener('click', (ev) => {
     ev.preventDefault();
@@ -1319,7 +1490,7 @@ function setupEventTooltip() {
     tipEventId = pill.dataset.eventId;
     const e = data?.events.find((x) => x.id === pill.dataset.eventId);
     if (!e) return;
-    const source = sourcesById[e.source] || { name: e.source };
+    const source = eventSource(e, { name: e.source });
     const time = [escapeHtml(tooltipTime(e)), e.cancelled && '<strong>zrušeno</strong>'].filter(Boolean).join(' · ');
     tip.innerHTML = `
       ${time ? `<div class="event-tooltip__time">${time}</div>` : ''}
@@ -1388,7 +1559,7 @@ function setupFiltersToggle() {
     button.setAttribute('aria-expanded', String(!collapsed));
     if (!collapsed) requestAnimationFrame(fitFilters);
   };
-  // vložený kalendář: filtry vždy sbalené (nahoře jsou obecní akce), rozbalí je až návštěvník
+  // vložený kalendář: filtry výchozí sbalené (i na počítači), rozbalí je návštěvník
   set(isEmbed || narrowScreen.matches);
   button.addEventListener('click', () => set(!filters.classList.contains('filters--collapsed')));
   if (isEmbed) return;
@@ -1465,18 +1636,13 @@ function setupEvents() {
   document.getElementById('view').addEventListener('error', (ev) => {
     if (ev.target.matches?.('.event__image img')) ev.target.parentElement.remove();
   }, true);
+  document.getElementById('view').addEventListener('load', (ev) => {
+    if (ev.target.matches?.('.event__image img')) fitThumb(ev.target);
+  }, true);
 
   // obecní akce v embedu (mimo #view): stažení do kalendáře a obrázek jako v seznamu
   const municipal = document.getElementById('municipal');
-  municipal?.addEventListener('error', (ev) => {
-    if (ev.target.matches?.('.event__image img')) ev.target.parentElement.remove();
-  }, true);
-  municipal?.addEventListener('click', (ev) => {
-    const icsButton = ev.target.closest('[data-ics-event]');
-    if (icsButton) { downloadEvent(icsButton.dataset.icsEvent); return; }
-    const imageButton = ev.target.closest('[data-image]');
-    if (imageButton) openImage(imageButton.dataset.image, imageButton.dataset.imageTitle, imageButton.querySelector('img'));
-  });
+  if (municipal) setupCardEvents(municipal);
 
   document.getElementById('view').addEventListener('click', (ev) => {
     const icsButton = ev.target.closest('[data-ics-event]');
@@ -1527,6 +1693,22 @@ function setupEvents() {
  * Počítadlo návštěv (projekt hit-counter na NASu, report v nas-stats): jeden požadavek
  * při otevření s cestou stránky a tím, odkud návštěvník přišel. Bez cookies; jen na ostrém webu.
  */
+/** Karty mimo #view (obecní / nejbližší akce): obrázek, jeho náhled a stažení do kalendáře jako v seznamu. */
+function setupCardEvents(box) {
+  box.addEventListener('error', (ev) => {
+    if (ev.target.matches?.('.event__image img')) ev.target.parentElement.remove();
+  }, true);
+  box.addEventListener('load', (ev) => {
+    if (ev.target.matches?.('.event__image img')) fitThumb(ev.target);
+  }, true);
+  box.addEventListener('click', (ev) => {
+    const icsButton = ev.target.closest('[data-ics-event]');
+    if (icsButton) { downloadEvent(icsButton.dataset.icsEvent); return; }
+    const imageButton = ev.target.closest('[data-image]');
+    if (imageButton) openImage(imageButton.dataset.image, imageButton.dataset.imageTitle, imageButton.querySelector('img'));
+  });
+}
+
 function countVisit() {
   if (location.hostname !== 'kalendar.prolidiostopovice.cz') return;
   const url = new URL('https://stats.craz.cz/hit/ostopovice-events');
@@ -1538,6 +1720,8 @@ function countVisit() {
 async function init() {
   countVisit();
   today = dayKey(new Date());
+  const upcoming = document.getElementById('upcoming');
+  if (upcoming) { initUpcoming(upcoming); return; }
   if (readHash()) writeHash(); // vybraný den z odkazu: v adrese už #d= nenechávat
   if (state.query) state.calendarCollapsed = state.collapsedBySearch = true; // odkaz s hledáním
   setupEvents();

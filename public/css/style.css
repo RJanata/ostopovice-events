@@ -157,6 +157,10 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
   font: inherit; font-size: 0.9rem; font-weight: 600; color: var(--heading); cursor: pointer; text-align: left;
 }
 .filters__toggle-summary { flex: 1; min-width: 0; font-weight: 400; color: var(--muted); font-size: 0.82rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* počet akcí vpravo v liště, jen u sbaleného panelu (rozbalený ho má pod hledáním) */
+.filters__toggle-count { flex: 0 1 auto; min-width: 0; font-weight: 400; color: var(--muted); font-size: 0.82rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.filters:not(.filters--collapsed) .filters__toggle-count { display: none; }
+@media (max-width: 640px) { .filters__toggle-count-regular { display: none; } }
 .filters__toggle-arrow { transition: transform 0.25s ease; color: var(--muted); }
 .filters--collapsed .filters__toggle-arrow { transform: rotate(-90deg); }
 .filters__body { display: grid; grid-template-rows: 1fr; transition: grid-template-rows 0.3s ease; }
@@ -307,7 +311,9 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 }
 .event__ics:has(+ .event__image) { margin-right: 0; }
 .event__image {
-  display: block; flex: none; width: 72px; height: 72px; padding: 0; margin: -4px -6px -4px 0;
+  /* --thumb-ratio nastaví app.js (fitThumb) u plakátu na šířku */
+  --thumb-h: 72px;
+  display: block; flex: none; width: calc(var(--thumb-h) * var(--thumb-ratio, 1)); height: var(--thumb-h); padding: 0; margin: -4px -6px -4px 0;
   border: 1px solid var(--border); border-radius: 6px; overflow: hidden; background: var(--surface-2); cursor: zoom-in;
 }
 .event__image img { display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -320,9 +326,12 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
   background: var(--surface); color: var(--text); box-shadow: 0 10px 40px rgb(0 0 0 / 0.35); cursor: zoom-out;
 }
 .image-dialog::backdrop { background: rgb(0 0 0 / 0.72); }
-.image-dialog figure { margin: 0; }
-.image-dialog img { display: block; max-width: 100%; max-height: calc(var(--view-h, 100vh) * 0.94 - 44px); margin: 0 auto; object-fit: contain; }
-.image-dialog figcaption { padding: 10px 44px 12px 14px; font-weight: 600; font-size: 0.95rem; }
+/* obrázek s popiskem vždy vyplní dialog bez posuvníku: popisek (i na dva řádky u úzkého
+   plakátu) si vezme, co potřebuje, a obrázek se o to zmenší (dřív o pár px přetekl) */
+.image-dialog[open] { display: flex; overflow: hidden; }
+.image-dialog figure { display: flex; flex-direction: column; min-width: 0; min-height: 0; margin: 0; }
+.image-dialog img { display: block; flex: 0 1 auto; min-height: 0; max-width: 100%; max-height: calc(var(--view-h, 100vh) * 0.94 - 44px); margin: 0 auto; object-fit: contain; }
+.image-dialog figcaption { flex: none; padding: 10px 44px 12px 14px; font-weight: 600; font-size: 0.95rem; }
 .image-dialog__close {
   position: absolute; top: 6px; right: 6px; width: 34px; height: 34px; border: 0; border-radius: 50%;
   background: rgb(0 0 0 / 0.55); color: #fff; font-size: 1.4rem; line-height: 1; cursor: pointer;
@@ -336,6 +345,7 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .event__title .link-icon { width: 0.8em; height: 0.8em; margin-left: 4px; vertical-align: -0.05em; stroke-width: 2.2; color: var(--muted); }
 .event__title a:hover .link-icon { color: currentColor; }
 .event__note { margin: 6px 0 0; font-size: 0.9rem; white-space: pre-line; }
+.event__note a, .event__details a { overflow-wrap: anywhere; }
 .pin-icon { width: 1.05em; height: 1.05em; margin-right: 3px; vertical-align: -0.17em; }
 .event__meta { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 4px; font-size: 0.85rem; color: var(--muted); align-items: center; }
 .event__source { display: inline-flex; align-items: center; gap: 6px; }
@@ -354,6 +364,21 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 /* důležitá akce (#dulezite — svoz odpadu): světle žlutá karta s okrajem, ať v seznamu nezapadne */
 /* stejné světle žluté pozadí jako panel změny otevírací doby (--hours-change-bg) */
 .event--important { background: var(--hours-change-bg); border-left-color: #d9a400; }
+/* důležitá akce (svoz odpadu) jako pruh na stránce Otevírací doby (Dnes/Zítra): ikona a název od začátku,
+   bez času ve sloupci, zdroje a ikonky odkazu */
+.event-strip {
+  margin-bottom: 8px; padding: 8px 14px; border-radius: var(--radius);
+  background: var(--hours-change-bg); color: #7a5200; border: 1px solid var(--border);
+}
+.event-strip__title { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 1rem; font-weight: 600; line-height: 1.35; }
+.event-strip__title a { color: inherit; text-decoration: none; }
+.event-strip__title a:hover { text-decoration: underline; }
+.event-strip__title .cat-icon { width: 20px; height: 20px; flex: none; margin: 0; background: currentColor; }
+.event-strip__time { margin-right: 6px; font-variant-numeric: tabular-nums; }
+.event-strip__time .when { display: inline; }
+.event-strip .event__note { margin-left: 28px; color: var(--text); }
+.event-strip.event--cancelled .event-strip__title { text-decoration: line-through; }
+:root[data-theme="dark"] .event-strip { color: #f5d27a; }
 .event--important .event__title { color: #5c3d00; }
 :root[data-theme="dark"] .event--important { border-left-color: #d9a400; }
 :root[data-theme="dark"] .event--important .event__title { color: #f5d27a; }
@@ -552,7 +577,7 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
   .search { max-width: none; }
   .event { grid-template-columns: 1fr; }
   .event__aside { gap: 6px; margin-left: 8px; }
-  .event__image { width: 56px; height: 56px; }
+  .event__image { --thumb-h: 56px; }
   /* čas až pod názvem (event__when), sloupec s časem skrytý */
   .event__time { display: none; }
   .event__when { display: block; margin-top: 1px; font-variant-numeric: tabular-nums; font-weight: 600; font-size: 0.85rem; }
@@ -637,6 +662,37 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 /* pozadí jako na www.ostopovice.cz, jen světlý režim; výška rámečku = výška obsahu (js/embed.js),
    takže bez posuvníků a bez min-height: 100vh (to by rámeček už nikdy nezmenšilo) */
 .embed { --bg: rgb(236 236 236); overflow: hidden; }
+/* embed: panely hranaté jako grafika webu obce (karty, filtry, měsíc, otevírací doby přes --radius) */
+.embed { --radius: 0; }
+.embed .day__regular > summary, .embed .event-tooltip, .embed .image-dialog { border-radius: 0; }
+/* embed: hranatá i tlačítka (zdroje, kategorie, navigace měsíce, hledání) a fazolky u dnů */
+.embed .chip, .embed .icon-button, .embed .search, .embed .day__shops, .embed .day__group-label,
+.embed .day__group-count, .embed .filters__toggle { border-radius: 0; }
+/* embed: bez barevné čáry vlevo u akcí (barva zdroje) — rámeček karty všude stejný */
+.embed .event, .embed .event--important { border-left: 1px solid var(--border); }
+/* nejbližší akce na úvodní stránce obce (embed-upcoming.html): průhledné pozadí (sekce obce má vlastní),
+   karty bez stínu jako jejich dlaždice; název vede do kalendáře, ne na web zdroje */
+.embed--upcoming { --bg: transparent; }
+/* flow-root: spodní okraj posledního dne nesmí přetéct mimo body — výška rámečku (js/embed.js)
+   by byla menší než obsah a kolečkem myši by se dal rámeček posunout */
+html.embed--upcoming body { padding: 0; display: flow-root; }
+.upcoming > .day:last-child, .upcoming > .day:last-child > :last-child { margin-bottom: 0; }
+/* písmo jako ostatní boxy na úvodu obce (18 px místo 16 px) — vše v rem se zvětší úměrně */
+html.embed--upcoming { font-size: 18px; }
+html.embed--upcoming body { font-size: 1rem; }
+/* široký rámeček = web obce na počítači (nad 1024 px): názvy jako texty v ostatních boxech úvodu (25 px) */
+/* rozložení stránky obce pro počítač (nad 1024 px; třídu nastaví js/embed.js podle zprávy rodiče):
+   názvy jako texty v ostatních boxech úvodu (25 px), v mobilním rozložení 18 px jako tam */
+html.embed--upcoming.embed--wide .event__title, html.embed--upcoming.embed--wide .event-strip__title { font-size: 1.4rem; }
+html.embed--upcoming.embed--wide .event-strip__title .cat-icon { width: 24px; height: 24px; }
+/* data a časy barvou dat na úvodu obce (Úřední deska), i u víkendů a svátků */
+html.embed--upcoming .day__heading > span:not(.day__relative):not(.day__holiday):not(.day__shops),
+html.embed--upcoming .event__time { color: rgb(61 129 140); }
+.upcoming .event { box-shadow: none; }
+.upcoming .event:last-child { margin-bottom: 0; }
+/* odkazy jako na webu obce: podtržené, při najetí bez podtržení (svozy bez podtržení) */
+.upcoming .event__title a, .upcoming .event__note a, .upcoming .event__details a { text-decoration: underline; text-underline-offset: 2px; }
+.upcoming .event__title a:hover, .upcoming .event__note a:hover, .upcoming .event__details a:hover { text-decoration: none; }
 .embed body { display: block; min-height: 0; padding: 4px 0 8px; }
 /* šířku i boční okraje dává web obce (max. 1227 px, na mobilu odsazení 18 px) */
 .embed .wrap { max-width: none; padding: 0; }
@@ -697,6 +753,15 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .list-heading:has(+ .list-intro) { margin-bottom: 4px; }
 .list-intro { margin: 0 0 10px; padding: 0 2px; font-size: 0.9rem; color: var(--muted); }
 .list-intro + .filters { margin-top: 0; }
+/* embed: úvodní text užší, vpravo na jeho úrovni odkaz na otevírací doby; na mobilu odkaz pod textem */
+.embed-intro { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px 24px; margin: 0 0 10px; }
+.embed-intro .list-intro { flex: 0 1 46rem; margin: 0; }
+.embed-intro + .filters { margin-top: 0; }
+.embed-intro__hours { flex: none; padding: 0 2px; font-size: 0.95rem; white-space: nowrap; color: #000; text-decoration: underline; text-underline-offset: 2px; }
+.embed-intro__hours:hover { text-decoration: none; }
+@media (max-width: 640px) {
+  .embed-intro { flex-direction: column; }
+}
 .municipal__empty { padding: 14px 16px; margin: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
 /* záhlaví obecních akcí: vpravo odkaz na otevírací doby (podtržený odkaz jako na webu obce) */
 .municipal__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0 0 10px; }

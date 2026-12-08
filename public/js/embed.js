@@ -38,7 +38,10 @@
   function useSofia(base) {
     var url;
     try { url = new URL(base); } catch (e) { return; }
-    if (url.protocol !== 'https:' && url.hostname !== 'localhost') return;
+    // https, nebo lokální ukázka: localhost, adresa v domácí síti (tablet na 192.168.x.x),
+    // případně stejná adresa jako rámeček (ukázka s přibaleným kalendářem)
+    var local = url.hostname === 'localhost' || /^(192\.168|10)\./.test(url.hostname) || url.origin === location.origin;
+    if (url.protocol !== 'https:' && !local) return;
     if (document.getElementById('sofia-fonts')) return;
     var css = SOFIA.map(function (f) {
       var href = new URL(f[2], url).href.replace(/["\\]/g, '');
@@ -66,6 +69,8 @@
     }
     if (ev.data.type !== 'ostopovice-calendar:ping') return;
     if (ev.data.pages) pages = ev.data.pages;
+    // rodič hlásí, zda má stránka rozložení pro počítač (velikost písma jako jeho boxy)
+    if (typeof ev.data.wide === 'boolean') document.documentElement.classList.toggle('embed--wide', ev.data.wide);
     if (typeof ev.data.sofiaFonts === 'string') useSofia(ev.data.sofiaFonts);
     last = 0;
     report();
