@@ -246,6 +246,11 @@ function applyOverrides(event, overrides) {
   return result;
 }
 
+/** Klíč pro hledání stejné akce v různých zdrojích: název bez diakritiky a interpunkce + den. */
+function dedupeKey(e) {
+  return `${normalize(e.title).replace(/[^a-z0-9]+/g, ' ').trim()}|${e.allDay ? e.start : pragueDay(new Date(e.start))}`;
+}
+
 /** Stejná akce ve dvou zdrojích (stejný název a den) → necháme první podle pořadí zdrojů. */
 function dedupe(events, sourceOrder) {
   const byKey = new Map();
@@ -256,7 +261,7 @@ function dedupe(events, sourceOrder) {
       result.push(e);
       continue;
     }
-    const key = `${normalize(e.title).replace(/[^a-z0-9]+/g, ' ').trim()}|${e.allDay ? e.start : pragueDay(new Date(e.start))}`;
+    const key = dedupeKey(e);
     const existing = byKey.get(key);
     if (existing && existing.source !== e.source) {
       existing.alsoIn = [...new Set([...(existing.alsoIn || []), e.source])];
@@ -300,8 +305,21 @@ function markAdded(events, previousEvents, now) {
 const dayFormat = new Intl.DateTimeFormat('cs-CZ', { timeZone: 'UTC', weekday: 'short', day: 'numeric', month: 'numeric', year: 'numeric' });
 const timeFormat = new Intl.DateTimeFormat('cs-CZ', { timeZone: 'Europe/Prague', hour: 'numeric', minute: '2-digit' });
 
+/**
+ * Nová akce z oficiálního zdroje, která nahrazuje už dřív zobrazenou akci z neoficiálního zdroje
+ * (Nezařazené, Připravované akce — `unofficial` v sources.json) → jména těch zdrojů, jinak [].
+ */
+function replacedSources(e, previousEvents, sourcesById) {
+  if (sourcesById[e.source]?.unofficial) return [];
+  const key = dedupeKey(e);
+  const replaced = previousEvents
+    .filter((p) => sourcesById[p.source]?.unofficial && !p.hidden && dedupeKey(p) === key)
+    .map((p) => sourcesById[p.source].name);
+  return [...new Set(replaced)];
+}
+
 /** Text upozornění na nové akce (Markdown pro komentář v GitHub issue). */
-function addedReport(events, sourcesById) {
+function addedReport(events, sourcesById, previousEvents = []) {
   const when = (e) => {
     if (e.allDay) {
       const [y, m, d] = e.start.split('-').map(Number);
@@ -314,9 +332,17 @@ function addedReport(events, sourcesById) {
   const lines = events.map((e) => {
     const title = e.url ? `[${e.title}](${e.url})` : e.title;
     const source = sourcesById[e.source]?.fullName || sourcesById[e.source]?.name || e.source;
-    return `- **${when(e)}** – ${title} (${source}${e.recurring ? ', pravidelná' : ''})`;
+    const replaced = replacedSources(e, previousEvents, sourcesById);
+    const replaces = replaced.length ? ` – ⚠️ **nahrazuje akci ze zdroje ${replaced.join(', ')}**` : '';
+    return `- **${when(e)}** – ${title} (${source}${e.recurring ? ', pravidelná' : ''})${replaces}`;
   });
-  return `Nově přidané akce (${events.length}):\n\n${lines.join('\n')}\n\n${SITE_URL}\n`;
+  const replacedCount = events.filter((e) => replacedSources(e, previousEvents, sourcesById).length).length;
+  const replacedNote = replacedCount
+    ? `\n\n⚠️ ${replacedCount === 1 ? 'Jedna akce byla importována' : `Importované akce (${replacedCount}) jsou`} z oficiálního zdroje`
+      + ` a ${replacedCount === 1 ? 'nahrazuje akci' : 'nahrazují akce'} z Nezařazených / Připravovaných akcí`
+      + ' – zkontrolujte, zda neoficiální akci není potřeba upravit nebo smazat.'
+    : '';
+  return `Nově přidané akce (${events.length}):\n\n${lines.join('\n')}${replacedNote}\n\n${SITE_URL}\n`;
 }
 
 function problemsReport(failing, recovered, sourcesById) {
@@ -442,8 +468,10 @@ async function main() {
 
   const publicSources = sources
     .filter((s) => s.enabled !== false)
-    .map(({ id, name, fullName, shortName, village, icon, color, link, type, display, adminRefresh, extraFeeds, icsLocation }) => ({
+    .map(({ id, name, fullName, shortName, village, icon, color, link, type, display, adminRefresh, extraFeeds, icsLocation, unofficial }) => ({
       id, name, fullName: fullName || name, shortName: shortName || name, village, icon, color, link: link || null, type, display: display || 'events', adminRefresh: Boolean(adminRefresh), icsLocation: icsLocation || null,
+      // neoficiální zdroj (Nezařazené, Připravované): u akce z oficiálního zdroje se „(i …)“ neukazuje
+      unofficial: Boolean(unofficial),
       // doplňkové zdroje (jen pro patičku webu)
       feeds: (extraFeeds || []).map((f) => ({ id: f.id, fullName: f.fullName || f.name, icon: f.icon || null, link: f.link || f.url || null })),
     }));
@@ -489,7 +517,7 @@ async function main() {
   const notify = newlyAdded.filter((e) => !e.hidden && sourcesById[e.source]?.display !== 'dayLabel' && eventLastDay(e) >= today);
   await rm(ADDED_FILE, { force: true });
   if (notify.length && previous.events.length) {
-    await writeFile(ADDED_FILE, addedReport(notify, sourcesById));
+    await writeFile(ADDED_FILE, addedReport(notify, sourcesById, previous.events));
     log(`Nové akce: ${notify.length} (${path.basename(ADDED_FILE)})`);
   }
 

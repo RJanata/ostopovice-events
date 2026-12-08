@@ -147,6 +147,7 @@
     },
     {
       "id": "nezarazene",
+      "unofficial": true,
       "name": "Nezařazené",
       "shortName": "Nezařazené",
       "village": "Ostopovice",
@@ -186,6 +187,7 @@
     },
     {
       "id": "pripravovane",
+      "unofficial": true,
       "name": "Připravované akce",
       "shortName": "Připravované",
       "village": "Ostopovice",
