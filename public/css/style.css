@@ -626,7 +626,8 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .event-tooltip__time { color: var(--muted); font-size: 0.82rem; }
 .event-tooltip__title { font-weight: 700; margin: 2px 0 4px; }
 .event-tooltip__note { margin-top: 4px; white-space: pre-line; }
-.event-tooltip__source { display: flex; align-items: center; gap: 6px; margin-top: 6px; color: var(--muted); font-size: 0.82rem; }
+.event-tooltip__source { display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: 0.82rem; }
+.event-tooltip__location { margin-top: 4px; }
 
 /* přechod na jiný měsíc (šipky, přejetí prstem) */
 .month__grid--from-next { animation: month-from-right 0.22s ease-out; }

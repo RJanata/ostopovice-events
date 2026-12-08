@@ -1521,9 +1521,9 @@ function setupEventTooltip() {
     tip.innerHTML = `
       ${time ? `<div class="event-tooltip__time">${time}</div>` : ''}
       <div class="event-tooltip__title">${escapeHtml(e.title)}</div>
-      ${e.location ? `<div>${ICON_PIN}${escapeHtml(e.location)}</div>` : ''}
-      ${e.note ? `<div class="event-tooltip__note">${escapeHtml(e.note)}</div>` : ''}
-      <div class="event-tooltip__source">${source.icon ? sourceIcon(source, true) : ''}${escapeHtml(source.name)}</div>`;
+      <div class="event-tooltip__source">${source.icon ? sourceIcon(source, true) : ''}${escapeHtml(source.name)}</div>
+      ${e.location ? `<div class="event-tooltip__location">${ICON_PIN}${escapeHtml(e.location)}</div>` : ''}
+      ${e.note ? `<div class="event-tooltip__note">${escapeHtml(e.note)}</div>` : ''}`;
     tip.hidden = false;
     // nad pruhem, případně pod ním; vždy uvnitř okna
     const r = pill.getBoundingClientRect();
