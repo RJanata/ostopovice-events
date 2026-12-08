@@ -325,17 +325,18 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .event__image:hover { box-shadow: 0 0 0 2px var(--accent); }
 .event__image:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 
-/* celý obrázek akce přes stránku */
+/* celý obrázek akce přes stránku: nejvýš 75 % šířky i výšky okna (na mobilu 94 %, jinak by byl malý) */
 .image-dialog {
-  max-width: min(94vw, 1100px); max-height: calc(var(--view-h, 100vh) * 0.94); padding: 0; border: 0; border-radius: 10px;
+  --dialog-max: 0.75; max-width: min(calc(100vw * var(--dialog-max)), 1100px); max-height: calc(var(--view-h, 100vh) * var(--dialog-max)); padding: 0; border: 0; border-radius: 10px;
   background: var(--surface); color: var(--text); box-shadow: 0 10px 40px rgb(0 0 0 / 0.35); cursor: zoom-out;
 }
 .image-dialog::backdrop { background: rgb(0 0 0 / 0.72); }
+@media (max-width: 640px) { .image-dialog { --dialog-max: 0.94; } }
 /* obrázek s popiskem vždy vyplní dialog bez posuvníku: popisek (i na dva řádky u úzkého
    plakátu) si vezme, co potřebuje, a obrázek se o to zmenší (dřív o pár px přetekl) */
 .image-dialog[open] { display: flex; overflow: hidden; }
 .image-dialog figure { display: flex; flex-direction: column; min-width: 0; min-height: 0; margin: 0; }
-.image-dialog img { display: block; flex: 0 1 auto; min-height: 0; max-width: 100%; max-height: calc(var(--view-h, 100vh) * 0.94 - 44px); margin: 0 auto; object-fit: contain; }
+.image-dialog img { display: block; flex: 0 1 auto; min-height: 0; max-width: 100%; max-height: calc(var(--view-h, 100vh) * var(--dialog-max) - 44px); margin: 0 auto; object-fit: contain; }
 .image-dialog figcaption { flex: none; padding: 10px 44px 12px 14px; font-weight: 600; font-size: 0.95rem; }
 .image-dialog__close {
   position: absolute; top: 6px; right: 6px; width: 34px; height: 34px; border: 0; border-radius: 50%;
@@ -704,6 +705,13 @@ html.embed--upcoming.embed--wide .event--image { --thumb-h: 92px; }
 html.embed--upcoming .day__heading > span:not(.day__relative):not(.day__holiday):not(.day__shops),
 html.embed--upcoming .event__time { color: rgb(61 129 140); }
 .upcoming .event { box-shadow: none; }
+/* náhled plakátu až ke kraji: lícuje s řádkem akce shora, zprava i zdola (výška = výška řádku,
+   plakát se případně ořízne); text vedle něj i na mobilu (bez plovoucího bloku) */
+.upcoming .event--image { min-height: calc(var(--thumb-h) + 2px); }
+.upcoming .event--image .event__body { padding-right: calc(var(--thumb-h) * var(--thumb-ratio, 1) + var(--thumb-gap) - 14px); }
+.upcoming .event--image .event__body::before { content: none; }
+.upcoming .event__image { top: 0; right: 0; bottom: 0; height: auto; }
+.upcoming .event__image:hover { box-shadow: inset 0 0 0 2px var(--accent); }
 .upcoming .event:last-child { margin-bottom: 0; }
 /* odkazy jako na webu obce: podtržené, při najetí bez podtržení (svozy bez podtržení) */
 .upcoming .event__title a, .upcoming .event__note a, .upcoming .event__details a { text-decoration: underline; text-underline-offset: 2px; }
