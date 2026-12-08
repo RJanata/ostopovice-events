@@ -326,8 +326,9 @@
       ],
       "sat": [
        {
-        "weeks": "odd",
-        "note": "(lichý týden)"
+        "time": "08:00-11:00",
+        "weeks": "even",
+        "note": "(sudý týden)"
        }
       ]
      }
