@@ -6968,11 +6968,11 @@
   {
    "id": "obec-1fjtm9h",
    "source": "obec",
-   "title": "DFS Háječek, muzika Hájek a Glonárky: Na vánoce dlúhý noce",
+   "title": "Na vánoce dlúhý noce",
    "start": "2026-12-12T17:00:00.000Z",
    "end": "2026-12-12T17:00:00.000Z",
    "allDay": false,
-   "location": "školní stodola",
+   "location": "Školní stodola",
    "url": "https://www.ostopovice.cz/kalendar-akci/na-vanoce-dluhy-noce",
    "description": "",
    "image": "https://www.ostopovice.cz/image.php?nid=18899&oid=14127090&width=1215&height=900",
@@ -6981,7 +6981,7 @@
     "deti"
    ],
    "added": "2026-12-02T08:00:24.353Z",
-   "originalTitle": "Na vánoce dlúhý noce",
+   "note": "DFS Háječek, muzika Hájek a Glonárky zvou na své vystoupení",
    "originalLocation": "",
    "originalStart": "2026-12-12",
    "originalEnd": "2026-12-12",

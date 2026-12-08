@@ -1704,9 +1704,10 @@ UID:obec-1fjtm9h@ostopovice-events
 DTSTAMP:20261202T080024Z
 DTSTART:20261212T170000Z
 DTEND:20261212T170000Z
-SUMMARY:DFS Háječek\, muzika Hájek a Glonárky: Na vánoce dlúhý noce
-LOCATION:školní stodola
-DESCRIPTION:Zdroj: Obec
+SUMMARY:Na vánoce dlúhý noce
+LOCATION:Školní stodola
+DESCRIPTION:DFS Háječek\, muzika Hájek a Glonárky zvou na své vystoupe
+ ní\n\nZdroj: Obec
 URL:https://www.ostopovice.cz/kalendar-akci/na-vanoce-dluhy-noce
 CATEGORIES:Kultura/Umění,Pro děti
 END:VEVENT
