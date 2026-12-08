@@ -493,7 +493,7 @@ function eventCard(e, day, { withDate = false, calendarLink = false } = {}) {
         ${e.note ? `<p class="event__note">${linkify(e.note)}</p>` : ''}
         ${description}
       </div>
-      ${imageThumb(e)}
+      ${imageThumb(e, isEmbed ? 400 : 200)}
     </article>`;
 }
 
@@ -524,10 +524,11 @@ function dropThumb(img) {
   img.parentElement.remove();
 }
 
-function imageThumb(e) {
+// size: zmenšenina náhledu (Wix); ve vložené verzi je náhled 150 px široký a vysoký jako řádek → větší
+function imageThumb(e, size = 200) {
   if (!e.image) return '';
   return `<button type="button" class="event__image" data-image="${escapeHtml(imageUrl(e.image, 1600))}" data-image-title="${escapeHtml(e.title)}" title="Zobrazit obrázek" aria-label="Zobrazit obrázek k akci">`
-    + `<img src="${escapeHtml(imageUrl(e.image, 200))}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></button>`;
+    + `<img src="${escapeHtml(imageUrl(e.image, size))}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></button>`;
 }
 
 /**
@@ -571,9 +572,11 @@ async function openImage(src, title, thumb) {
     return;
   }
   // náhled roztáhnout na velikost, jakou bude mít ostrý obrázek (stejný poměr stran) → nic neposkočí
+  // (podíl okna stejný jako v CSS: --dialog-max, jinak by obrázek byl širší než plakát a po stranách bílé pruhy)
   if (thumb.naturalWidth) {
     const ratio = thumb.naturalWidth / thumb.naturalHeight;
-    img.style.width = `${Math.min(window.innerWidth * 0.94, 1100, (viewHeight * 0.94 - 44) * ratio)}px`;
+    const max = parseFloat(getComputedStyle(dialog).getPropertyValue('--dialog-max')) || 0.94;
+    img.style.width = `${Math.min(window.innerWidth * max, 1100, (viewHeight * max - 44) * ratio)}px`;
   }
   dialog.showModal();
   const full = new Image();

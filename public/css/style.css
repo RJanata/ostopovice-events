@@ -699,19 +699,19 @@ html.embed--upcoming body { font-size: 1rem; }
    názvy jako texty v ostatních boxech úvodu (25 px), v mobilním rozložení 18 px jako tam */
 html.embed--upcoming.embed--wide .event__title, html.embed--upcoming.embed--wide .event-strip__title { font-size: 1.4rem; }
 html.embed--upcoming.embed--wide .event-strip__title .cat-icon { width: 24px; height: 24px; }
-/* větší písmo = vyšší karta → větší náhled plakátu, ať má od okraje všude stejně */
-html.embed--upcoming.embed--wide .event--image { --thumb-h: 92px; }
 /* data a časy barvou dat na úvodu obce (Úřední deska), i u víkendů a svátků */
 html.embed--upcoming .day__heading > span:not(.day__relative):not(.day__holiday):not(.day__shops),
 html.embed--upcoming .event__time { color: rgb(61 129 140); }
 .upcoming .event { box-shadow: none; }
-/* náhled plakátu až ke kraji: lícuje s řádkem akce shora, zprava i zdola (výška = výška řádku,
-   plakát se případně ořízne); text vedle něj i na mobilu (bez plovoucího bloku) */
-.upcoming .event--image { min-height: calc(var(--thumb-h) + 2px); }
-.upcoming .event--image .event__body { padding-right: calc(var(--thumb-h) * var(--thumb-ratio, 1) + var(--thumb-gap) - 14px); }
-.upcoming .event--image .event__body::before { content: none; }
-.upcoming .event__image { top: 0; right: 0; bottom: 0; height: auto; }
-.upcoming .event__image:hover { box-shadow: inset 0 0 0 2px var(--accent); }
+/* vložené verze (kalendář i úvod obce): náhled plakátu všude stejně široký (150 px, bez ohledu na
+   poměr stran), lícuje s řádkem akce shora, zprava i zdola — výška = výška řádku, plakát se ořízne
+   (celý je po kliknutí); text vedle něj i na mobilu (bez plovoucího bloku). -1px: přes rámeček karty.
+   Náš web má náhled dál zmenšený uvnitř karty (kulaté rohy). */
+.embed .event--image { --thumb-w: 150px; min-height: 0; }
+.embed .event--image .event__body { padding-right: calc(var(--thumb-w) + var(--thumb-gap) - 14px); }
+.embed .event--image .event__body::before { content: none; }
+.embed .event__image { top: -1px; right: -1px; bottom: -1px; width: var(--thumb-w); height: auto; }
+.embed .event__image:hover { box-shadow: inset 0 0 0 2px var(--accent); }
 .upcoming .event:last-child { margin-bottom: 0; }
 /* odkazy jako na webu obce: podtržené, při najetí bez podtržení (svozy bez podtržení) */
 .upcoming .event__title a, .upcoming .event__note a, .upcoming .event__details a { text-decoration: underline; text-underline-offset: 2px; }
