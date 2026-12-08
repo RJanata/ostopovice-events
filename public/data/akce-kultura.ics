@@ -541,6 +541,16 @@ URL:https://www.facebook.com/events/1068281589457456/
 CATEGORIES:Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
+UID:pripravovane-135c22o@ostopovice-events
+DTSTAMP:20261208T172311Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270913
+SUMMARY:Chovatelská výstava
+LOCATION:Areál na rohu ul. U Dráhy a Družstevní
+DESCRIPTION:Zdroj: Připravované akce
+CATEGORIES:Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
 UID:pripravovane-s79oyy@ostopovice-events
 DTSTAMP:20261025T182909Z
 DTSTART;VALUE=DATE:20271002
