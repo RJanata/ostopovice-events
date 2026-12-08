@@ -706,6 +706,11 @@ html.embed--upcoming .event__time { color: rgb(61 129 140); }
 .embed .event--image .event__body::before { content: none; }
 .embed .event__image { top: -1px; right: -1px; bottom: -1px; width: var(--thumb-w); height: auto; }
 .embed .event__image:hover { box-shadow: inset 0 0 0 2px var(--accent); }
+/* mobil: užší náhled, ať zbyde víc místa na text; čas pod názvem 16 px jako ostatní texty */
+@media (max-width: 640px) {
+  .embed .event--image { --thumb-w: 100px; }
+  .embed .event__when { font-size: 16px; }
+}
 .upcoming .event:last-child { margin-bottom: 0; }
 /* velikosti písma podle webu obce (v px, ať nezávisí na kořenovém písmu rámečku) */
 /* úvod obce: název akce 25,2 px (v mobilním rozložení 18 px), datum 18 px, ostatní texty 16 px */
@@ -774,15 +779,15 @@ html.embed:not(.embed--upcoming) .more { font-size: 14px; }
 .list-heading:has(+ .list-intro) { margin-bottom: 4px; }
 .list-intro { margin: 0 0 10px; padding: 0 2px; font-size: 0.9rem; color: var(--muted); }
 .list-intro + .filters { margin-top: 0; }
-/* embed: úvodní text užší, vpravo na jeho úrovni odkaz na otevírací doby; na mobilu odkaz pod textem */
-/* text přes celou šířku až k odkazu na otevírací doby u pravého okraje */
+/* embed: text přes celou šířku až k odkazu na otevírací doby u pravého okraje; na mobilu bez odkazu
+   (otevírací doby jsou v menu webu obce) */
 .embed-intro { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px 24px; margin: 0 0 10px; }
 .embed-intro .list-intro { flex: 1 1 auto; margin: 0; }
 .embed-intro + .filters { margin-top: 0; }
 .embed-intro__hours { flex: none; padding: 0 2px; font-size: 0.95rem; white-space: nowrap; color: #000; text-decoration: underline; text-underline-offset: 2px; }
 .embed-intro__hours:hover { text-decoration: none; }
 @media (max-width: 640px) {
-  .embed-intro { flex-direction: column; }
+  .embed-intro__hours { display: none; }
 }
 .municipal__empty { padding: 14px 16px; margin: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
 /* záhlaví obecních akcí: vpravo odkaz na otevírací doby (podtržený odkaz jako na webu obce) */
@@ -792,3 +797,23 @@ html.embed:not(.embed--upcoming) .more { font-size: 14px; }
 .municipal__hours { padding: 0 2px; font-size: 0.95rem; white-space: nowrap; }
 .list-intro a { color: inherit; }
 .municipal__hours:hover, .list-intro a:hover { text-decoration: none; }
+
+/* ---------- Vložené verze na mobilu (rámeček do 640 px): písmo o 2 px menší, nejméně 12 px ---------- */
+@media (max-width: 640px) {
+  html.embed:not(.embed--upcoming) :is(.event__title, .event-strip__title, .day__hours-title),
+  html.embed--upcoming :is(.event__title, .event-strip__title) { font-size: 16px; }
+  html.embed:not(.embed--upcoming) .day__heading, html.embed--upcoming .day__heading { font-size: 16px; }
+  html.embed:not(.embed--upcoming) .day__holiday { font-size: 14px; }
+  html.embed:not(.embed--upcoming) :is(.list-intro, .event__time, .event__meta, .event__note, .event__details,
+    .day__regular, .day__hours),
+  html.embed--upcoming :is(.event__time, .event__meta, .event__note, .event__details),
+  .embed .event__when { font-size: 14px; }
+  html.embed:not(.embed--upcoming) :is(.tag, .day__group-label, .day__shops),
+  html.embed--upcoming .tag { font-size: 12px; }
+  .embed .day__group-count { min-width: calc(12px * 1.6 + 2px); }
+  html.embed:not(.embed--upcoming) .more { font-size: 12px; }
+  .embed :is(.chip, .filters__toggle, .icon-button, .regular-toggle) { font-size: 12.4px; }
+  .embed .month h2 { font-size: 15.6px; }
+  .embed :is(.month__day-number, .month__weekday, .filters__label, .filters__summary, .day__relative,
+    .filters__toggle-summary, .filters__toggle-count) { font-size: 12px; }
+}

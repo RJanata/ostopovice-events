@@ -256,6 +256,12 @@
 @container today-list (max-width: 400px) {
   .today-row { grid-template-columns: 22px minmax(0, 1fr) 5.2em calc(var(--interval-w) + 0.3em); }
 }
+/* Zítra (bez stavu): sloupec fazolky odpadá → i dvě doby (úřad, pošta) se vejdou na řádek s názvem */
+@container today-list (max-width: 608.98px) {
+  .today-row.today-row--no-status { grid-template-columns: 22px minmax(0, 1fr) auto; }
+  .today-row--no-status .today-row__status { display: none; }
+  .today-row--no-status.today-row--wide .today-row__times { grid-column: auto; grid-row: auto; }
+}
 
 /* záložky Dnes / Zítra / Celý týden: každá přesně třetina šířky */
 .today__tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0 0 12px; border-bottom: 2px solid var(--border); container-type: inline-size; }
@@ -329,3 +335,15 @@ html.embed :is(.today__tab small, .hours-week__range small) { font-size: 14px; }
 html.embed .hours-day__name { font-size: 16px; }
 html.embed .hours-day__name small { font-size: 14px; }
 html.embed :is(.hours-day__event span, .hours-day__details) { font-size: 12px; }
+
+/* vložená verze na mobilu (rámeček do 640 px): písmo o 2 px menší, nejméně 12 px */
+@media (max-width: 640px) {
+  html.embed .today__tab { font-size: 16px; }
+  html.embed :is(.today__tab small, .hours-week__range small) { font-size: 12px; }
+  html.embed .hours-week__range, html.embed .today__important { font-size: 16px; }
+  html.embed :is(.hours-card__title, .today-row__name) { font-size: 14px; }
+  html.embed :is(.hours-days, .today-row, .today-row__events, .hours-holidays) { font-size: 14px; }
+  html.embed .hours-day__name { font-size: 14px; }
+  html.embed :is(.hours-day__name small, .today-row__name small, .hours-status, .hours-shops, .hours-upcoming, .hours-card__note,
+    .hours-card__contacts, .hours-card__label, .hours-card__village, .hours-group__title) { font-size: 12px; }
+}

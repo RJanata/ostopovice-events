@@ -333,7 +333,8 @@ function todayRow(place, day, now, { showStatus, twoColumns }) {
   const classes = ['today-row',
     exception && 'hours-day--exception',
     twoColumns && 'hours-day--two',
-    intervals?.length > 1 && 'today-row--wide', // dvě doby: na mobilu pod názvem
+    intervals?.length > 1 && 'today-row--wide', // dvě doby: na mobilu pod názvem (se stavem)
+    !showStatus && 'today-row--no-status', // Zítra: bez sloupce se stavem, dvě doby se vejdou vedle názvu
     details && 'hours-day--expandable',
     open && 'hours-day--open'].filter(Boolean).join(' ');
   const expandable = details ? ` data-day-key="${escapeHtml(key)}" role="button" tabindex="0" aria-expanded="${open}"` : '';
