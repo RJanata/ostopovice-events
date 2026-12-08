@@ -679,7 +679,8 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .embed .day__regular > summary, .embed .event-tooltip, .embed .image-dialog { border-radius: 0; }
 /* embed: hranatá i tlačítka (zdroje, kategorie, navigace měsíce, hledání) a fazolky u dnů */
 .embed .chip, .embed .icon-button, .embed .search, .embed .day__shops, .embed .day__group-label,
-.embed .day__group-count, .embed .filters__toggle { border-radius: 0; }
+.embed .day__group-count, .embed .filters__toggle, .embed .event__image, .embed .date-badge,
+.embed .tag, .embed .month__pill, .embed .month__day-head, .embed .month__long, .embed .month__more { border-radius: 0; }
 /* embed: bez barevné čáry vlevo u akcí (barva zdroje) — rámeček karty všude stejný */
 .embed .event, .embed .event--important { border-left: 1px solid var(--border); }
 /* nejbližší akce na úvodní stránce obce (embed-upcoming.html): průhledné pozadí (sekce obce má vlastní),
