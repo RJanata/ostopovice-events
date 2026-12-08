@@ -59,6 +59,12 @@
   background: var(--surface); color: var(--text); font: inherit;
 }
 .admin-field small { color: var(--muted); }
+.admin-field small a { color: inherit; overflow-wrap: anywhere; }
+/* obrázek akce: adresa, tlačítko zpět na obrázek ze zdroje a malý náhled */
+.admin-image { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.admin-image input { flex: 1 1 260px; min-width: 0; }
+.admin-image__preview { display: block; flex: none; height: 48px; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; background: var(--surface-2); }
+.admin-image__preview img { display: block; height: 100%; width: auto; max-width: 120px; object-fit: cover; }
 .admin-field textarea, .admin-when input {
   padding: 6px 10px; border: 1px solid var(--border); border-radius: 8px;
   background: var(--surface); color: var(--text); font: inherit;

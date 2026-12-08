@@ -209,6 +209,8 @@ function applySourceRules(event, source, rules) {
 const OVERRIDABLE = {
   title: 'originalTitle',
   location: 'originalLocation',
+  // vlastní obrázek / plakát z adminu ('' = bez obrázku); původní je ze zdroje nebo z #img: v popisu
+  image: 'originalImage',
   start: 'originalStart',
   end: 'originalEnd',
   allDay: 'originalAllDay',

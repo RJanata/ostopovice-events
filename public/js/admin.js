@@ -224,6 +224,8 @@ function categoryIcon(category) {
 
 const baseTitle = (e) => e.originalTitle || e.title;
 const baseLocation = (e) => ('originalLocation' in e ? e.originalLocation : e.location) || '';
+// obrázek ze zdroje: ze stránky akce (obec, knihovna) nebo z popisu v Google kalendáři (#img:)
+const baseImage = (e) => ('originalImage' in e ? e.originalImage : e.image) || '';
 const seriesKey = (e) => `${e.source}|${baseTitle(e)}`;
 const pick = (obj, key, originalKey) => (originalKey in obj ? obj[originalKey] : obj[key]);
 const baseWhen = (e) => ({
@@ -264,6 +266,7 @@ function effective(e) {
     },
     note: changes.note || '',
     location: 'location' in changes ? changes.location : baseLocation(e),
+    image: 'image' in changes ? changes.image : baseImage(e),
     categories: changes.categories || e.categories,
     hidden: Boolean(changes.hidden),
     long: 'long' in changes ? changes.long : baseLong(e),
@@ -276,6 +279,7 @@ function isUnpublished(e, eff = effective(e)) {
   const same = (a, b) => JSON.stringify(a ?? '') === JSON.stringify(b ?? '');
   return !same(eff.title, e.title)
     || !same(eff.location, e.location)
+    || !same(eff.image, e.image)
     || !same(eff.note, e.note)
     || eff.hidden !== Boolean(e.hidden)
     || eff.long !== e.long
@@ -338,6 +342,10 @@ function renderList() {
     const place = placeText
       ? `<span${edited(placeEdited, baseLocation(e) || 'bez místa')}>${ICON_PIN}${escapeHtml(placeText)}</span>`
       : '';
+    const imageEdited = 'image' in ch && ch.image !== baseImage(e);
+    const image = imageEdited
+      ? `<span${edited(true, baseImage(e) || 'bez obrázku')}>${eff.image ? 'vlastní obrázek' : 'obrázek odebrán'}</span>`
+      : '';
     const display = 'long' in ch ? `<span${edited(true)}>${LONG_LABELS[ch.long]}</span>` : '';
     const link = e.url ? `<a href="${escapeHtml(e.url)}" target="_blank" rel="noopener">původní akce ↗</a>` : '';
     const moved = formatWhen(eff.when) !== formatWhen(baseWhen(e)) ? `<span>původně: ${escapeHtml(formatWhen(baseWhen(e)))}</span>` : '';
@@ -346,7 +354,7 @@ function renderList() {
         <div>
           <div class="admin-row__title"><span${edited(renamed, baseTitle(e))}>${escapeHtml(eff.title)}</span></div>
           <div class="admin-row__meta">
-            <span>${escapeHtml(src.name)}</span>${place}<span class="event__tags${ch.categories ? ' is-edited' : ''}"${ch.categories ? ' title="Kategorie upravené ručně"' : ''}>${tags}</span>${display}${renamed}${moved}${link}${badges}
+            <span>${escapeHtml(src.name)}</span>${place}<span class="event__tags${ch.categories ? ' is-edited' : ''}"${ch.categories ? ' title="Kategorie upravené ručně"' : ''}>${tags}</span>${image}${display}${renamed}${moved}${link}${badges}
           </div>
           ${eff.note ? `<div class="admin-row__note"><span${edited(true)}>${escapeHtml(eff.note)}</span></div>` : ''}
         </div>
@@ -375,6 +383,32 @@ function mountEditForm(slot, e) {
   form.querySelector('.admin-original-location').textContent = baseLocation(e)
     ? `Ze zdroje: ${baseLocation(e)}`
     : 'Zdroj místo neuvádí (nebo jde o „domácí“ místo pořadatele, které se nezobrazuje).';
+
+  // obrázek: vlastní adresa, nebo zpět ten ze zdroje; náhled podle toho, co je v poli
+  const imageInput = form.elements.image;
+  const preview = form.querySelector('.admin-image__preview');
+  const restoreImage = form.querySelector('[data-action="image-restore"]');
+  const syncImage = () => {
+    const url = imageInput.value.trim();
+    const valid = /^https?:\/\/\S+$/i.test(url);
+    preview.hidden = !valid;
+    if (valid && preview.href !== url) {
+      preview.href = url;
+      preview.querySelector('img').src = url;
+    }
+    restoreImage.hidden = url === baseImage(e);
+  };
+  preview.querySelector('img').addEventListener('error', () => { preview.hidden = true; });
+  imageInput.value = eff.image;
+  imageInput.addEventListener('input', syncImage);
+  restoreImage.addEventListener('click', () => { imageInput.value = baseImage(e); syncImage(); });
+  syncImage();
+  const originalImage = form.querySelector('.admin-original-image');
+  if (baseImage(e)) {
+    originalImage.innerHTML = `Ze zdroje: <a href="${escapeHtml(baseImage(e))}" target="_blank" rel="noopener">${escapeHtml(baseImage(e))}</a>`;
+  } else {
+    originalImage.textContent = 'Zdroj obrázek nemá. Ve vlastním Google kalendáři ho lze zadat i do popisu akce jako „#img: https://…“.';
+  }
 
   const catBox = form.querySelector('.admin-categories');
   catBox.innerHTML = categories.map((c) => `<label class="admin-check"><input type="checkbox" name="cat" value="${escapeHtml(c.id)}"${eff.categories.includes(c.id) ? ' checked' : ''}> ${escapeHtml(c.label)}</label>`).join('');
@@ -442,6 +476,12 @@ function mountEditForm(slot, e) {
     if (title && title !== baseTitle(e)) changes.title = title;
     const location = form.elements.location.value.trim();
     if (location !== baseLocation(e)) changes.location = location;
+    const image = form.elements.image.value.trim();
+    if (image && !/^https?:\/\/\S+$/i.test(image)) {
+      setMessage($('admin-message'), 'Adresa obrázku musí začínat https:// (nebo pole nechte prázdné = bez obrázku).', 'error');
+      return;
+    }
+    if (image !== baseImage(e)) changes.image = image;
     if (form.elements.customCategories.checked) {
       const picked = [...form.querySelectorAll('input[name="cat"]:checked')].map((i) => i.value);
       if (!picked.length) {

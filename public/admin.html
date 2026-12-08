@@ -107,6 +107,15 @@
         <small class="admin-original-location"></small>
       </label>
       <fieldset class="admin-field">
+        <legend>Obrázek / plakát (adresa)</legend>
+        <div class="admin-image">
+          <input type="text" name="image" inputmode="url" placeholder="https://… (prázdné = bez obrázku)">
+          <button type="button" class="button button--small button--ghost" data-action="image-restore">Vrátit ze zdroje</button>
+          <a class="admin-image__preview" target="_blank" rel="noopener" title="Otevřít obrázek" hidden><img alt="" referrerpolicy="no-referrer"></a>
+        </div>
+        <small class="admin-original-image"></small>
+      </fieldset>
+      <fieldset class="admin-field">
         <legend><label class="admin-check"><input type="checkbox" name="customCategories"> Vlastní kategorie</label></legend>
         <div class="admin-categories"></div>
         <small>Bez zaškrtnutí se kategorie určují automaticky podle pravidel.</small>
