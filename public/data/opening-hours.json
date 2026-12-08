@@ -121,11 +121,6 @@
    },
    "events": [
     {
-     "day": "2026-11-30",
-     "time": "19:00",
-     "title": "Pilates & zdravá záda"
-    },
-    {
      "day": "2026-12-02",
      "time": "8:30",
      "title": "Lit jóga"
@@ -253,6 +248,11 @@
     {
      "day": "2027-03-19",
      "time": "18:00",
+     "title": "Výborová schůze"
+    },
+    {
+     "day": "2027-04-07",
+     "time": "19:00",
      "title": "Výborová schůze"
     }
    ]
