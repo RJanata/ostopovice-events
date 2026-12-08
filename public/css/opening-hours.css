@@ -109,7 +109,6 @@
   border-left: 2px solid var(--border); font-size: 0.78rem; line-height: 1.35; cursor: auto;
 }
 .hours-detail + .hours-detail { margin-top: 2px; }
-.hours-detail--holiday { color: var(--holiday); }
 .hours-detail--exception { color: var(--exception); }
 .hours-detail a { display: inline-flex; gap: 4px; align-items: baseline; color: var(--accent); text-decoration: none; }
 .hours-detail a:hover { text-decoration: underline; }

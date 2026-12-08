@@ -158,8 +158,8 @@ celý týden ukazuje panely míst se šipkami týdnů. Filtr Obec / Pohostinstv�
 
 `/embed` (kalendář) a `/embed-oteviraci-doby` jsou odlehčené stránky pro iframe (např. na
 www.ostopovice.cz): bez záhlaví, patičky a tmavého režimu, pozadí `rgb(236, 236, 236)` jako web
-obce, šířku i okraje dává rodičovská stránka. Písmo systémové jako u nás; na zkoušku `?font=figtree` (OFL, `public/fonts/`)
-nebo `?font=sofia` = Sofia Pro jako web obce, JEN lokální ukázka (placené písmo, web obce ho jiné
+obce, šířku i okraje dává rodičovská stránka. Písmo systémové jako u nás; na zkoušku
+`?font=sofia` = Sofia Pro jako web obce, JEN lokální ukázka (placené písmo, web obce ho jiné
 adrese nepustí; soubory kopíruje build ukázky do `public/fonts/sofia-pro/`, ta je v `.gitignore`).
 Odkazy se otevírají v novém okně. Obrázek akce se otevře ve stejném dialogu jako na webu, jen
 usazeném do části rámečku, která je právě vidět (`visibleArea()` v app.js, IntersectionObserver).

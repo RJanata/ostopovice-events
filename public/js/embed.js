@@ -6,9 +6,9 @@
 //    Bez ní se odkazy otevřou na kalendar.prolidiostopovice.cz v novém okně.
 // Kód pro rodičovskou stránku je v embed-demo/snippet-*.html.
 (function () {
-  // písmo na zkoušku: ?font=figtree nebo ?font=sofia (jen lokální ukázka), jinak systémové (css/style.css)
+  // písmo na zkoušku: ?font=sofia (jen lokální ukázka), jinak systémové (css/style.css)
   var font = new URLSearchParams(location.search).get('font');
-  if (font === 'figtree' || font === 'sofia') document.documentElement.dataset.font = font;
+  if (font === 'sofia') document.documentElement.dataset.font = font;
   if (window.parent === window) return; // otevřeno samostatně, ne v rámečku
   var last = 0;
   var pages = null; // { calendar: 'https://…/kalendar-akci', hours: 'https://…/oteviraci-doby' }

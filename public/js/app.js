@@ -134,7 +134,6 @@ function eventDays(e) {
   return days;
 }
 
-const isAllSelected = (set) => set === null;
 const isEnabled = (set, id) => set === null || set.has(id);
 
 function matchesFilters(e) {
