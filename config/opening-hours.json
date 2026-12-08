@@ -155,12 +155,6 @@
                 "weeks": "even",
                 "note": "(sudý týden)"
               }
-            ],
-            "sat": [
-              {                
-                "weeks": "odd",
-                "note": "(lichý týden)"
-              }              
             ]
           }
         }
