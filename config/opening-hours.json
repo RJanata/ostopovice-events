@@ -153,8 +153,13 @@
               {
                 "time": "08:00-11:00",
                 "weeks": "even",
-                "note": "jen v sudém týdnu"
-              }
+                "note": "(sudý týden)"
+              },
+              {
+                "time": "—",
+                "weeks": "odd",
+                "note": "(lichý týden)"
+              }              
             ]
           }
         }
