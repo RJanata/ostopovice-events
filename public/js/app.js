@@ -539,11 +539,20 @@ function imageThumb(e, size = 200) {
  * náhled (jinak by chvíli svítil předchozí obrázek), ostrý ho nahradí, až se stáhne.
  */
 async function openImage(src, title, thumb) {
+  const placeholder = thumb?.currentSrc;
+  // vložený kalendář, jehož rodič umí obrázek ukázat sám (snippet hlásí lightbox v „ping“):
+  // plakát přes celé okno stránky obce, ne jen přes viditelnou část rámečku (js/embed.js)
+  if (window.embedLightbox) {
+    document.dispatchEvent(new CustomEvent('embed:image', { detail: {
+      src, title, placeholder: placeholder && placeholder !== src ? placeholder : '',
+      ratio: thumb?.naturalWidth ? thumb.naturalWidth / thumb.naturalHeight : 0,
+    } }));
+    return;
+  }
   // ve vloženém kalendáři je iframe vysoký jako celý obsah → dialog by byl uprostřed rámečku,
   // mimo obrazovku; usadí se proto do části rámečku, která je právě vidět
   const area = document.documentElement.classList.contains('embed') ? await visibleArea() : null;
   const viewHeight = area ? area.height : window.innerHeight;
-  const placeholder = thumb?.currentSrc;
   let dialog = document.getElementById('image-dialog');
   if (!dialog) {
     dialog = document.createElement('dialog');

@@ -172,8 +172,9 @@ www.ostopovice.cz): bez záhlaví, patičky a tmavého režimu, pozadí `rgb(236
 obce, šířku i okraje dává rodičovská stránka. Písmo systémové jako u nás; na zkoušku
 `?font=sofia` = Sofia Pro jako web obce, JEN lokální ukázka (placené písmo, web obce ho jiné
 adrese nepustí; soubory kopíruje build ukázky do `public/fonts/sofia-pro/`, ta je v `.gitignore`).
-Odkazy se otevírají v novém okně. Obrázek akce se otevře ve stejném dialogu jako na webu, jen
-usazeném do části rámečku, která je právě vidět (`visibleArea()` v app.js, IntersectionObserver).
+Odkazy se otevírají v novém okně. Obrázek akce ukáže přes celé okno rodičovská stránka (viz níže);
+bez novějšího snippetu se otevře ve stejném dialogu jako na webu, jen usazeném do části rámečku,
+která je právě vidět (`visibleArea()` v app.js, IntersectionObserver) — plakát je pak menší.
 
 Spolupráce s rodičovskou stránkou (`js/embed.js` + skript v `embed-demo/snippet-*.html`):
 - iframe se sám natáhnout neumí → embed posílá výšku obsahu zprávou `ostopovice-calendar:height`;
@@ -182,7 +183,11 @@ Spolupráce s rodičovskou stránkou (`js/embed.js` + skript v `embed-demo/snipp
   `data-hours-page`) → odkazy kalendář ↔ otevírací doby („Změna otevírací doby“, akce u místa)
   vedou na stránky rodiče v celém okně, ne na kalendar.prolidiostopovice.cz,
 - `#d=…` / filtry z adresy rodičovské stránky skript předá do iframe,
-- otevřený obrázek akce: embed pošle `ostopovice-calendar:shade` (`on: true/false`), rodič ztmaví
+- obrázek akce: rodič v „ping“ pošle `lightbox: true` → embed místo dialogu pošle
+  `ostopovice-calendar:image` (`src`, `title`, `placeholder` = už stažený náhled, `ratio`) a rodič
+  obrázek ukáže sám přes celé okno (75 % okna, na mobilu 94 %, šířka nejvýš 1100 px); Esc v rámečku
+  pošle `ostopovice-calendar:image-close`. Starší snippet (bez `lightbox`) dál dostává ztmavení:
+- otevřený obrázek akce (starší snippet): embed pošle `ostopovice-calendar:shade` (`on: true/false`), rodič ztmaví
   celou stránku a iframe (ztmavený zevnitř) vyzvedne nad ztmavení (z-index; jinak by světlá zůstala
   lišta menu a plovoucí bublina Munipolis, které leží přes rámeček). Když iframe vyzvednout nejde,
   ztmaví se jen okolí rámečku stínem. Klepnutím vedle pošle zpět `ostopovice-calendar:close-image`.

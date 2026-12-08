@@ -61,6 +61,19 @@
     window.parent.postMessage({ type: 'ostopovice-calendar:shade', on: !!ev.detail }, '*');
   });
 
+  // Novější snippet (ping s lightbox: true) ukáže obrázek akce sám přes celé okno stránky obce;
+  // dialog v rámečku by byl jen tak velký, jak velká část rámečku je zrovna vidět (app.js openImage).
+  // Starý snippet lightbox nehlásí → dialog v rámečku + ztmavení výše.
+  document.addEventListener('embed:image', function (ev) {
+    var d = ev.detail;
+    window.parent.postMessage({ type: 'ostopovice-calendar:image', src: d.src, title: d.title,
+      placeholder: d.placeholder, ratio: d.ratio }, '*');
+  });
+  // Esc stisknutý, když je fokus ještě v rámečku (po klepnutí na náhled) → rodič obrázek zavře
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && window.embedLightbox) window.parent.postMessage({ type: 'ostopovice-calendar:image-close' }, '*');
+  });
+
   window.addEventListener('message', function (ev) {
     if (ev.source !== window.parent || !ev.data) return;
     if (ev.data.type === 'ostopovice-calendar:close-image') {
@@ -69,6 +82,7 @@
     }
     if (ev.data.type !== 'ostopovice-calendar:ping') return;
     if (ev.data.pages) pages = ev.data.pages;
+    if (ev.data.lightbox === true) window.embedLightbox = true;
     // rodič hlásí, zda má stránka rozložení pro počítač (velikost písma jako jeho boxy)
     if (typeof ev.data.wide === 'boolean') document.documentElement.classList.toggle('embed--wide', ev.data.wide);
     if (typeof ev.data.sofiaFonts === 'string') useSofia(ev.data.sofiaFonts);
