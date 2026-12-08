@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:nezarazene-a7wk58@ostopovice-events
-DTSTAMP:20261008T085748Z
-DTSTART:20261014T160000Z
-DTEND:20261014T170000Z
-SUMMARY:Mše svatá
-LOCATION:Kaple sv. Jana Křtitele
-DESCRIPTION:Zdroj: Nezařazené
-URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
-CATEGORIES:Církev
-END:VEVENT
-BEGIN:VEVENT
 UID:nezarazene-1bkdh1i@ostopovice-events
 DTSTAMP:20261010T200456Z
 DTSTART:20261014T160000Z
@@ -27,17 +16,6 @@ SUMMARY:Mše svatá
 LOCATION:Kaple Ostopovice
 DESCRIPTION:Sv. Kalista I.\, papeže · a mučedníka\nÚmysl: za Boženu D
  ohnalovu\, zemřelou rodinu · a duše v očistci\n\nZdroj: Nezařazené
-URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
-CATEGORIES:Církev
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-1jf6wtg@ostopovice-events
-DTSTAMP:20261008T085748Z
-DTSTART:20261021T160000Z
-DTEND:20261021T170000Z
-SUMMARY:Mše svatá
-LOCATION:Kaple sv. Jana Křtitele
-DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
 CATEGORIES:Církev
 END:VEVENT
@@ -59,17 +37,6 @@ UID:nezarazene-lne1qq@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261028T170000Z
 DTEND:20261028T180000Z
-SUMMARY:Mše svatá
-LOCATION:Kaple sv. Jana Křtitele
-DESCRIPTION:Zdroj: Nezařazené
-URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
-CATEGORIES:Církev
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-1j4sg4t@ostopovice-events
-DTSTAMP:20261008T085748Z
-DTSTART:20261104T170000Z
-DTEND:20261104T180000Z
 SUMMARY:Mše svatá
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Nezařazené
@@ -118,17 +85,6 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/d
 CATEGORIES:Kultura/Umění,Církev
 END:VEVENT
 BEGIN:VEVENT
-UID:nezarazene-tdf4vb@ostopovice-events
-DTSTAMP:20261008T085748Z
-DTSTART:20261111T170000Z
-DTEND:20261111T180000Z
-SUMMARY:Mše svatá
-LOCATION:Kaple sv. Jana Křtitele
-DESCRIPTION:Zdroj: Nezařazené
-URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
-CATEGORIES:Církev
-END:VEVENT
-BEGIN:VEVENT
 UID:nezarazene-ahplmp@ostopovice-events
 DTSTAMP:20261108T202955Z
 DTSTART:20261111T170000Z
@@ -141,17 +97,6 @@ URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
 CATEGORIES:Církev
 END:VEVENT
 BEGIN:VEVENT
-UID:nezarazene-1ukocgo@ostopovice-events
-DTSTAMP:20261008T085748Z
-DTSTART:20261118T170000Z
-DTEND:20261118T180000Z
-SUMMARY:Mše svatá
-LOCATION:Kaple sv. Jana Křtitele
-DESCRIPTION:Zdroj: Nezařazené
-URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
-CATEGORIES:Církev
-END:VEVENT
-BEGIN:VEVENT
 UID:nezarazene-11d7z4y@ostopovice-events
 DTSTAMP:20261115T115810Z
 DTSTART:20261118T170000Z
@@ -160,17 +105,6 @@ SUMMARY:Mše svatá
 LOCATION:Kaple Ostopovice
 DESCRIPTION:Posvěcení římských bazilik svatých apoštolů Pera a Pavl
  a\nÚmysl: Za Janu Bobčíkovou\n\nZdroj: Nezařazené
-URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
-CATEGORIES:Církev
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-1lcdi2k@ostopovice-events
-DTSTAMP:20261008T085748Z
-DTSTART:20261125T170000Z
-DTEND:20261125T180000Z
-SUMMARY:Mše svatá
-LOCATION:Kaple sv. Jana Křtitele
-DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
 CATEGORIES:Církev
 END:VEVENT
@@ -237,17 +171,6 @@ URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
 CATEGORIES:Církev
 END:VEVENT
 BEGIN:VEVENT
-UID:nezarazene-t6lsf0@ostopovice-events
-DTSTAMP:20261008T085748Z
-DTSTART:20261202T170000Z
-DTEND:20261202T180000Z
-SUMMARY:Mše svatá
-LOCATION:Kaple sv. Jana Křtitele
-DESCRIPTION:Zdroj: Nezařazené
-URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
-CATEGORIES:Církev
-END:VEVENT
-BEGIN:VEVENT
 UID:nezarazene-1na6x9q@ostopovice-events
 DTSTAMP:20261129T224125Z
 DTSTART:20261202T170000Z
@@ -256,17 +179,6 @@ SUMMARY:Mše svatá
 LOCATION:Kaple Ostopovice
 DESCRIPTION:Úmysl: za Amálii a Františka Motlíčkovy\n\nZdroj: Nezařaz
  ené
-URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
-CATEGORIES:Církev
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-1fepbq5@ostopovice-events
-DTSTAMP:20261008T085748Z
-DTSTART:20261209T170000Z
-DTEND:20261209T180000Z
-SUMMARY:Mše svatá
-LOCATION:Kaple sv. Jana Křtitele
-DESCRIPTION:Zdroj: Nezařazené
 URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
 CATEGORIES:Církev
 END:VEVENT
