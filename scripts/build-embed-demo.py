@@ -12,6 +12,9 @@
 #   bez adresy: http://localhost:4173 (npm run serve); pro nasazení https://kalendar.prolidiostopovice.cz
 #   --bundle: kalendář a nejbližší akce z TÉTO větve přibalit do <výstup>/kalendar/ (ještě nejsou
 #   nasazené); data (events.json…) se berou z adresy kalendáře (GitHub Pages posílá CORS *).
+#   Bez --bundle vedou rámečky rovnou na adresu kalendáře → ukázka se sama drží vydané verze
+#   (vzhled i data), jen se jednou nahraje:
+#     … build-embed-demo.py https://kalendar.prolidiostopovice.cz embed-demo/embed_demo_craz.cz3-live
 import re
 import shutil
 import sys
