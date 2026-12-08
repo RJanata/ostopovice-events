@@ -3902,23 +3902,6 @@
    "added": "2026-10-08T08:57:48.000Z"
   },
   {
-   "id": "nezarazene-qi21ye",
-   "source": "nezarazene",
-   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
-   "start": "2026-10-07T16:30:00.000Z",
-   "end": "2026-10-07T16:30:00.000Z",
-   "allDay": false,
-   "location": "Restaurace U Volejníků",
-   "url": "https://www.facebook.com/events/1454231353296252",
-   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
-   "image": "",
-   "categories": [
-    "ostatni"
-   ],
-   "added": "2026-10-08T02:28:26.000Z",
-   "place": "u-volejniku"
-  },
-  {
    "id": "nezarazene-62g964",
    "source": "nezarazene",
    "title": "Cvičení ženy",
@@ -3938,6 +3921,23 @@
     "sport"
    ],
    "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-qi21ye",
+   "source": "nezarazene",
+   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
+   "start": "2026-10-07T16:30:00.000Z",
+   "end": "2026-10-07T16:30:00.000Z",
+   "allDay": false,
+   "location": "Restaurace U Volejníků",
+   "url": "https://www.facebook.com/events/1454231353296252",
+   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
+   "image": "",
+   "categories": [
+    "ostatni"
+   ],
+   "added": "2026-10-08T02:28:26.000Z",
+   "place": "u-volejniku"
   },
   {
    "id": "knihovna-nmnfay",
@@ -7240,7 +7240,7 @@
    "allDay": false,
    "location": "Sokolovna",
    "url": "https://www.facebook.com/photo/?fbid=1607580454507066&set=pb.100057653790909.-2207520000",
-   "description": "Pro amatéry a děti. Pálku a vhodnou sálovou obuv s sebou.\n#i---con:ping-pong",
+   "description": "Pro amatéry a děti. Pálku a vhodnou sálovou obuv s sebou.",
    "image": "https://scontent.fbrq1-1.fna.fbcdn.net/v/t39.99422-6/939707920_1674018254182276_4856874566512954951_n.png?stp=dst-jpg_tt6&cstp=mx1131x1600&ctp=s1131x1600&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=MULqmVlikFsQ7kNvwF7Mw-_&_nc_oc=AdrCk7GedHs-8abT2IlnVVbcaFHPHmoShgtMPeeCgGXtNyadQ1nXLl6sNsazTOHQ0iY&_nc_zt=14&_nc_ht=scontent.fbrq1-1.fna&_nc_gid=j0CmBrTBzeGbLbBrWNe7wg&_nc_ss=7b3a8&oh=00_AQUVfJQP_l2Nf1-CSEmp9ZSOHoGYqYEMJjPyYnN4ihSqTw&oe=6B1E4499",
    "sourceTag": "sokol",
    "tagCategories": [
