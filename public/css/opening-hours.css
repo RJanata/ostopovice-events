@@ -307,3 +307,5 @@
 :root[data-theme="dark"] .hours-day__important { color: #f5d27a; }
 .today__important .cat-icon, .hours-day__important .cat-icon, .hours-detail .cat-icon { background: currentColor; }
 .hours-detail .cat-icon { width: 12px; height: 12px; position: relative; top: 1px; }
+/* odkaz „Jiná otevírací doba?“ pod přehledem */
+.hours-more { margin: 16px 0 12px; }

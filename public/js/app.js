@@ -447,8 +447,9 @@ function importantCard(e, day) {
 const isUnofficial = (s) => s?.unofficial ?? ['nezarazene', 'pripravovane'].includes(s?.id);
 
 /**
- * Karta akce. withDate: datum v rámečku vlevo (karty mimo seznam po dnech); calendarLink: název
- * vede do kalendáře na den akce (#d=…, ve vloženém rámečku js/embed.js přesměruje na stránku webu obce).
+ * Karta akce. withDate: datum v rámečku vlevo (karty mimo seznam po dnech); calendarLink: akce bez
+ * webu u zdroje vede do kalendáře na den akce (#d=…, ve vloženém rámečku js/embed.js přesměruje
+ * na stránku webu obce), akce s webem zdroje vede tam jako všude.
  */
 function eventCard(e, day, { withDate = false, calendarLink = false } = {}) {
   if (e.important && !withDate) return importantCard(e, day);
@@ -458,10 +459,11 @@ function eventCard(e, day, { withDate = false, calendarLink = false } = {}) {
     .filter(Boolean)
     .map((c) => `<span class="tag" style="--chip-color:${escapeHtml(c.color)}">${categoryIcon(c)}${escapeHtml(c.label)}</span>`)
     .join('');
-  const title = calendarLink
-    ? `<a href="./#d=${escapeHtml(day)}" title="Zobrazit v kalend\u00e1\u0159i akc\u00ed">${escapeHtml(e.title)}</a>`
-    : e.url
-      ? `<a href="${escapeHtml(e.url)}" target="_blank" rel="noopener">${escapeHtml(e.title)}\u2060${ICON_LINK}</a>`
+  // calendarLink: bez webu u zdroje vede název do kalendáře, jinak (i na úvodu obce) na web pořadatele
+  const title = e.url
+    ? `<a href="${escapeHtml(e.url)}" target="_blank" rel="noopener">${escapeHtml(e.title)}\u2060${ICON_LINK}</a>`
+    : calendarLink
+      ? `<a href="./#d=${escapeHtml(day)}" title="Zobrazit v kalendáři akcí">${escapeHtml(e.title)}</a>`
       : escapeHtml(e.title);
   // akce z oficiálního zdroje: „(i Nezařazené / Připravované)“ nepsat, neoficiální akci nahradila
   const alsoIn = (e.alsoIn || [])

@@ -757,13 +757,13 @@ html.embed--upcoming .event__time { color: rgb(61 129 140); }
   .event--dated .event__time { display: block; font-size: 0.85rem; }
   .event--dated .event__when { display: none; }
 }
-/* embed: čas vycentrovaný ve sloupci vlevo (pod rámečkem s datem), u obecních i u všech akcí */
-.embed .event__time { display: flex; flex-direction: column; align-items: center; text-align: center; }
-.embed .event__time .when { align-items: center; }
+/* čas vycentrovaný ve sloupci vlevo (pod rámečkem s datem), na webu i v embedu */
+.event__time { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.event__time .when { align-items: center; }
 .embed .municipal + .list-heading { margin-top: 18px; }
 @media (max-width: 640px) {
-  .embed .event__time { display: none; }
-  .embed .event--dated .event__time { display: flex; }
+  .event__time { display: none; }
+  .event--dated .event__time { display: flex; }
 }
 .list-heading:has(+ .list-intro) { margin-bottom: 4px; }
 .list-intro { margin: 0 0 10px; padding: 0 2px; font-size: 0.9rem; color: var(--muted); }
