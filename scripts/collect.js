@@ -105,6 +105,19 @@ function extractImage(description) {
 }
 
 /**
+ * „#source: obec“ v popisu = akce z Nezařazených / Připravovaných patří oficiálnímu zdroji (pořádá ji
+ * obec, jen ji nezveřejnila). Vyhodnotí withSource; admin (overrides `source`) má přednost.
+ */
+function extractSource(description) {
+  let source = null;
+  const text = String(description || '').replace(/(^|\s)#source[^\S\n]*:[^\S\n]*([\p{L}0-9-]+)/giu, (match, space, name) => {
+    if (source === null) source = normalize(name);
+    return space;
+  });
+  return { source, description: text };
+}
+
+/**
  * „#place: senk“ v popisu = podnik akce (id z config/opening-hours.json, pomlčky nevadí: uvolejniku),
  * „#place: zadny“ = žádný (akce zůstane „Nezařazené“). Přednost před automatikou, admin má přednost před ním.
  */
@@ -169,7 +182,8 @@ function finalizeEvent(raw, source, rules, tagMap) {
   const iconed = extractIcon(longTagged.description);
   const imaged = extractImage(iconed.description);
   const placed = extractPlace(imaged.description);
-  const linked = extractLink(placed.description);
+  const sourced = extractSource(placed.description);
+  const linked = extractLink(sourced.description);
   const tagged = extractTags(linked.description, tagMap);
   const event = {
     id: `${source.id}-${shortHash(raw.uid)}`,
@@ -186,6 +200,7 @@ function finalizeEvent(raw, source, rules, tagMap) {
   };
   if (iconed.icon) event.icon = iconed.icon;
   if (placed.place !== null) event.placeTag = placed.place; // podnik z #place: (vyhodnotí assignPlaces)
+  if (sourced.source !== null) event.sourceTag = sourced.source; // zdroj z #source: (vyhodnotí withSource)
   if (longTagged.long) event.long = true;
   if (important.important) event.important = true;
   if (raw.extra) event.extra = raw.extra;
@@ -214,6 +229,11 @@ function applySourceRules(event, source, rules) {
     }
   }
   for (const field of OVERRIDE_ONLY) delete e[field];
+  // změněný zdroj (admin / #source:) se počítá při každém běhu znovu, viz withSource
+  if ('originalSource' in e) {
+    e.source = e.originalSource;
+    delete e.originalSource;
+  }
   const hide = source.hideLocations || [];
   if (e.location && hide.some((pattern) => new RegExp(pattern, 'i').test(e.location))) e.location = '';
   e.categories = categorize(e, source, rules);
@@ -252,6 +272,7 @@ function applyOverrides(event, overrides) {
   for (const field of EDIT_STAMP) delete changes[field];
   if (!Object.keys(changes).length) return event;
   const result = { ...event, ...changes };
+  result.source = event.source; // zdroj mění jen withSource (ověří, že cílový zdroj existuje)
   for (const [field, originalField] of Object.entries(OVERRIDABLE)) {
     if (field in changes && changes[field] !== event[field]) result[originalField] = event[field] ?? null;
   }
@@ -259,6 +280,37 @@ function applyOverrides(event, overrides) {
   // ručně přejmenovaná akce: krátký název ze zdroje by v kalendáři ukazoval ten starý
   if (changes.title && !changes.shortTitle) delete result.shortTitle;
   return result;
+}
+
+/** Ruční úpravy akce (série podle původního zdroje a názvu + jeden termín). */
+function overrideChanges(e, overrides) {
+  return {
+    ...overrides.series?.[`${e.originalSource || e.source}|${e.originalTitle || e.title}`],
+    ...overrides.events?.[e.id],
+  };
+}
+
+/**
+ * Akce z Nezařazených / Připravovaných, kterou pořádá oficiální zdroj (obec, jen ji nezveřejnila):
+ * admin (overrides `source`) nebo „#source: obec“ v popisu ji přesune pod ten zdroj — ikona, název,
+ * filtr i .ics jako u jeho akcí. Původní zdroj zůstane v `originalSource` (id akce se nemění).
+ * Admin může vybrat i původní zdroj (= ignorovat #source:). Neznámý zdroj se jen zaloguje.
+ */
+function withSource(e, overrides, sources) {
+  const own = e.source;
+  const byId = Object.fromEntries(sources.map((s) => [s.id, s]));
+  if (!byId[own]?.unofficial) return e;
+  const official = (id) => byId[id] && !byId[id].unofficial && byId[id].enabled !== false && byId[id].display !== 'dayLabel';
+  const changes = overrideChanges(e, overrides);
+  const manual = 'source' in changes && (changes.source === own || official(changes.source)) ? changes.source : null;
+  let tagged = null;
+  if (e.sourceTag !== undefined) {
+    const bare = (id) => id.replace(/-/g, '');
+    tagged = sources.find((s) => official(s.id) && bare(s.id) === bare(e.sourceTag))?.id || null;
+    if (!tagged) log(`  ! #source: neznámý zdroj „${e.sourceTag}“ (${e.title})`);
+  }
+  const target = manual ?? tagged ?? own;
+  return target === own ? e : { ...e, source: target, originalSource: own };
 }
 
 /**
@@ -281,10 +333,7 @@ async function assignPlaces(events, sources, overrides) {
     delete e.originalPlace;
     if (!unofficial.has(e.source) || e.feed) continue;
     const auto = (e.placeTag !== undefined ? placeFromTag(e.placeTag, e.title) : null) ?? (places.find((p) => p.match(e))?.id || '');
-    const changes = {
-      ...overrides.series?.[`${e.source}|${e.originalTitle || e.title}`],
-      ...overrides.events?.[e.id],
-    };
+    const changes = overrideChanges(e, overrides);
     const manual = 'place' in changes && (changes.place === '' || places.some((p) => p.id === changes.place));
     const place = manual ? changes.place : auto;
     if (place) e.place = place;
@@ -445,7 +494,8 @@ async function main() {
 
   for (const source of sources) {
     if (source.enabled === false) continue;
-    const prevEvents = previous.events.filter((e) => e.source === source.id);
+    // i akce přesunuté pod jiný zdroj (originalSource) — patří sem a přesunou se znovu
+    const prevEvents = previous.events.filter((e) => (e.originalSource || e.source) === source.id);
     const prevStatus = previousStatus.find((s) => s.id === source.id) || {};
     const status = { id: source.id, lastSuccess: prevStatus.lastSuccess || null, ok: true, error: null, count: 0 };
     let fresh = null;
@@ -510,7 +560,7 @@ async function main() {
 
     events = events
       .filter((e) => eventLastDay(e) >= oldestKept)
-      .map((e) => applyOverrides(e, overrides));
+      .map((e) => withSource(applyOverrides(e, overrides), overrides, sources));
     // skryté akce zůstávají v datech (admin je musí umět znovu zobrazit), web a .ics je vynechají
     status.count = events.length;
     sourceStatus.push(status);

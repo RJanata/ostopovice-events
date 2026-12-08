@@ -229,7 +229,16 @@ const baseLocation = (e) => ('originalLocation' in e ? e.originalLocation : e.lo
 const baseImage = (e) => ('originalImage' in e ? e.originalImage : e.image) || '';
 // podnik (Šenk, Vechtrovna…) u neoficiální akce: automaticky podle místa / názvu, '' = žádný
 const basePlace = (e) => ('originalPlace' in e ? e.originalPlace : e.place) || '';
-const seriesKey = (e) => `${e.source}|${baseTitle(e)}`;
+// zdroj akce: původní (Nezařazené / Připravované), i když ji admin nebo #source: přesunul pod jiný
+const baseSource = (e) => e.originalSource || e.source;
+const officialSource = (id) => sourcesById[id] && !sourcesById[id].unofficial && sourcesById[id].display !== 'dayLabel';
+// zdroj bez ruční úpravy: z #source: v popisu (je-li platný), jinak původní
+function autoSource(e) {
+  const bare = (id) => String(id).replace(/-/g, '');
+  const tagged = e.sourceTag && Object.keys(sourcesById).find((id) => officialSource(id) && bare(id) === bare(e.sourceTag));
+  return tagged || baseSource(e);
+}
+const seriesKey = (e) => `${baseSource(e)}|${baseTitle(e)}`;
 const pick = (obj, key, originalKey) => (originalKey in obj ? obj[originalKey] : obj[key]);
 const baseWhen = (e) => ({
   start: pick(e, 'start', 'originalStart'),
@@ -271,6 +280,7 @@ function effective(e) {
     location: 'location' in changes ? changes.location : baseLocation(e),
     image: 'image' in changes ? changes.image : baseImage(e),
     place: 'place' in changes ? changes.place : basePlace(e),
+    source: 'source' in changes ? changes.source : autoSource(e),
     categories: changes.categories || e.categories,
     hidden: Boolean(changes.hidden),
     long: 'long' in changes ? changes.long : baseLong(e),
@@ -285,6 +295,7 @@ function isUnpublished(e, eff = effective(e)) {
     || !same(eff.location, e.location)
     || !same(eff.image, e.image)
     || !same(eff.place, e.place)
+    || (sourcesById[baseSource(e)]?.unofficial && eff.source !== e.source)
     || !same(eff.note, e.note)
     || eff.hidden !== Boolean(e.hidden)
     || eff.long !== e.long
@@ -329,7 +340,8 @@ function renderList() {
 
   $('admin-list').innerHTML = rows.map((e) => {
     const eff = effective(e);
-    const src = sourcesById[e.source] || { name: e.source };
+    const src = sourcesById[eff.source] || sourcesById[e.source] || { name: e.source };
+    const sourceMoved = eff.source !== baseSource(e);
     const tags = eff.categories
       .map((id) => categories.find((c) => c.id === id))
       .filter(Boolean)
@@ -362,7 +374,7 @@ function renderList() {
         <div>
           <div class="admin-row__title"><span${edited(renamed, baseTitle(e))}>${escapeHtml(eff.title)}</span></div>
           <div class="admin-row__meta">
-            <span>${escapeHtml(src.name)}</span>${place}<span class="event__tags${ch.categories ? ' is-edited' : ''}"${ch.categories ? ' title="Kategorie upravené ručně"' : ''}>${tags}</span>${venue}${image}${display}${renamed}${moved}${link}${badges}
+            <span${edited(sourceMoved, sourcesById[baseSource(e)]?.name)}>${escapeHtml(src.name)}</span>${place}<span class="event__tags${ch.categories ? ' is-edited' : ''}"${ch.categories ? ' title="Kategorie upravené ručně"' : ''}>${tags}</span>${venue}${image}${display}${renamed}${moved}${link}${badges}
           </div>
           ${eff.note ? `<div class="admin-row__note"><span${edited(true)}>${escapeHtml(eff.note)}</span></div>` : ''}
         </div>
@@ -388,6 +400,18 @@ function mountEditForm(slot, e) {
   form.querySelector('.admin-original').textContent = `Původní název ze zdroje: ${baseTitle(e)}`;
   form.elements.location.value = eff.location;
   form.elements.location.placeholder = baseLocation(e) || 'např. Sokolovna Ostopovice, Školní 5';
+  // zdroj (pořadatel) jen u neoficiálních zdrojů: přesun pod oficiální (obec…)
+  const sourceField = form.querySelector('.admin-source-field');
+  if (sourcesById[baseSource(e)]?.unofficial) {
+    sourceField.hidden = false;
+    const auto = autoSource(e);
+    const own = baseSource(e);
+    const option = (value, label) => `<option value="${escapeHtml(value)}">${escapeHtml(label)}</option>`;
+    form.elements.source.innerHTML = option('auto', `automaticky (${sourcesById[auto]?.name || auto})`)
+      + (auto !== own ? option(own, `${sourcesById[own]?.name || own} (bez přesunu)`) : '')
+      + Object.keys(sourcesById).filter(officialSource).map((id) => option(id, sourcesById[id].name)).join('');
+    form.elements.source.value = 'source' in eff.changes ? eff.changes.source : 'auto';
+  }
   // podnik jen u neoficiálních zdrojů (Nezařazené, Připravované); automaticky = podle místa / názvu při sběru
   const placeField = form.querySelector('.admin-place');
   if (sourcesById[e.source]?.unofficial && Object.keys(placesById).length) {
@@ -503,6 +527,8 @@ function mountEditForm(slot, e) {
     if (image !== baseImage(e)) changes.image = image;
     // podnik: „automaticky“ = bez úpravy; jinak id podniku nebo '' (žádný)
     if (sourcesById[e.source]?.unofficial && form.elements.place.value !== 'auto') changes.place = form.elements.place.value;
+    // zdroj: „automaticky“ = bez úpravy (platí #source: z popisu), jinak id zdroje
+    if (sourcesById[baseSource(e)]?.unofficial && form.elements.source.value !== 'auto') changes.source = form.elements.source.value;
     if (form.elements.customCategories.checked) {
       const picked = [...form.querySelectorAll('input[name="cat"]:checked')].map((i) => i.value);
       if (!picked.length) {

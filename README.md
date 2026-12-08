@@ -64,6 +64,11 @@ zdroje (RSS, Wix, rozpis hřiště, Google iCal)
   `#place: senk` (`vechtrovna`, `u-volejniku` i `uvolejniku`), `#place: zadny` = žádný podnik
   (akci v podniku pořádá někdo jiný). Neznámý název se jen zaloguje (platí automatika). Přednost
   má volba „Podnik“ v adminu (overrides `place`, '' = žádný). Ve filtrech zůstává akce pod zdrojem.
+  Pořadatel = oficiální zdroj: akci z Nezařazených / Připravovaných, kterou pořádá např. obec (jen ji
+  nezveřejnila), přesune pod zdroj `#source: obec` (id zdroje: `obec`, `knihovna`, `skola`, `sokol`,
+  `seniori`) nebo pole „Zdroj (pořadatel)“ v adminu (overrides `source`, přednost; lze vybrat i původní
+  zdroj = ignorovat `#source:`). Akce pak vypadá i filtruje se jako akce toho zdroje; původní zdroj je
+  v `originalSource`, id akce i série úprav v adminu se řídí původním zdrojem. Neznámý zdroj se zaloguje.
   Důležitá akce pro občany (svoz odpadu): `#dulezite` v popisu — v seznamu akcí žlutá karta
   na začátku dne (i pravidelná, ne ve skupině „Pravidelné“), na stránce otevíracích dob
   žlutý pruh nad přehledem Dnes/Zítra a v týdnu ikonka u míst s `"showImportant": true`
