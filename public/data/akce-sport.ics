@@ -795,7 +795,7 @@ DESCRIPTION:sraz u Sokolovny\n\nZdroj: Připravované akce
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
-UID:nezarazene-2qxy33@ostopovice-events
+UID:nezarazene-1dqs92g@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270103T160000Z
 DTEND:20270103T173000Z
@@ -844,6 +844,18 @@ URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-xchtjs@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270110T160000Z
+DTEND:20270110T173000Z
+SUMMARY:Malá kopaná
+LOCATION:Sokolovna (venkovní hřiště)
+DESCRIPTION:Marek Vašák tel. +420 724 063 294 - muži všech věkových k
+ ategorií.\n\n #fotbal\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:nezarazene-8du8v4@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270110T180000Z
@@ -877,6 +889,18 @@ SUMMARY:Cvičení ženy
 LOCATION:Sokolovna
 DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
  roj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-89bg6d@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270117T160000Z
+DTEND:20270117T173000Z
+SUMMARY:Malá kopaná
+LOCATION:Sokolovna (venkovní hřiště)
+DESCRIPTION:Marek Vašák tel. +420 724 063 294 - muži všech věkových k
+ ategorií.\n\n #fotbal\n\nZdroj: Nezařazené
 URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
@@ -918,6 +942,18 @@ URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-s6c9ir@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270124T160000Z
+DTEND:20270124T173000Z
+SUMMARY:Malá kopaná
+LOCATION:Sokolovna (venkovní hřiště)
+DESCRIPTION:Marek Vašák tel. +420 724 063 294 - muži všech věkových k
+ ategorií.\n\n #fotbal\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:nezarazene-e4xl2b@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270124T180000Z
@@ -951,6 +987,18 @@ SUMMARY:Cvičení ženy
 LOCATION:Sokolovna
 DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
  roj: Nezařazené
+URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:nezarazene-ezv40x@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270131T160000Z
+DTEND:20270131T173000Z
+SUMMARY:Malá kopaná
+LOCATION:Sokolovna (venkovní hřiště)
+DESCRIPTION:Marek Vašák tel. +420 724 063 294 - muži všech věkových k
+ ategorií.\n\n #fotbal\n\nZdroj: Nezařazené
 URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
