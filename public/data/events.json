@@ -209,6 +209,26 @@
    "icon": "ostatni.svg"
   }
  ],
+ "places": [
+  {
+   "id": "u-volejniku",
+   "name": "U Volejníků",
+   "icon": "places/u-volejniku.png",
+   "link": "https://www.uvolejniku.cz/"
+  },
+  {
+   "id": "senk",
+   "name": "Sport Šenk",
+   "icon": "tabler/beer.svg",
+   "link": null
+  },
+  {
+   "id": "vechtrovna",
+   "name": "Vechtrovna",
+   "icon": "places/vechtrovna.png",
+   "link": null
+  }
+ ],
  "events": [
   {
    "id": "knihovna-1tx4uf5",
@@ -3881,22 +3901,6 @@
    "added": "2026-10-08T08:57:48.000Z"
   },
   {
-   "id": "nezarazene-qi21ye",
-   "source": "nezarazene",
-   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
-   "start": "2026-10-07T16:30:00.000Z",
-   "end": "2026-10-07T16:30:00.000Z",
-   "allDay": false,
-   "location": "Restaurace U Volejníků",
-   "url": "https://www.facebook.com/events/1454231353296252",
-   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
-   "image": "",
-   "categories": [
-    "ostatni"
-   ],
-   "added": "2026-10-08T02:28:26.000Z"
-  },
-  {
    "id": "nezarazene-62g964",
    "source": "nezarazene",
    "title": "Cvičení ženy",
@@ -3916,6 +3920,23 @@
     "sport"
    ],
    "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-qi21ye",
+   "source": "nezarazene",
+   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
+   "start": "2026-10-07T16:30:00.000Z",
+   "end": "2026-10-07T16:30:00.000Z",
+   "allDay": false,
+   "location": "Restaurace U Volejníků",
+   "url": "https://www.facebook.com/events/1454231353296252",
+   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
+   "image": "",
+   "categories": [
+    "ostatni"
+   ],
+   "added": "2026-10-08T02:28:26.000Z",
+   "place": "u-volejniku"
   },
   {
    "id": "knihovna-nmnfay",
@@ -4398,7 +4419,8 @@
    "categories": [
     "kultura"
    ],
-   "added": "2026-10-16T07:41:07.059Z"
+   "added": "2026-10-16T07:41:07.059Z",
+   "place": "u-volejniku"
   },
   {
    "id": "nezarazene-s7pjp",
@@ -5085,7 +5107,8 @@
    "categories": [
     "kultura"
    ],
-   "added": "2026-11-08T21:45:56.637Z"
+   "added": "2026-11-08T21:45:56.637Z",
+   "place": "u-volejniku"
   },
   {
    "id": "nezarazene-813om6",
@@ -5403,7 +5426,8 @@
    "categories": [
     "kultura"
    ],
-   "added": "2026-11-08T21:45:56.637Z"
+   "added": "2026-11-08T21:45:56.637Z",
+   "place": "vechtrovna"
   },
   {
    "id": "nezarazene-i3e9k9",

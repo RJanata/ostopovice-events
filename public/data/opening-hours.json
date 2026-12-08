@@ -373,8 +373,9 @@
   {
    "id": "u-volejniku",
    "name": "U Volejníků",
-   "icon": "tabler/tools-kitchen-2.svg",
+   "icon": "places/u-volejniku.png",
    "category": "pohostinstvi",
+   "eventPlace": true,
    "address": "Školní 1/20",
    "phone": "+420 547 351 881",
    "email": "dotazy@uvolejniku.cz",
@@ -404,6 +405,7 @@
     ]
    },
    "social": {
+    "facebook": "https://www.facebook.com/restauraceuvolejniku",
     "instagram": "https://www.instagram.com/restauraceuvolejniku"
    },
    "events": [
@@ -424,6 +426,7 @@
    "name": "Sport Šenk",
    "icon": "tabler/beer.svg",
    "category": "pohostinstvi",
+   "eventPlace": true,
    "address": "Osvobození 17/4",
    "map": "https://mapy.com/cs/?source=firm&id=13117783",
    "hours": {
@@ -542,8 +545,9 @@
   {
    "id": "vechtrovna",
    "name": "Vechtrovna",
-   "icon": "tabler/beer.svg",
+   "icon": "places/vechtrovna.png",
    "category": "pohostinstvi",
+   "eventPlace": true,
    "village": "Troubsko",
    "address": "U Dráhy 128/5, Troubsko",
    "phone": "+420 737 121 138",
