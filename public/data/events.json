@@ -5095,12 +5095,13 @@
    "source": "nezarazene",
    "title": "Výstava obrazů: Pavel Pospíšil alias Baroch",
    "start": "2026-11-08",
-   "end": "2026-12-31",
+   "end": "2026-11-30",
    "allDay": true,
-   "location": "Restaurace U Volejníků",
+   "location": "",
    "url": "https://www.facebook.com/groups/1140666252706973/posts/28929338560079702/",
    "description": "",
    "image": "",
+   "placeTag": "uvolejniku",
    "tagCategories": [
     "kultura"
    ],
@@ -6132,6 +6133,26 @@
    "originalAllDay": true
   },
   {
+   "id": "nezarazene-1lcdi2k",
+   "source": "nezarazene",
+   "title": "Mše svatá",
+   "start": "2026-11-25T17:00:00.000Z",
+   "end": "2026-11-25T18:00:00.000Z",
+   "allDay": false,
+   "location": "Kaple sv. Jana Křtitele",
+   "url": "https://farnost.troubsko.cz/",
+   "description": "",
+   "image": "",
+   "recurring": true,
+   "tagCategories": [
+    "cirkev"
+   ],
+   "categories": [
+    "cirkev"
+   ],
+   "added": "2026-10-08T08:57:48.000Z"
+  },
+  {
    "id": "nezarazene-1uclek6",
    "source": "nezarazene",
    "title": "Adventní dílna s Monikou Stoklasovou",
@@ -6151,26 +6172,6 @@
    ],
    "hidden": true,
    "added": "2026-11-06T10:48:43.168Z"
-  },
-  {
-   "id": "nezarazene-1lcdi2k",
-   "source": "nezarazene",
-   "title": "Mše svatá",
-   "start": "2026-11-25T17:00:00.000Z",
-   "end": "2026-11-25T18:00:00.000Z",
-   "allDay": false,
-   "location": "Kaple sv. Jana Křtitele",
-   "url": "https://farnost.troubsko.cz/",
-   "description": "",
-   "image": "",
-   "recurring": true,
-   "tagCategories": [
-    "cirkev"
-   ],
-   "categories": [
-    "cirkev"
-   ],
-   "added": "2026-10-08T08:57:48.000Z"
   },
   {
    "id": "nezarazene-4suete",
@@ -6431,21 +6432,23 @@
   },
   {
    "id": "pripravovane-1gi8z6o",
-   "source": "pripravovane",
+   "source": "obec",
    "title": "Adventní světýlka",
    "start": "2026-12-01",
    "end": "2026-12-24",
    "allDay": true,
-   "location": "",
+   "location": "různé ulice Ostpovic",
    "url": "",
    "description": "Vánoční hra pro děti.",
    "image": "",
+   "sourceTag": "obec",
    "tagCategories": [
     "deti"
    ],
    "categories": [
     "deti"
    ],
+   "originalSource": "pripravovane",
    "added": "2026-10-08T02:44:23.000Z"
   },
   {

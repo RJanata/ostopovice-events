@@ -114,9 +114,8 @@ BEGIN:VEVENT
 UID:nezarazene-1twvpnd@ostopovice-events
 DTSTAMP:20261108T214556Z
 DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20261201
 SUMMARY:Výstava obrazů: Pavel Pospíšil alias Baroch
-LOCATION:Restaurace U Volejníků
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://www.facebook.com/groups/1140666252706973/posts/2892933856007970
  2/
