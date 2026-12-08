@@ -29,6 +29,7 @@ const state = {
 
 let data = null;
 let sourcesById = {};
+let placesById = {}; // podniky s ikonou u akcí (events.json → places)
 let categoriesById = {};
 let today = '';
 
@@ -216,7 +217,10 @@ function writeHash() {
 function eventSource(e, fallback = {}) {
   const source = sourcesById[e.source] || fallback;
   const feed = e.feed && source.feeds?.find((f) => f.id === e.feed);
-  return feed ? { ...source, name: feed.fullName || source.name, icon: feed.icon || source.icon } : source;
+  if (feed) return { ...source, name: feed.fullName || source.name, icon: feed.icon || source.icon };
+  // podnik (Šenk, Vechtrovna…) u neoficiální akce: jeho název a ikona místo „Nezařazené“
+  const place = e.place && placesById[e.place];
+  return place ? { ...source, name: place.name, icon: place.icon || source.icon } : source;
 }
 
 function sourceIcon(source, small = false) {
@@ -1280,6 +1284,7 @@ async function initUpcoming(box) {
     return;
   }
   sourcesById = Object.fromEntries(data.sources.map((s) => [s.id, s]));
+  placesById = Object.fromEntries((data.places || []).map((p) => [p.id, p]));
   categoriesById = Object.fromEntries(data.categories.map((c) => [c.id, c]));
   data.events.forEach(prepareEvent);
   renderUpcoming(box);
@@ -1765,6 +1770,7 @@ async function init() {
   }
   await hoursLoaded;
   sourcesById = Object.fromEntries(data.sources.map((s) => [s.id, s]));
+  placesById = Object.fromEntries((data.places || []).map((p) => [p.id, p]));
   categoriesById = Object.fromEntries(data.categories.map((c) => [c.id, c]));
   data.events.forEach(prepareEvent);
   renderStatus();

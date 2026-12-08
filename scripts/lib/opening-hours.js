@@ -43,7 +43,7 @@ function checkHours(hours, where, log) {
  * sources = akce zdroje bez uvedeného místa (knihovna má domácí adresu skrytou), locations = místo akce,
  * titles = název akce (např. „Vechtrovna: Hudební večer“).
  */
-function eventMatcher(rule) {
+export function eventMatcher(rule) {
   if (!rule) return null;
   const regexes = (list) => (list || []).map((text) => new RegExp(normalize(text)));
   const locations = regexes(rule.locations);

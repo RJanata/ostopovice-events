@@ -21,6 +21,7 @@ const TIME_ZONE = 'Europe/Prague';
 
 let data = null;
 let sourcesById = {};
+let placesById = {}; // podniky s ikonou u akcí (events.json → places)
 let categories = [];
 let overrides = { series: {}, events: {} };
 let overridesSha = null;
@@ -226,6 +227,8 @@ const baseTitle = (e) => e.originalTitle || e.title;
 const baseLocation = (e) => ('originalLocation' in e ? e.originalLocation : e.location) || '';
 // obrázek ze zdroje: ze stránky akce (obec, knihovna) nebo z popisu v Google kalendáři (#img:)
 const baseImage = (e) => ('originalImage' in e ? e.originalImage : e.image) || '';
+// podnik (Šenk, Vechtrovna…) u neoficiální akce: automaticky podle místa / názvu, '' = žádný
+const basePlace = (e) => ('originalPlace' in e ? e.originalPlace : e.place) || '';
 const seriesKey = (e) => `${e.source}|${baseTitle(e)}`;
 const pick = (obj, key, originalKey) => (originalKey in obj ? obj[originalKey] : obj[key]);
 const baseWhen = (e) => ({
@@ -267,6 +270,7 @@ function effective(e) {
     note: changes.note || '',
     location: 'location' in changes ? changes.location : baseLocation(e),
     image: 'image' in changes ? changes.image : baseImage(e),
+    place: 'place' in changes ? changes.place : basePlace(e),
     categories: changes.categories || e.categories,
     hidden: Boolean(changes.hidden),
     long: 'long' in changes ? changes.long : baseLong(e),
@@ -280,6 +284,7 @@ function isUnpublished(e, eff = effective(e)) {
   return !same(eff.title, e.title)
     || !same(eff.location, e.location)
     || !same(eff.image, e.image)
+    || !same(eff.place, e.place)
     || !same(eff.note, e.note)
     || eff.hidden !== Boolean(e.hidden)
     || eff.long !== e.long
@@ -347,6 +352,9 @@ function renderList() {
       ? `<span${edited(true, baseImage(e) || 'bez obrázku')}>${eff.image ? 'vlastní obrázek' : 'obrázek odebrán'}</span>`
       : '';
     const display = 'long' in ch ? `<span${edited(true)}>${LONG_LABELS[ch.long]}</span>` : '';
+    const placeName = (id) => (id ? placesById[id]?.name || id : 'bez podniku');
+    const venue = 'place' in ch && ch.place !== basePlace(e)
+      ? `<span${edited(true, placeName(basePlace(e)))}>${escapeHtml(placeName(ch.place))}</span>` : '';
     const link = e.url ? `<a href="${escapeHtml(e.url)}" target="_blank" rel="noopener">původní akce ↗</a>` : '';
     const moved = formatWhen(eff.when) !== formatWhen(baseWhen(e)) ? `<span>původně: ${escapeHtml(formatWhen(baseWhen(e)))}</span>` : '';
     return `<div class="admin-row${eff.hidden ? ' admin-row--hidden' : ''}" data-id="${escapeHtml(e.id)}">
@@ -354,7 +362,7 @@ function renderList() {
         <div>
           <div class="admin-row__title"><span${edited(renamed, baseTitle(e))}>${escapeHtml(eff.title)}</span></div>
           <div class="admin-row__meta">
-            <span>${escapeHtml(src.name)}</span>${place}<span class="event__tags${ch.categories ? ' is-edited' : ''}"${ch.categories ? ' title="Kategorie upravené ručně"' : ''}>${tags}</span>${image}${display}${renamed}${moved}${link}${badges}
+            <span>${escapeHtml(src.name)}</span>${place}<span class="event__tags${ch.categories ? ' is-edited' : ''}"${ch.categories ? ' title="Kategorie upravené ručně"' : ''}>${tags}</span>${venue}${image}${display}${renamed}${moved}${link}${badges}
           </div>
           ${eff.note ? `<div class="admin-row__note"><span${edited(true)}>${escapeHtml(eff.note)}</span></div>` : ''}
         </div>
@@ -380,6 +388,17 @@ function mountEditForm(slot, e) {
   form.querySelector('.admin-original').textContent = `Původní název ze zdroje: ${baseTitle(e)}`;
   form.elements.location.value = eff.location;
   form.elements.location.placeholder = baseLocation(e) || 'např. Sokolovna Ostopovice, Školní 5';
+  // podnik jen u neoficiálních zdrojů (Nezařazené, Připravované); automaticky = podle místa / názvu při sběru
+  const placeField = form.querySelector('.admin-place');
+  if (sourcesById[e.source]?.unofficial && Object.keys(placesById).length) {
+    placeField.hidden = false;
+    const auto = basePlace(e);
+    const option = (value, label) => `<option value="${escapeHtml(value)}">${escapeHtml(label)}</option>`;
+    form.elements.place.innerHTML = option('auto', `automaticky (${auto ? placesById[auto]?.name || auto : 'žádný'})`)
+      + option('', 'žádný – zůstane „Nezařazené“')
+      + Object.values(placesById).map((p) => option(p.id, p.name)).join('');
+    form.elements.place.value = 'place' in eff.changes ? eff.changes.place : 'auto';
+  }
   form.querySelector('.admin-original-location').textContent = baseLocation(e)
     ? `Ze zdroje: ${baseLocation(e)}`
     : 'Zdroj místo neuvádí (nebo jde o „domácí“ místo pořadatele, které se nezobrazuje).';
@@ -482,6 +501,8 @@ function mountEditForm(slot, e) {
       return;
     }
     if (image !== baseImage(e)) changes.image = image;
+    // podnik: „automaticky“ = bez úpravy; jinak id podniku nebo '' (žádný)
+    if (sourcesById[e.source]?.unofficial && form.elements.place.value !== 'auto') changes.place = form.elements.place.value;
     if (form.elements.customCategories.checked) {
       const picked = [...form.querySelectorAll('input[name="cat"]:checked')].map((i) => i.value);
       if (!picked.length) {
@@ -798,6 +819,7 @@ async function reloadEvents({ render = true } = {}) {
   const response = await fetch(`data/events.json?t=${Date.now()}`, { cache: 'no-store' });
   data = await withStatus(await response.json(), `data/status.json?t=${Date.now()}`);
   sourcesById = Object.fromEntries(data.sources.map((s) => [s.id, s]));
+  placesById = Object.fromEntries((data.places || []).map((p) => [p.id, p]));
   categories = data.categories;
   $('last-update').textContent = new Date(data.generatedAt).toLocaleString('cs-CZ', {
     timeZone: TIME_ZONE, day: 'numeric', month: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit',

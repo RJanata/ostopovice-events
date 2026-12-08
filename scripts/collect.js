@@ -16,7 +16,7 @@ import path from 'node:path';
 import { buildRules, buildTagMap, categorize, extractTags } from './lib/categorize.js';
 import { fetchText } from './lib/http.js';
 import { buildIcs } from './lib/ics.js';
-import { buildOpeningHours } from './lib/opening-hours.js';
+import { buildOpeningHours, eventMatcher } from './lib/opening-hours.js';
 import { normalize, shortHash, truncate } from './lib/text.js';
 import { addDays, eventLastDay, fromPragueTime, pragueDay } from './lib/time.js';
 import * as icalAdapter from './adapters/ical.js';
@@ -105,6 +105,19 @@ function extractImage(description) {
 }
 
 /**
+ * „#place: senk“ v popisu = podnik akce (id z config/opening-hours.json, pomlčky nevadí: uvolejniku),
+ * „#place: zadny“ = žádný (akce zůstane „Nezařazené“). Přednost před automatikou, admin má přednost před ním.
+ */
+function extractPlace(description) {
+  let place = null;
+  const text = String(description || '').replace(/(^|\s)#place[^\S\n]*:[^\S\n]*([\p{L}0-9-]+)/giu, (match, space, name) => {
+    if (place === null) place = normalize(name);
+    return space;
+  });
+  return { place, description: text };
+}
+
+/**
  * „#dulezite“ v popisu = důležitá akce pro občany (svoz odpadu…): v seznamu zvýrazněná
  * i jako pravidelná, na stránce otevíracích dob nad přehledem dne.
  */
@@ -155,7 +168,8 @@ function finalizeEvent(raw, source, rules, tagMap) {
   const longTagged = extractLong(important.description);
   const iconed = extractIcon(longTagged.description);
   const imaged = extractImage(iconed.description);
-  const linked = extractLink(imaged.description);
+  const placed = extractPlace(imaged.description);
+  const linked = extractLink(placed.description);
   const tagged = extractTags(linked.description, tagMap);
   const event = {
     id: `${source.id}-${shortHash(raw.uid)}`,
@@ -171,6 +185,7 @@ function finalizeEvent(raw, source, rules, tagMap) {
     image: imaged.image || raw.image || '',
   };
   if (iconed.icon) event.icon = iconed.icon;
+  if (placed.place !== null) event.placeTag = placed.place; // podnik z #place: (vyhodnotí assignPlaces)
   if (longTagged.long) event.long = true;
   if (important.important) event.important = true;
   if (raw.extra) event.extra = raw.extra;
@@ -244,6 +259,47 @@ function applyOverrides(event, overrides) {
   // ručně přejmenovaná akce: krátký název ze zdroje by v kalendáři ukazoval ten starý
   if (changes.title && !changes.shortTitle) delete result.shortTitle;
   return result;
+}
+
+/**
+ * Akce z neoficiálních zdrojů (Nezařazené, Připravované) v podniku z config/opening-hours.json
+ * s `eventPlace: true` (Šenk, Vechtrovna, U Volejníků): podle jeho `eventMatch` (místo, název) dostane
+ * `place` → web u akce ukáže podnik s jeho ikonou místo „Nezařazené“ (ve filtrech zůstává pod zdrojem,
+ * jako Farnost Troubsko). Oficiální zdroje (např. Klub seniorů u Volejníků) se nemění — pořádá je zdroj.
+ * V Google kalendáři „#place: senk“ / „#place: zadny“ (placeTag) má přednost před automatikou.
+ * Ručně z adminu (overrides.json `place`): id podniku, nebo '' = žádný (akce zůstane „Nezařazené“);
+ * hodnota ze zdroje (#place: nebo automatika) se pak schová do `originalPlace` (null = žádná).
+ * Vrací podniky pro events.json: [{ id, name, icon, link }].
+ */
+async function assignPlaces(events, sources, overrides) {
+  const config = JSON.parse(await readFile(path.join(ROOT, 'config', 'opening-hours.json'), 'utf8'));
+  const places = config.places.filter((p) => p.eventPlace && p.eventMatch)
+    .map((p) => ({ ...p, match: eventMatcher(p.eventMatch) }));
+  const unofficial = new Set(sources.filter((s) => s.unofficial).map((s) => s.id));
+  for (const e of events) {
+    delete e.place;
+    delete e.originalPlace;
+    if (!unofficial.has(e.source) || e.feed) continue;
+    const auto = (e.placeTag !== undefined ? placeFromTag(e.placeTag, e.title) : null) ?? (places.find((p) => p.match(e))?.id || '');
+    const changes = {
+      ...overrides.series?.[`${e.source}|${e.originalTitle || e.title}`],
+      ...overrides.events?.[e.id],
+    };
+    const manual = 'place' in changes && (changes.place === '' || places.some((p) => p.id === changes.place));
+    const place = manual ? changes.place : auto;
+    if (place) e.place = place;
+    if (manual && place !== auto) e.originalPlace = auto || null;
+  }
+  return places.map((p) => ({ id: p.id, name: p.name, icon: p.icon, link: p.web || null }));
+
+  /** #place: → id podniku (bez ohledu na pomlčky: uvolejniku = u-volejniku), žádný = '', překlep = null (automatika). */
+  function placeFromTag(tag, title) {
+    if (['zadny', 'none', 'nezarazene', '-'].includes(tag)) return '';
+    const bare = (id) => id.replace(/-/g, '');
+    const found = places.find((p) => bare(p.id) === bare(tag));
+    if (!found) log(`  ! #place: neznámý podnik „${tag}“ (${title})`);
+    return found?.id ?? null;
+  }
 }
 
 /** Klíč pro hledání stejné akce v různých zdrojích: název bez diakritiky a interpunkce + den. */
@@ -465,6 +521,7 @@ async function main() {
   const events = dedupe(allEvents, sourceOrder).sort((a, b) => sortKey(a).localeCompare(sortKey(b)));
   const newlyAdded = markAdded(events, previous.events, now);
   await ensureIcons(events);
+  const eventPlaces = await assignPlaces(events, sources, overrides);
 
   const publicSources = sources
     .filter((s) => s.enabled !== false)
@@ -480,6 +537,8 @@ async function main() {
     calendarName: CALENDAR_NAME,
     sources: publicSources,
     categories: categoriesConfig.categories.map(({ id, label, shortLabel, color, icon }) => ({ id, label, shortLabel: shortLabel || label, color, icon })),
+    // podniky s vlastní ikonou u akcí (Nezařazené / Připravované v Šenku, Vechtrovně…), viz assignPlaces
+    places: eventPlaces,
     events,
   };
 

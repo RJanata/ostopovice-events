@@ -58,6 +58,12 @@ zdroje (RSS, Wix, rozpis hřiště, Google iCal)
   Obrázek k akci (plakát, upoutávka): `#img: https://…` (kdekoli v popisu, adresa obrázku
   na webu) — v seznamu akcí se ukáže jako náhled vpravo, klepnutím celý. Má přednost před
   obrázkem ze zdroje (obec a knihovna obrázky dodávají samy) a z popisu zmizí.
+  Podnik akce (Šenk, Vechtrovna, U Volejníků — místa s `"eventPlace": true` v
+  `config/opening-hours.json`): u akce z Nezařazených / Připravovaných se místo „Nezařazené“
+  ukáže název a ikona podniku. Automaticky podle jeho `eventMatch` (místo, název akce); ručně
+  `#place: senk` (`vechtrovna`, `u-volejniku` i `uvolejniku`), `#place: zadny` = žádný podnik
+  (akci v podniku pořádá někdo jiný). Neznámý název se jen zaloguje (platí automatika). Přednost
+  má volba „Podnik“ v adminu (overrides `place`, '' = žádný). Ve filtrech zůstává akce pod zdrojem.
   Důležitá akce pro občany (svoz odpadu): `#dulezite` v popisu — v seznamu akcí žlutá karta
   na začátku dne (i pravidelná, ne ve skupině „Pravidelné“), na stránce otevíracích dob
   žlutý pruh nad přehledem Dnes/Zítra a v týdnu ikonka u míst s `"showImportant": true`
