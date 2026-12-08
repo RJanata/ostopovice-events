@@ -131,6 +131,19 @@ function extractPlace(description) {
 }
 
 /**
+ * „#note: Koná se v sokolovně“ v popisu = poznámka u akce (do konce řádku), jako z adminu.
+ * Uloží se jako `sourceNote`; poznámka z adminu ji přepíše (i prázdná = bez poznámky).
+ */
+function extractNote(description) {
+  let note = '';
+  const text = String(description || '').replace(/(^|\s)#note[^\S\n]*:[^\S\n]*([^\n]*)/giu, (match, space, value) => {
+    if (!note) note = value.trim();
+    return space;
+  });
+  return { note, description: text };
+}
+
+/**
  * „#dulezite“ v popisu = důležitá akce pro občany (svoz odpadu…): v seznamu zvýrazněná
  * i jako pravidelná, na stránce otevíracích dob nad přehledem dne.
  */
@@ -177,7 +190,8 @@ async function ensureIcons(events) {
 }
 
 function finalizeEvent(raw, source, rules, tagMap) {
-  const important = extractImportant(raw.description);
+  const noted = extractNote(raw.description);
+  const important = extractImportant(noted.description);
   const longTagged = extractLong(important.description);
   const iconed = extractIcon(longTagged.description);
   const imaged = extractImage(iconed.description);
@@ -199,6 +213,7 @@ function finalizeEvent(raw, source, rules, tagMap) {
     image: imaged.image || raw.image || '',
   };
   if (iconed.icon) event.icon = iconed.icon;
+  if (noted.note) event.sourceNote = noted.note; // poznámka z #note: (applySourceRules z ní dělá note)
   if (placed.place !== null) event.placeTag = placed.place; // podnik z #place: (vyhodnotí assignPlaces)
   if (sourced.source !== null) event.sourceTag = sourced.source; // zdroj z #source: (vyhodnotí withSource)
   if (longTagged.long) event.long = true;
@@ -229,6 +244,7 @@ function applySourceRules(event, source, rules) {
     }
   }
   for (const field of OVERRIDE_ONLY) delete e[field];
+  if (e.sourceNote) e.note = e.sourceNote;
   // změněný zdroj (admin / #source:) se počítá při každém běhu znovu, viz withSource
   if ('originalSource' in e) {
     e.source = e.originalSource;
@@ -248,6 +264,8 @@ function applySourceRules(event, source, rules) {
 const OVERRIDABLE = {
   title: 'originalTitle',
   location: 'originalLocation',
+  // Podrobnosti (popis); '' = bez podrobností
+  description: 'originalDescription',
   // vlastní obrázek / plakát z adminu ('' = bez obrázku); původní je ze zdroje nebo z #img: v popisu
   image: 'originalImage',
   start: 'originalStart',
@@ -257,7 +275,7 @@ const OVERRIDABLE = {
   // true = dlouhodobá akce (tenká čára), false = vždy plný pruh; bez pole rozhoduje délka (8+ dní)
   long: 'originalLong',
 };
-// pole, která vznikají jen z ručních úprav (ze zdroje nikdy nepřijdou)
+// pole, která vznikají jen z ručních úprav (ze zdroje nikdy nepřijdou); poznámka i z #note: (sourceNote)
 const OVERRIDE_ONLY = ['note', 'hidden'];
 // razítko úpravy z adminu (zapisuje ho api-server)
 const EDIT_STAMP = ['editedBy', 'editedAt'];

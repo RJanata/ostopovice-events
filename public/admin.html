@@ -88,8 +88,14 @@
       <label class="admin-field">
         <span>Poznámka</span>
         <textarea name="note" rows="2" placeholder="např. Změna místa – koná se v sokolovně"></textarea>
-        <small>Zobrazí se na webu vždy u akce, pod zdrojem, typem a adresou.</small>
+        <small>Jen důležité věci (změna místa, času…). Zobrazí se na webu vždy u akce, pod zdrojem, typem a adresou. V Google kalendáři jde zadat i do popisu: „#note: Koná se v sokolovně“ (do konce řádku).</small>
       </label>
+      <div class="admin-field">
+        <label for="admin-description"><span>Podrobnosti</span></label>
+        <textarea id="admin-description" name="description" rows="5" placeholder="Popis akce – program, vstupné, pro koho je…"></textarea>
+        <small>Zobrazí se na webu po rozkliknutí „Podrobnosti“. Předvyplněno textem ze zdroje; prázdné = bez podrobností. Odkaz: [text](https://…).
+          <button type="button" class="link-button" data-action="restore-description" hidden>Vrátit text ze zdroje</button></small>
+      </div>
       <fieldset class="admin-field admin-when">
         <legend>Datum a čas</legend>
         <div class="admin-when__row">

@@ -64,6 +64,9 @@ zdroje (RSS, Wix, rozpis hřiště, Google iCal)
   `#place: senk` (`vechtrovna`, `u-volejniku` i `uvolejniku`), `#place: zadny` = žádný podnik
   (akci v podniku pořádá někdo jiný). Neznámý název se jen zaloguje (platí automatika). Přednost
   má volba „Podnik“ v adminu (overrides `place`, '' = žádný). Ve filtrech zůstává akce pod zdrojem.
+  Poznámka u akce (jen důležité: změna místa, času…): `#note: Koná se v sokolovně` v popisu (do konce
+  řádku, uloží se jako `sourceNote`) nebo pole „Poznámka“ v adminu (overrides `note`, přednost;
+  '' = bez poznámky). Podrobnosti (popis) jdou v adminu přepsat nebo doplnit (overrides `description`).
   Pořadatel = oficiální zdroj: akci z Nezařazených / Připravovaných, kterou pořádá např. obec (jen ji
   nezveřejnila), přesune pod zdroj `#source: obec` (id zdroje: `obec`, `knihovna`, `skola`, `sokol`,
   `seniori`) nebo pole „Zdroj (pořadatel)“ v adminu (overrides `source`, přednost; lze vybrat i původní

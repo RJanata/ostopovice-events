@@ -225,6 +225,10 @@ function categoryIcon(category) {
 
 const baseTitle = (e) => e.originalTitle || e.title;
 const baseLocation = (e) => ('originalLocation' in e ? e.originalLocation : e.location) || '';
+// Podrobnosti (popis) ze zdroje
+// poznámka z Google kalendáře (#note: v popisu)
+const baseNote = (e) => e.sourceNote || '';
+const baseDescription = (e) => ('originalDescription' in e ? e.originalDescription : e.description) || '';
 // obrázek ze zdroje: ze stránky akce (obec, knihovna) nebo z popisu v Google kalendáři (#img:)
 const baseImage = (e) => ('originalImage' in e ? e.originalImage : e.image) || '';
 // podnik (Šenk, Vechtrovna…) u neoficiální akce: automaticky podle místa / názvu, '' = žádný
@@ -276,8 +280,9 @@ function effective(e) {
       end: changes.end ?? base.end,
       allDay: changes.allDay ?? base.allDay,
     },
-    note: changes.note || '',
+    note: 'note' in changes ? changes.note || '' : baseNote(e),
     location: 'location' in changes ? changes.location : baseLocation(e),
+    description: 'description' in changes ? changes.description : baseDescription(e),
     image: 'image' in changes ? changes.image : baseImage(e),
     place: 'place' in changes ? changes.place : basePlace(e),
     source: 'source' in changes ? changes.source : autoSource(e),
@@ -293,6 +298,7 @@ function isUnpublished(e, eff = effective(e)) {
   const same = (a, b) => JSON.stringify(a ?? '') === JSON.stringify(b ?? '');
   return !same(eff.title, e.title)
     || !same(eff.location, e.location)
+    || !same(eff.description, e.description)
     || !same(eff.image, e.image)
     || !same(eff.place, e.place)
     || (sourcesById[baseSource(e)]?.unofficial && eff.source !== e.source)
@@ -364,6 +370,9 @@ function renderList() {
       ? `<span${edited(true, baseImage(e) || 'bez obrázku')}>${eff.image ? 'vlastní obrázek' : 'obrázek odebrán'}</span>`
       : '';
     const display = 'long' in ch ? `<span${edited(true)}>${LONG_LABELS[ch.long]}</span>` : '';
+    const details = 'description' in ch && ch.description !== baseDescription(e)
+      ? `<span${edited(true, baseDescription(e) || 'bez podrobností')}>${eff.description ? 'vlastní podrobnosti' : 'podrobnosti odebrány'}</span>`
+      : '';
     const placeName = (id) => (id ? placesById[id]?.name || id : 'bez podniku');
     const venue = 'place' in ch && ch.place !== basePlace(e)
       ? `<span${edited(true, placeName(basePlace(e)))}>${escapeHtml(placeName(ch.place))}</span>` : '';
@@ -374,9 +383,9 @@ function renderList() {
         <div>
           <div class="admin-row__title"><span${edited(renamed, baseTitle(e))}>${escapeHtml(eff.title)}</span></div>
           <div class="admin-row__meta">
-            <span${edited(sourceMoved, sourcesById[baseSource(e)]?.name)}>${escapeHtml(src.name)}</span>${place}<span class="event__tags${ch.categories ? ' is-edited' : ''}"${ch.categories ? ' title="Kategorie upravené ručně"' : ''}>${tags}</span>${venue}${image}${display}${renamed}${moved}${link}${badges}
+            <span${edited(sourceMoved, sourcesById[baseSource(e)]?.name)}>${escapeHtml(src.name)}</span>${place}<span class="event__tags${ch.categories ? ' is-edited' : ''}"${ch.categories ? ' title="Kategorie upravené ručně"' : ''}>${tags}</span>${venue}${image}${details}${display}${renamed}${moved}${link}${badges}
           </div>
-          ${eff.note ? `<div class="admin-row__note"><span${edited(true)}>${escapeHtml(eff.note)}</span></div>` : ''}
+          ${eff.note ? `<div class="admin-row__note"><span${edited(eff.note !== baseNote(e), baseNote(e))}>${escapeHtml(eff.note)}</span></div>` : ''}
         </div>
         <button type="button" class="button button--small button--ghost" data-action="edit"${editor ? '' : ' disabled title="Nejdřív se přihlaste"'}>Upravit</button>
         ${editingId === e.id ? '<div class="admin-edit-slot"></div>' : ''}
@@ -399,6 +408,17 @@ function mountEditForm(slot, e) {
   form.elements.title.placeholder = baseTitle(e);
   form.querySelector('.admin-original').textContent = `Původní název ze zdroje: ${baseTitle(e)}`;
   form.elements.location.value = eff.location;
+  // podrobnosti: předvyplněné textem ze zdroje, ten jde upravit, smazat, nebo napsat vlastní
+  const description = form.elements.description;
+  const restoreDescription = form.querySelector('[data-action="restore-description"]');
+  description.value = eff.description;
+  const syncDescription = () => { restoreDescription.hidden = description.value.trim() === baseDescription(e); };
+  restoreDescription.addEventListener('click', () => {
+    description.value = baseDescription(e);
+    syncDescription();
+  });
+  description.addEventListener('input', syncDescription);
+  syncDescription();
   form.elements.location.placeholder = baseLocation(e) || 'např. Sokolovna Ostopovice, Školní 5';
   // zdroj (pořadatel) jen u neoficiálních zdrojů: přesun pod oficiální (obec…)
   const sourceField = form.querySelector('.admin-source-field');
@@ -519,6 +539,8 @@ function mountEditForm(slot, e) {
     if (title && title !== baseTitle(e)) changes.title = title;
     const location = form.elements.location.value.trim();
     if (location !== baseLocation(e)) changes.location = location;
+    const details = form.elements.description.value.trim();
+    if (details !== baseDescription(e)) changes.description = details;
     const image = form.elements.image.value.trim();
     if (image && !/^https?:\/\/\S+$/i.test(image)) {
       setMessage($('admin-message'), 'Adresa obrázku musí začínat https:// (nebo pole nechte prázdné = bez obrázku).', 'error');
@@ -541,7 +563,7 @@ function mountEditForm(slot, e) {
     const long = DISPLAY_VALUES[form.elements.display.value];
     if (long !== baseLong(e)) changes.long = long ?? null;
     const note = form.elements.note.value.trim();
-    if (note) changes.note = note;
+    if (note !== baseNote(e)) changes.note = note;
 
     const scope = count > 1 ? form.elements.scope.value : 'event';
 
