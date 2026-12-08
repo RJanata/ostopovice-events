@@ -307,3 +307,25 @@
 .hours-detail .cat-icon { width: 12px; height: 12px; position: relative; top: 1px; }
 /* odkaz „Jiná otevírací doba?“ pod přehledem */
 .hours-more { margin: 16px 0 12px; }
+
+/* vložená verze (web obce): název místa 16 px tučně (v přehledu dne i v kartách týdne), svozy 18 px,
+   týden 18 px, stavové fazolky, štítek obchodů nad 200 m² a změna doby
+   v příštím týdnu 14 px, ostatní texty 16 px, poznámky a kontakty v kartách
+   (nad i pod čarou) 14 px, odkaz dole 14 px (style.css) */
+html.embed :is(.hours-card__title, .today-row__name) { font-size: 16px; font-weight: 700; }
+html.embed .today__important { font-size: 18px; }
+html.embed .hours-week__range { font-size: 18px; }
+html.embed .hours-status { font-size: 14px; }
+html.embed :is(.hours-shops, .hours-upcoming) { font-size: 14px; }
+html.embed :is(.hours-days, .today-row, .today-row__events, .hours-holidays) { font-size: 16px; }
+html.embed :is(.hours-card__note, .hours-card__contacts) { font-size: 14px; }
+/* větší písmo = širší doby → karty min. o tolik širší (jinak dvě doby za sebou přetečou) */
+html.embed { --card-min: 280px; }
+html.embed[data-font="sofia"] { --card-min: 310px; }
+/* záložky Dnes / Zítra / Celý týden 18 px, datum v záložce a číslo týdne 14 px,
+   v týdnu den v týdnu 16 px, datum 14 px, akce u dne (ikona s časem, rozbalené podrobnosti) 12 px */
+html.embed .today__tab { font-size: 18px; }
+html.embed :is(.today__tab small, .hours-week__range small) { font-size: 14px; }
+html.embed .hours-day__name { font-size: 16px; }
+html.embed .hours-day__name small { font-size: 14px; }
+html.embed :is(.hours-day__event span, .hours-day__details) { font-size: 12px; }
