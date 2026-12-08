@@ -3,25 +3,34 @@
 #   embed-demo/index.html           – kalendář akcí (iframe /embed)
 #   embed-demo/oteviraci-doby.html  – otevírací doby (iframe /embed-oteviraci-doby)
 # Sekce .ipopagetext (a „Měsíční přehled akcí“) jde pryč, místo ní kód z embed-demo/snippet-*.html.
-# Odkazy na kalendář a otevírací doby vedou na tyto lokální stránky (relativně → složka jde nasadit
+# Je-li stažená i úvodní stránka obce (embed-demo/raw/home.html), vznikne navíc
+#   embed-demo/uvod.html            – úvodní stránka, v sekci „Kalendář akcí“ nejbližší akce (iframe /embed-upcoming)
+# Odkazy na kalendář, otevírací doby a úvod vedou na tyto lokální stránky (relativně → složka jde nasadit
 # kamkoli), ostatní odkazy, styly a obrázky na živý web obce.
 #
-# Spuštění: C:\Utilities\Python\python.exe -I scripts/build-embed-demo.py [adresa kalendáře] [výstupní složka]
+# Spuštění: C:\Utilities\Python\python.exe -I scripts/build-embed-demo.py [adresa kalendáře] [výstupní složka] [--bundle]
 #   bez adresy: http://localhost:4173 (npm run serve); pro nasazení https://kalendar.prolidiostopovice.cz
+#   --bundle: kalendář a nejbližší akce z TÉTO větve přibalit do <výstup>/kalendar/ (ještě nejsou
+#   nasazené); data (events.json…) se berou z adresy kalendáře (GitHub Pages posílá CORS *).
 import re
+import shutil
 import sys
 from pathlib import Path
 
+ARGS = [a for a in sys.argv[1:] if not a.startswith('--')]
+BUNDLE = '--bundle' in sys.argv[1:]
 ROOT = Path(__file__).resolve().parent.parent / 'embed-demo'
+PUBLIC = ROOT.parent / 'public'
 RAW = ROOT / 'raw'
 OBEC = 'https://www.ostopovice.cz'
-CALENDAR_URL = (sys.argv[1] if len(sys.argv) > 1 else 'http://localhost:4173').rstrip('/')
+CALENDAR_URL = (ARGS[0] if ARGS else 'http://localhost:4173').rstrip('/')
 # výstup: lokální ukázka → embed-demo/embed_demo/, s ostrým kalendářem → embed-demo/embed_demo_craz.cz/
-# (k nahrání na craz.cz/dev/ostopovice.cz); třetí argument složku přepíše
+# (k nahrání na craz.cz/dev/ostopovice.cz); druhý argument složku přepíše
 LOCAL = CALENDAR_URL.startswith('http://localhost')
-OUT = Path(sys.argv[2]).resolve() if len(sys.argv) > 2 else ROOT / ('embed_demo' if LOCAL else 'embed_demo_craz.cz')
+OUT = Path(ARGS[1]).resolve() if len(ARGS) > 1 else ROOT / ('embed_demo' if LOCAL else 'embed_demo_craz.cz')
 OUT.mkdir(parents=True, exist_ok=True)
-PAGES = {'calendar': 'index.html', 'hours': 'oteviraci-doby.html'}
+PAGES = {'calendar': 'index.html', 'hours': 'oteviraci-doby.html', 'home': 'uvod.html'}
+HAS_HOME = (RAW / 'home.html').exists()
 
 
 def div_span(html, opening):
@@ -98,45 +107,69 @@ DEMO_STYLE = f'''<style>
 </style>
 '''
 
-# ---------- stránka ----------
-src = (RAW / 'page.html').read_text(encoding='utf-8')
-# „Měsíční přehled akcí“ je v HTML jinde, do .ipopagetext ho přesouvá až skript webu → pryč taky
-src = cut(src, '<div class="data-aggregator-calendar"')
-src = cut(src, '<div id="snippet-cookiesConfirmation-euCookiesSnp">')
-# ukázka nemá být ve vyhledávačích
-src = src.replace('<meta name="robots" content="index,follow" />', '<meta name="robots" content="noindex,nofollow" />')
-src = re.sub(r"<script src='https://www\.google\.com/recaptcha[^>]*></script>", '', src)
-src = re.sub(r'href="/style\.php[^"]*"', 'href="style.css"', src, count=1)
-src = src.replace('</head>', DEMO_STYLE + '</head>', 1)
-src = FONT_URL.sub(font_to('fonts/'), src)
-
-# pravé červené menu: bez Svozu odpadu a Krizového portálu, pod Kalendář akcí Otevírací doby
-src = re.sub(r'\s*<a href="/odpadove-hospodarstvi">Svoz odpadu</a>', '', src)
-src = re.sub(r'\s*<a href="https://www\.krizport\.cz/">Krizový portál</a>', '', src)
-src = src.replace('<a href="https://www.ostopovice.cz/kalendar-akci#data-aggregator-calendar-10767427">Kalendář akcí</a>',
-                  f'<a href="{PAGES["calendar"]}">Kalendář akcí</a>\n\t\t<a href="{PAGES["hours"]}">Otevírací doby</a>')
-src = src.replace('href="/kalendar-akci"', f'href="{PAGES["calendar"]}"')
-# horní menu: bez 4. položky Infokanál KT (pro ukázku zbytečná)
-src = src.replace('<li class="topmenuitem1" id="ipomenu13976580"><a href="/infokanal-kt">Infokanál KT</a></li>', '')
-# skript webu přepisuje text 7. odkazu menu na „Infokanál KT“ (podle pořadí) → po odebrání položek by trefil jiný
-src = src.replace('$(el).find(".row.fix-links > div > a:nth-child(7)").text("Infokanál KT");',
-                  '// (ukázka) přepis textu 7. odkazu na „Infokanál KT“ vypnutý, pořadí položek se změnilo')
-
-# ostatní adresy od kořene webu obce → absolutně na živý web (místo <base>, ať fungují lokální odkazy)
-src = re.sub(r'(\s(?:href|src|action)=["\'])/(?!/)', rf'\1{OBEC}/', src)
+# ---------- stránky ----------
 
 
-def page(html, snippet_file, title):
+def prepare(src):
+    """Společné úpravy stažené stránky obce (kalendář i úvod)."""
+    # „Měsíční přehled akcí“ je v HTML jinde, do .ipopagetext ho přesouvá až skript webu → pryč taky
+    if '<div class="data-aggregator-calendar"' in src:
+        src = cut(src, '<div class="data-aggregator-calendar"')
+    if '<div id="snippet-cookiesConfirmation-euCookiesSnp">' in src:
+        src = cut(src, '<div id="snippet-cookiesConfirmation-euCookiesSnp">')
+    # ukázka nemá být ve vyhledávačích
+    src = src.replace('<meta name="robots" content="index,follow" />', '<meta name="robots" content="noindex,nofollow" />')
+    src = re.sub(r"<script src='https://www\.google\.com/recaptcha[^>]*></script>", '', src)
+    src = re.sub(r'href="/style\.php[^"]*"', 'href="style.css"', src, count=1)
+    src = src.replace('</head>', DEMO_STYLE + '</head>', 1)
+    src = FONT_URL.sub(font_to('fonts/'), src)
+
+    # pravé červené menu: bez Svozu odpadu a Krizového portálu, pod Kalendář akcí Otevírací doby
+    src = re.sub(r'\s*<a href="/odpadove-hospodarstvi">Svoz odpadu</a>', '', src)
+    src = re.sub(r'\s*<a href="https://www\.krizport\.cz/">Krizový portál</a>', '', src)
+    src = src.replace('<a href="https://www.ostopovice.cz/kalendar-akci#data-aggregator-calendar-10767427">Kalendář akcí</a>',
+                      f'<a href="{PAGES["calendar"]}">Kalendář akcí</a>\n\t\t<a href="{PAGES["hours"]}">Otevírací doby</a>')
+    src = src.replace('href="/kalendar-akci"', f'href="{PAGES["calendar"]}"')
+    # horní menu Život v obci → Informace: na konec Otevírací doby
+    src = src.replace('<li class="topmenuitem3" id="ipomenu8356382"><a href="/dulezite-kontakty">Důležité kontakty</a></li></ul>',
+                      '<li class="topmenuitem3" id="ipomenu8356382"><a href="/dulezite-kontakty">Důležité kontakty</a></li>'
+                      f'<li class="topmenuitem3"><a href="{PAGES["hours"]}">Otevírací doby</a></li></ul>', 1)
+    # horní menu: bez 4. položky Infokanál KT (pro ukázku zbytečná)
+    src = src.replace('<li class="topmenuitem1" id="ipomenu13976580"><a href="/infokanal-kt">Infokanál KT</a></li>', '')
+    # skript webu přepisuje text 7. odkazu menu na „Infokanál KT“ (podle pořadí) → po odebrání položek by trefil jiný
+    src = src.replace('$(el).find(".row.fix-links > div > a:nth-child(7)").text("Infokanál KT");',
+                      '// (ukázka) přepis textu 7. odkazu na „Infokanál KT“ vypnutý, pořadí položek se změnilo')
+    # logo, „Úvod“ v drobečkové navigaci a v menu → lokální úvodní stránka (je-li)
+    if HAS_HOME:
+        src = re.sub(r'(\shref=["\'])(?:/|https://www\.ostopovice\.cz/)(["\'])', rf'\1{PAGES["home"]}\2', src)
+
+    # ostatní adresy od kořene webu obce → absolutně na živý web (místo <base>, ať fungují lokální odkazy);
+    # i obrázky v inline stylu (fotka v záhlaví úvodu)
+    src = re.sub(r"url\((['\"]?)/(?!/)", rf'url(\1{OBEC}/', src)
+    return re.sub(r'(\s(?:href|src|action)=["\'])/(?!/)', rf'\1{OBEC}/', src)
+
+
+# přibalený kalendář (--bundle): stránky z public/ v <výstup>/kalendar/
+BUNDLED = {'embed': 'kalendar/embed.html', 'embed-upcoming': 'kalendar/embed-upcoming.html',
+           'embed-oteviraci-doby': 'kalendar/embed-oteviraci-doby.html'} if BUNDLE else {}
+
+
+def snippet_code(snippet_file):
     snippet = (ROOT / snippet_file).read_text(encoding='utf-8')
+    for path, local in BUNDLED.items():
+        snippet = snippet.replace(f'src="https://kalendar.prolidiostopovice.cz/{path}"', f'src="{local}"')
     snippet = snippet.replace('https://kalendar.prolidiostopovice.cz', CALENDAR_URL)
     if LOCAL:  # písmo webu obce i v iframe (soubory jen lokálně)
         snippet = re.sub(r'(src="[^"]*/embed[^"?]*)"', r'\1?font=sofia"', snippet)
     else:  # písmo z ukázky na craz.cz (viz .htaccess výš)
         snippet = snippet.replace('<iframe class="ostopovice-embed"', '<iframe class="ostopovice-embed" data-sofia-fonts="fonts/sofia-pro/"')
     snippet = snippet.replace('data-calendar-page="/kalendar-akci"', f'data-calendar-page="{PAGES["calendar"]}"')
-    snippet = snippet.replace('data-hours-page="/oteviraci-doby"', f'data-hours-page="{PAGES["hours"]}"')
+    return snippet.replace('data-hours-page="/oteviraci-doby"', f'data-hours-page="{PAGES["hours"]}"')
+
+
+def page(html, snippet_file, title):
     start, end = div_span(html, '<div class="ipopagetext">')
-    html = html[:start] + snippet + html[end:]
+    html = html[:start] + snippet_code(snippet_file) + html[end:]
     if title != 'Kalendář akcí':
         html = html.replace('<title>Kalendář akcí |', f'<title>{title} |', 1)
         html = html.replace('<span class="currentPage">Kalendář akcí</span>', f'<span class="currentPage">{title}</span>')
@@ -144,8 +177,41 @@ def page(html, snippet_file, title):
     return html
 
 
-for name, snippet_file, title in (('calendar', 'snippet-calendar.html', 'Kalendář akcí'),
-                                  ('hours', 'snippet-hours.html', 'Otevírací doby')):
-    html = page(src, snippet_file, title)
+def home(html):
+    """Úvod: v sekci „Kalendář akcí“ místo akcí obce a textu „Termíny a časy…“ nejbližší akce z kalendáře;
+    nadpis a tlačítko „všechny události“ zůstávají."""
+    start, end = div_span(html, '<div class="kalendar-neprehlednete">')
+    html = html[:start] + html[end:]
+    start, end = div_span(html, '<div class="kalendar-more">')
+    html = html[:start] + snippet_code('snippet-upcoming.html') + html[end:]
+    html = html.replace('>všechny události</a>', '>všechny akce</a>', 1)
+    # text vpravo od tlačítka: odkaz na kalendář (drobné a opakující se akce v nejbližších nejsou)
+    more = f'<p>Ostatní drobné a opakující se akce naleznete v <a href="{PAGES["calendar"]}">Kalendáři akcí</a>.</p>'
+    return re.sub(r'<p>Termíny a časy akcí se mohou měnit[.].*?</p>', lambda m: more, html, count=1, flags=re.S)
+
+
+src = prepare((RAW / 'page.html').read_text(encoding='utf-8'))
+outputs = [('calendar', page(src, 'snippet-calendar.html', 'Kalendář akcí')),
+           ('hours', page(src, 'snippet-hours.html', 'Otevírací doby'))]
+if HAS_HOME:
+    outputs.append(('home', home(prepare((RAW / 'home.html').read_text(encoding='utf-8')))))
+for name, html in outputs:
     (OUT / PAGES[name]).write_text(html, encoding='utf-8')
     print(f'{OUT / PAGES[name]} ({len(html)} B)')
+
+# ---------- přibalený kalendář (--bundle) ----------
+if BUNDLE:
+    target = OUT / 'kalendar'
+    for rel in ('embed.html', 'embed-upcoming.html', 'embed-oteviraci-doby.html', 'favicon.ico', 'css/style.css',
+                'css/opening-hours.css', 'js/app.js', 'js/embed.js', 'js/ics-export.js', 'js/opening-hours-core.js',
+                'js/opening-hours.js'):
+        (target / rel).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(PUBLIC / rel, target / rel)
+    shutil.rmtree(target / 'icons', ignore_errors=True)
+    shutil.copytree(PUBLIC / 'icons', target / 'icons')
+    # data z adresy kalendáře (ostrý web), ne z přibalené složky
+    for script in ('app.js', 'opening-hours.js'):
+        code = (target / 'js' / script).read_text(encoding='utf-8')
+        code = code.replace("fetch('data/", f"fetch('{CALENDAR_URL}/data/").replace("'data/status.json'", f"'{CALENDAR_URL}/data/status.json'")
+        (target / 'js' / script).write_text(code, encoding='utf-8', newline='\n')
+    print(f'{target} (kalendář z této větve, data z {CALENDAR_URL})')
