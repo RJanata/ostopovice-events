@@ -413,6 +413,13 @@
       "allDay": false,
       "editedBy": "Radek",
       "editedAt": "2026-12-08T01:03:19.670Z"
+    },
+    "skola-tictsv": {
+      "start": "2026-12-21T16:30:00.000Z",
+      "end": "2026-12-21T16:30:00.000Z",
+      "allDay": false,
+      "editedBy": "Radek",
+      "editedAt": "2026-12-08T01:04:39.159Z"
     }
   }
 }
