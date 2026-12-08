@@ -459,9 +459,10 @@ function eventCard(e, day, { withDate = false, calendarLink = false } = {}) {
     .filter(Boolean)
     .map((c) => `<span class="tag" style="--chip-color:${escapeHtml(c.color)}">${categoryIcon(c)}${escapeHtml(c.label)}</span>`)
     .join('');
-  // calendarLink: bez webu u zdroje vede název do kalendáře, jinak (i na úvodu obce) na web pořadatele
+  // calendarLink: bez webu u zdroje vede název do kalendáře, jinak (i na úvodu obce) na web pořadatele;
+  // na úvodu obce bez ikony odkazu (odkazy jsou tam podtržené)
   const title = e.url
-    ? `<a href="${escapeHtml(e.url)}" target="_blank" rel="noopener">${escapeHtml(e.title)}\u2060${ICON_LINK}</a>`
+    ? `<a href="${escapeHtml(e.url)}" target="_blank" rel="noopener">${escapeHtml(e.title)}${calendarLink ? '' : `\u2060${ICON_LINK}`}</a>`
     : calendarLink
       ? `<a href="./#d=${escapeHtml(day)}" title="Zobrazit v kalendáři akcí">${escapeHtml(e.title)}</a>`
       : escapeHtml(e.title);
