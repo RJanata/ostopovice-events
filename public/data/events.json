@@ -6922,7 +6922,7 @@
   },
   {
    "id": "nezarazene-1dr94ua",
-   "source": "nezarazene",
+   "source": "obec",
    "title": "Zasedání zastupitelstva obce",
    "start": "2026-12-16T15:30:00.000Z",
    "end": "2026-12-16T15:30:00.000Z",
@@ -6931,9 +6931,11 @@
    "url": "",
    "description": "",
    "image": "",
+   "sourceTag": "obec",
    "categories": [
     "obec"
    ],
+   "originalSource": "nezarazene",
    "added": "2026-11-30T15:30:18.443Z"
   },
   {
