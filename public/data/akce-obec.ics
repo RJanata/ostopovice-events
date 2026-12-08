@@ -255,9 +255,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:obec-5prnis@ostopovice-events
 DTSTAMP:20261207T152643Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTART:20261219T075400Z
+DTEND:20261219T075400Z
 SUMMARY:Betlémské světlo v Ostopovicích
+LOCATION:vlaková zastávka Ostopovice
 DESCRIPTION:Zdroj: Obec
 URL:https://www.ostopovice.cz/kalendar-akci/betlemske-svetlo-v-ostopovicich
 CATEGORIES:Obec

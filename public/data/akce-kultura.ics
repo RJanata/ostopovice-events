@@ -299,8 +299,8 @@ DTSTART:20261211T160000Z
 DTEND:20261211T160000Z
 SUMMARY:Vánoce s Karlem: Fashion Strings a Karel Hegner
 LOCATION:Knihovna
-DESCRIPTION:Vstupenky k dispozici na GOOUT (https://goout.net/cs/vanoce-s-k
- arlem/szswnpy).\n\nZdroj: Obec
+DESCRIPTION:Vstupenky k dispozici na [GoOut](https://goout.net/cs/vanoce-s-
+ karlem/szswnpy).\n\nZdroj: Obec
 URL:https://www.ostopovice.cz/kalendar-akci/vanoce-s-karlem-fashion-strings
  -a-karel-hegner
 CATEGORIES:Kultura/Umění
@@ -358,19 +358,6 @@ DESCRIPTION:Poslední jógový workshop roku 2026 v době zimního slunovra
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/t
  erapeuticka-joga-s-klarou-workshop-3
 CATEGORIES:Kultura/Umění,Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
-UID:skola-tictsv@ostopovice-events
-DTSTAMP:20261202T080024Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Oslava slunovratu
-LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
-  Ostopovice
-DESCRIPTION:2. ročník\nZačátek po divadelním představení\, s možnos
- tí přespání ve škole.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
-CATEGORIES:Pro děti,Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
 UID:skola-1xqjplu@ostopovice-events
