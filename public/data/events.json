@@ -3888,9 +3888,10 @@
    "end": "2026-10-07T17:00:00.000Z",
    "allDay": false,
    "location": "Kaple sv. Jana Křtitele",
-   "url": "https://farnost.troubsko.cz/",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
    "description": "",
    "image": "",
+   "sourceTag": "farnost-troubsko",
    "recurring": true,
    "tagCategories": [
     "cirkev"
@@ -4208,9 +4209,10 @@
    "end": "2026-10-14T17:00:00.000Z",
    "allDay": false,
    "location": "Kaple sv. Jana Křtitele",
-   "url": "https://farnost.troubsko.cz/",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
    "description": "",
    "image": "",
+   "sourceTag": "farnost-troubsko",
    "recurring": true,
    "tagCategories": [
     "cirkev"
@@ -4523,9 +4525,10 @@
    "end": "2026-10-21T17:00:00.000Z",
    "allDay": false,
    "location": "Kaple sv. Jana Křtitele",
-   "url": "https://farnost.troubsko.cz/",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
    "description": "",
    "image": "",
+   "sourceTag": "farnost-troubsko",
    "recurring": true,
    "tagCategories": [
     "cirkev"
@@ -4791,9 +4794,10 @@
    "end": "2026-10-28T18:00:00.000Z",
    "allDay": false,
    "location": "Kaple sv. Jana Křtitele",
-   "url": "https://farnost.troubsko.cz/",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
    "description": "",
    "image": "",
+   "sourceTag": "farnost-troubsko",
    "recurring": true,
    "tagCategories": [
     "cirkev"
@@ -4965,9 +4969,10 @@
    "end": "2026-11-04T18:00:00.000Z",
    "allDay": false,
    "location": "Kaple sv. Jana Křtitele",
-   "url": "https://farnost.troubsko.cz/",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
    "description": "",
    "image": "",
+   "sourceTag": "farnost-troubsko",
    "recurring": true,
    "tagCategories": [
     "cirkev"
@@ -5319,9 +5324,10 @@
    "end": "2026-11-11T18:00:00.000Z",
    "allDay": false,
    "location": "Kaple sv. Jana Křtitele",
-   "url": "https://farnost.troubsko.cz/",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
    "description": "",
    "image": "",
+   "sourceTag": "farnost-troubsko",
    "recurring": true,
    "tagCategories": [
     "cirkev"
@@ -5655,9 +5661,10 @@
    "end": "2026-11-18T18:00:00.000Z",
    "allDay": false,
    "location": "Kaple sv. Jana Křtitele",
-   "url": "https://farnost.troubsko.cz/",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
    "description": "",
    "image": "",
+   "sourceTag": "farnost-troubsko",
    "recurring": true,
    "tagCategories": [
     "cirkev"
@@ -6133,6 +6140,27 @@
    "originalAllDay": true
   },
   {
+   "id": "nezarazene-1lcdi2k",
+   "source": "nezarazene",
+   "title": "Mše svatá",
+   "start": "2026-11-25T17:00:00.000Z",
+   "end": "2026-11-25T18:00:00.000Z",
+   "allDay": false,
+   "location": "Kaple sv. Jana Křtitele",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
+   "description": "",
+   "image": "",
+   "sourceTag": "farnost-troubsko",
+   "recurring": true,
+   "tagCategories": [
+    "cirkev"
+   ],
+   "categories": [
+    "cirkev"
+   ],
+   "added": "2026-10-08T08:57:48.000Z"
+  },
+  {
    "id": "nezarazene-1uclek6",
    "source": "nezarazene",
    "title": "Adventní dílna s Monikou Stoklasovou",
@@ -6152,26 +6180,6 @@
    ],
    "hidden": true,
    "added": "2026-11-06T10:48:43.168Z"
-  },
-  {
-   "id": "nezarazene-1lcdi2k",
-   "source": "nezarazene",
-   "title": "Mše svatá",
-   "start": "2026-11-25T17:00:00.000Z",
-   "end": "2026-11-25T18:00:00.000Z",
-   "allDay": false,
-   "location": "Kaple sv. Jana Křtitele",
-   "url": "https://farnost.troubsko.cz/",
-   "description": "",
-   "image": "",
-   "recurring": true,
-   "tagCategories": [
-    "cirkev"
-   ],
-   "categories": [
-    "cirkev"
-   ],
-   "added": "2026-10-08T08:57:48.000Z"
   },
   {
    "id": "nezarazene-4suete",
@@ -6516,9 +6524,10 @@
    "end": "2026-12-02T18:00:00.000Z",
    "allDay": false,
    "location": "Kaple sv. Jana Křtitele",
-   "url": "https://farnost.troubsko.cz/",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
    "description": "",
    "image": "",
+   "sourceTag": "farnost-troubsko",
    "recurring": true,
    "tagCategories": [
     "cirkev"
@@ -6839,9 +6848,10 @@
    "end": "2026-12-09T18:00:00.000Z",
    "allDay": false,
    "location": "Kaple sv. Jana Křtitele",
-   "url": "https://farnost.troubsko.cz/",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
    "description": "",
    "image": "",
+   "sourceTag": "farnost-troubsko",
    "recurring": true,
    "tagCategories": [
     "cirkev"
@@ -7115,9 +7125,10 @@
    "end": "2026-12-16T18:00:00.000Z",
    "allDay": false,
    "location": "Kaple sv. Jana Křtitele",
-   "url": "https://farnost.troubsko.cz/",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
    "description": "",
    "image": "",
+   "sourceTag": "farnost-troubsko",
    "recurring": true,
    "tagCategories": [
     "cirkev"
@@ -7227,7 +7238,7 @@
    "start": "2026-12-20T12:00:00.000Z",
    "end": "2026-12-20T12:00:00.000Z",
    "allDay": false,
-   "location": "",
+   "location": "Sokolovna",
    "url": "https://www.facebook.com/photo/?fbid=1607580454507066&set=pb.100057653790909.-2207520000",
    "description": "Pro amatéry a děti. Pálku a vhodnou sálovou obuv s sebou.\n#i---con:ping-pong",
    "image": "https://scontent.fbrq1-1.fna.fbcdn.net/v/t39.99422-6/939707920_1674018254182276_4856874566512954951_n.png?stp=dst-jpg_tt6&cstp=mx1131x1600&ctp=s1131x1600&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=MULqmVlikFsQ7kNvwF7Mw-_&_nc_oc=AdrCk7GedHs-8abT2IlnVVbcaFHPHmoShgtMPeeCgGXtNyadQ1nXLl6sNsazTOHQ0iY&_nc_zt=14&_nc_ht=scontent.fbrq1-1.fna&_nc_gid=j0CmBrTBzeGbLbBrWNe7wg&_nc_ss=7b3a8&oh=00_AQUVfJQP_l2Nf1-CSEmp9ZSOHoGYqYEMJjPyYnN4ihSqTw&oe=6B1E4499",
@@ -7412,9 +7423,10 @@
    "end": "2026-12-23T18:00:00.000Z",
    "allDay": false,
    "location": "Kaple sv. Jana Křtitele",
-   "url": "https://farnost.troubsko.cz/",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
    "description": "",
    "image": "",
+   "sourceTag": "farnost-troubsko",
    "recurring": true,
    "tagCategories": [
     "cirkev"
@@ -7605,9 +7617,10 @@
    "end": "2026-12-30T18:00:00.000Z",
    "allDay": false,
    "location": "Kaple sv. Jana Křtitele",
-   "url": "https://farnost.troubsko.cz/",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
    "description": "",
    "image": "",
+   "sourceTag": "farnost-troubsko",
    "recurring": true,
    "tagCategories": [
     "cirkev"
