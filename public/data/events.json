@@ -3887,23 +3887,6 @@
    "added": "2026-10-08T08:57:48.000Z"
   },
   {
-   "id": "nezarazene-qi21ye",
-   "source": "nezarazene",
-   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
-   "start": "2026-10-07T16:30:00.000Z",
-   "end": "2026-10-07T16:30:00.000Z",
-   "allDay": false,
-   "location": "Restaurace U Volejníků",
-   "url": "https://www.facebook.com/events/1454231353296252",
-   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
-   "image": "",
-   "categories": [
-    "ostatni"
-   ],
-   "added": "2026-10-08T02:28:26.000Z",
-   "place": "u-volejniku"
-  },
-  {
    "id": "nezarazene-62g964",
    "source": "nezarazene",
    "title": "Cvičení ženy",
@@ -3923,6 +3906,23 @@
     "sport"
    ],
    "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-qi21ye",
+   "source": "nezarazene",
+   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
+   "start": "2026-10-07T16:30:00.000Z",
+   "end": "2026-10-07T16:30:00.000Z",
+   "allDay": false,
+   "location": "Restaurace U Volejníků",
+   "url": "https://www.facebook.com/events/1454231353296252",
+   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
+   "image": "",
+   "categories": [
+    "ostatni"
+   ],
+   "added": "2026-10-08T02:28:26.000Z",
+   "place": "u-volejniku"
   },
   {
    "id": "knihovna-nmnfay",
@@ -7078,7 +7078,7 @@
    "added": "2026-12-08T22:37:45.097Z"
   },
   {
-   "id": "nezarazene-43lv2n",
+   "id": "nezarazene-73ui2g",
    "source": "nezarazene",
    "title": "Malá kopaná",
    "start": "2026-12-20T16:00:00.000Z",
@@ -7086,7 +7086,7 @@
    "allDay": false,
    "location": "Sokolovna (venkovní hřiště)",
    "url": "https://www.ostopovice.cz/spolky-a-kluby",
-   "description": "Marek Vašák tel. [724 063 294](tel:+420724063294)  - muži všech věkových kategorií.\n\n #fotbal",
+   "description": "Marek Vašák tel. 724 063 294 - muži všech věkových kategorií.\n\n #fotbal",
    "image": "",
    "icon": "ball-football",
    "recurring": true,
@@ -7376,7 +7376,7 @@
    "originalAllDay": true
   },
   {
-   "id": "nezarazene-1lzp45a",
+   "id": "nezarazene-uhkgn9",
    "source": "nezarazene",
    "title": "Malá kopaná",
    "start": "2026-12-27T16:00:00.000Z",
@@ -7384,7 +7384,7 @@
    "allDay": false,
    "location": "Sokolovna (venkovní hřiště)",
    "url": "https://www.ostopovice.cz/spolky-a-kluby",
-   "description": "Marek Vašák tel. [724 063 294](tel:+420724063294)  - muži všech věkových kategorií.\n\n #fotbal",
+   "description": "Marek Vašák tel. 724 063 294 - muži všech věkových kategorií.\n\n #fotbal",
    "image": "",
    "icon": "ball-football",
    "recurring": true,
