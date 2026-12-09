@@ -69,6 +69,11 @@
     window.parent.postMessage({ type: 'ostopovice-calendar:image', src: d.src, title: d.title,
       placeholder: d.placeholder, ratio: d.ratio }, '*');
   });
+  // zvětšený náhled plakátu přesahuje dole obsah rámečku o `below` px → rodič rámeček na tu chvíli
+  // prodlouží (0 = zpět); starý snippet zprávu nezná a přesah zůstane oříznutý
+  document.addEventListener('embed:overflow', function (ev) {
+    window.parent.postMessage({ type: 'ostopovice-calendar:overflow', below: ev.detail || 0 }, '*');
+  });
   // Esc stisknutý, když je fokus ještě v rámečku (po klepnutí na náhled) → rodič obrázek zavře
   document.addEventListener('keydown', function (ev) {
     if (ev.key === 'Escape' && window.embedLightbox) window.parent.postMessage({ type: 'ostopovice-calendar:image-close' }, '*');

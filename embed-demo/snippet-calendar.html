@@ -63,12 +63,27 @@
     document.body.appendChild(box);
     fitImage();
   }
+  // Zvětšený náhled plakátu (najetí myší) může dole přesahovat obsah rámečku: dokud je vidět, rámeček
+  // se o přesah prodlouží a stejně velká záporná mezera pod ním drží zbytek stránky na místě
+  // (rámeček ho na tu chvíli překryje). Po odjetí myší se vše vrátí.
+  var height = 0, below = 0;
+  function fitFrame() {
+    frame.style.height = height + below + 'px';
+    frame.style.marginBottom = below ? -below + 'px' : '';
+    frame.style.position = below ? 'relative' : '';
+    frame.style.zIndex = below ? '10' : '';
+  }
   window.addEventListener('message', function (ev) {
     if (ev.source !== frame.contentWindow || !ev.data) return;
     if (ev.data.type === 'ostopovice-calendar:image') openImage(ev.data);
     if (ev.data.type === 'ostopovice-calendar:image-close') closeImage();
+    if (ev.data.type === 'ostopovice-calendar:overflow') {
+      below = Math.max(0, Math.min(Math.round(Number(ev.data.below)) || 0, 1000));
+      if (height) fitFrame();
+    }
     if (ev.data.type !== 'ostopovice-calendar:height') return;
-    frame.style.height = ev.data.height + 'px';
+    height = ev.data.height;
+    fitFrame();
   });
   frame.addEventListener('load', function () {
     frame.contentWindow.postMessage({ type: 'ostopovice-calendar:ping', lightbox: true, pages: {

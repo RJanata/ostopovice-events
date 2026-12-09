@@ -517,6 +517,8 @@ function imageUrl(url, size) {
  */
 function fitThumb(img) {
   const ratio = img.naturalWidth / img.naturalHeight;
+  // poměr obrázku pro výřez v CSS (.event__image img) — bez object-fit, viz tam
+  img.style.setProperty('--img-ratio', ratio.toFixed(4));
   // poměr na kartě: podle něj má text vpravo místo pro náhled
   if (ratio > 1.05) (img.closest('.event') || img.parentElement).style.setProperty('--thumb-ratio', Math.min(ratio, 2).toFixed(3));
 }
@@ -1754,8 +1756,70 @@ function countVisit() {
   fetch(url, { mode: 'no-cors', keepalive: true, credentials: 'omit', referrerPolicy: 'no-referrer' }).catch(() => {});
 }
 
+const PEEK_DELAY_MS = 150;
+
+/**
+ * Najetí myší na náhled plakátu: náhled se „roztáhne“ na celý obrázek ve stejném měřítku —
+ * přesně na svém místě ukáže i to, co ořízl (u plakátu na výšku vršek a spodek, u širokého boky).
+ * Klik na roztažený náhled otevře obrázek přes stránku jako dosud. Jen myš: rozhoduje typ ukazatele
+ * u každého najetí (pointerType), ne media query — notebook s dotykovou obrazovkou hlásí jako hlavní
+ * ovládání dotyk (hover: none), i když se ovládá myší nebo touchpadem.
+ */
+function setupThumbPeek() {
+  let peek = null;
+  let owner = null; // náhled, ke kterému roztažení patří
+  let timer = null;
+  let overflow = 0; // o kolik zvětšenina v embedu přesahuje dole rámeček (embed.js → rodič ho prodlouží)
+  const setOverflow = (px) => {
+    if (px === overflow || window.parent === window) return;
+    overflow = px;
+    document.dispatchEvent(new CustomEvent('embed:overflow', { detail: px }));
+  };
+  const hide = () => {
+    clearTimeout(timer);
+    peek?.remove();
+    peek = owner = null;
+    setOverflow(0);
+  };
+  const show = (button) => {
+    const thumb = button.querySelector('img');
+    if (!thumb?.complete || !thumb.naturalWidth) return;
+    // obrázek v náhledu je celý (jen oříznutý rámečkem, viz CSS .event__image img) → jeho poloha
+    // a velikost jsou přesně roztažený náhled, 1:1 s tím, co je vidět
+    const r = thumb.getBoundingClientRect();
+    // nic oříznuté není (client* = vnitřek náhledu bez rámečku)
+    if (r.width - button.clientWidth < 2 && r.height - button.clientHeight < 2) return;
+    peek = document.createElement('div');
+    peek.className = 'thumb-peek';
+    // přesně na místě obrázku v náhledu (1:1); co přesáhne okno (v embedu rámeček), se nezobrazí
+    peek.style.cssText = `left:${r.left}px;top:${r.top}px;width:${r.width}px;height:${r.height}px;border-radius:${getComputedStyle(button).borderRadius}`;
+    const img = document.createElement('img');
+    img.alt = '';
+    img.referrerPolicy = 'no-referrer';
+    img.src = thumb.src;
+    peek.append(img);
+    peek.addEventListener('click', () => { const b = owner; hide(); b?.click(); });
+    document.body.append(peek);
+    owner = button;
+    setOverflow(Math.max(0, Math.ceil(r.bottom - innerHeight)));
+  };
+  const inside = (node) => Boolean(node && ((owner && owner.contains(node)) || (peek && peek.contains(node))));
+  document.addEventListener('pointerover', (ev) => {
+    if (ev.pointerType !== 'mouse' || inside(ev.target)) return;
+    const button = ev.target.closest?.('.event__image');
+    hide();
+    if (button) timer = setTimeout(() => show(button), PEEK_DELAY_MS);
+  });
+  document.addEventListener('pointerout', (ev) => {
+    if (ev.pointerType !== 'mouse') return;
+    if (!ev.relatedTarget || !inside(ev.relatedTarget) && !ev.relatedTarget.closest?.('.event__image')) hide();
+  });
+  for (const type of ['scroll', 'keydown']) document.addEventListener(type, hide, true);
+}
+
 async function init() {
   countVisit();
+  setupThumbPeek();
   today = dayKey(new Date());
   const upcoming = document.getElementById('upcoming');
   if (upcoming) { initUpcoming(upcoming); return; }
