@@ -235,12 +235,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nezarazene-1dr94ua@ostopovice-events
 DTSTAMP:20261130T153018Z
-DTSTART:20261216T153000Z
-DTEND:20261216T153000Z
+DTSTART:20261216T163000Z
+DTEND:20261216T163000Z
 SUMMARY:5. zasedání zastupitelstva obce
 LOCATION:Knihovna
-DESCRIPTION:https://www.ostopovice.cz/aktuality/pozvanka-na-5-zasedani-zast
- upitelstva-obce\n\nZdroj: Obec
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/aktuality/pozvanka-na-5-zasedani-zastupitelst
+ va-obce
 CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT
