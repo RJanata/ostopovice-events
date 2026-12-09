@@ -104,18 +104,19 @@ function setSession(token) {
   } catch { /* soukromý režim apod. */ }
 }
 
-/** Volání serveru; vrací JSON, chyby vyhazuje s českou zprávou ze serveru. */
+/** Volání serveru; vrací JSON, chyby vyhazuje s českou zprávou ze serveru. Blob (obrázek) jde jak je. */
 async function api(path, { method = 'GET', body } = {}) {
   const session = getSession();
+  const isBlob = body instanceof Blob;
   let response;
   try {
     response = await fetch(`${API}${path}`, {
       method,
       headers: {
         ...(session ? { Authorization: `Bearer ${session}` } : {}),
-        ...(body ? { 'Content-Type': 'application/json' } : {}),
+        ...(body ? { 'Content-Type': isBlob ? body.type : 'application/json' } : {}),
       },
-      body: body ? JSON.stringify(body) : undefined,
+      body: body ? (isBlob ? body : JSON.stringify(body)) : undefined,
     });
   } catch {
     throw new Error('Server správy (api.craz.cz) neodpovídá.');
@@ -127,6 +128,34 @@ async function api(path, { method = 'GET', body } = {}) {
   }
   if (!response.ok) throw Object.assign(new Error(result.error || `Server: HTTP ${response.status}`), { status: response.status });
   return result;
+}
+
+const UPLOAD_MAX_SIDE = 2000;
+const UPLOAD_QUALITY = 0.85;
+const UPLOAD_TYPES = ['image/jpeg', 'image/png', 'image/webp'];
+
+/**
+ * Obrázek k nahrání: zmenšený na nejvýš UPLOAD_MAX_SIDE px (delší strana) a uložený jako WebP
+ * (prohlížeč bez WebP → JPEG). Malý obrázek v podporovaném formátu jde beze změny, je-li menší.
+ */
+async function prepareUpload(file) {
+  const bitmap = await createImageBitmap(file, { imageOrientation: 'from-image' }).catch(() => null);
+  if (!bitmap) throw new Error('Soubor se nepodařilo načíst jako obrázek (podporované jsou JPEG, PNG a WebP).');
+  const scale = Math.min(1, UPLOAD_MAX_SIDE / Math.max(bitmap.width, bitmap.height));
+  const canvas = document.createElement('canvas');
+  canvas.width = Math.round(bitmap.width * scale);
+  canvas.height = Math.round(bitmap.height * scale);
+  const ctx = canvas.getContext('2d');
+  ctx.fillStyle = '#fff'; // průhledné PNG → bílé pozadí (JPEG průhlednost nemá)
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+  bitmap.close();
+  const encode = (type) => new Promise((resolve) => canvas.toBlob(resolve, type, UPLOAD_QUALITY));
+  let blob = await encode('image/webp');
+  if (!blob || blob.type !== 'image/webp') blob = await encode('image/jpeg');
+  if (!blob) throw new Error('Obrázek se nepodařilo převést.');
+  if (scale === 1 && UPLOAD_TYPES.includes(file.type) && file.size <= blob.size) return file;
+  return blob;
 }
 
 function decodeBase64(b64) {
@@ -476,6 +505,28 @@ function mountEditForm(slot, e) {
   imageInput.value = eff.image;
   imageInput.addEventListener('input', syncImage);
   restoreImage.addEventListener('click', () => { imageInput.value = baseImage(e); syncImage(); });
+  // nahrání vlastního obrázku: zmenší se v prohlížeči, server vrátí adresu a ta se doplní do pole
+  const uploadButton = form.querySelector('[data-action="image-upload"]');
+  const fileInput = form.elements.imageFile;
+  uploadButton.addEventListener('click', () => fileInput.click());
+  fileInput.addEventListener('change', async () => {
+    const file = fileInput.files[0];
+    fileInput.value = '';
+    if (!file) return;
+    uploadButton.disabled = true;
+    uploadButton.textContent = 'Nahrávám…';
+    try {
+      const { url } = await api('/images', { method: 'POST', body: await prepareUpload(file) });
+      imageInput.value = url;
+      syncImage();
+      setMessage($('admin-message'), 'Obrázek nahraný – nezapomeňte akci uložit.', 'ok');
+    } catch (err) {
+      setMessage($('admin-message'), `Obrázek se nepodařilo nahrát: ${err.message}`, 'error');
+    } finally {
+      uploadButton.disabled = false;
+      uploadButton.textContent = 'Nahrát…';
+    }
+  });
   syncImage();
   const originalImage = form.querySelector('.admin-original-image');
   if (baseImage(e)) {

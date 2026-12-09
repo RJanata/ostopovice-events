@@ -59,6 +59,9 @@ zdroje (RSS, Wix, rozpis hřiště, Google iCal)
   Obrázek k akci (plakát, upoutávka): `#img: https://…` (kdekoli v popisu, adresa obrázku
   na webu) — v seznamu akcí se ukáže jako náhled vpravo, klepnutím celý. Má přednost před
   obrázkem ze zdroje (obec a knihovna obrázky dodávají samy) a z popisu zmizí.
+  Vlastní obrázek jde v adminu i nahrát (tlačítko „Nahrát…“ u obrázku): prohlížeč ho zmenší
+  (nejvýš 2000 px, WebP) a uloží přes api-server na NAS (`https://api.craz.cz/ostopovice-events/images/…`),
+  adresa se doplní do pole. Do gitu se obrázky nedávají.
   Podnik akce (Šenk, Vechtrovna, U Volejníků — místa s `"eventPlace": true` v
   `config/opening-hours.json`): u akce z Nezařazených / Připravovaných se místo „Nezařazené“
   ukáže název a ikona podniku. Automaticky podle jeho `eventMatch` (místo, název akce); ručně

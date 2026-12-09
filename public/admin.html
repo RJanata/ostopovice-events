@@ -139,9 +139,12 @@
         <legend>Obrázek / plakát (adresa)</legend>
         <div class="admin-image">
           <input type="text" name="image" inputmode="url" placeholder="https://… (prázdné = bez obrázku)">
+          <button type="button" class="button button--small" data-action="image-upload">Nahrát…</button>
+          <input type="file" name="imageFile" accept="image/jpeg,image/png,image/webp,image/heic,image/*" hidden>
           <button type="button" class="button button--small button--ghost" data-action="image-restore">Vrátit ze zdroje</button>
           <a class="admin-image__preview" target="_blank" rel="noopener" title="Otevřít obrázek" hidden><img alt="" referrerpolicy="no-referrer"></a>
         </div>
+        <small>Nahraný obrázek se zmenší (nejvýš 2000 px) a uloží na server správy; adresa se doplní sama.</small>
         <small class="admin-original-image"></small>
       </fieldset>
       <label class="admin-field">
