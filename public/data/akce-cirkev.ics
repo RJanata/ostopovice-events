@@ -224,7 +224,9 @@ DTSTART:20261224T090000Z
 DTEND:20261224T103000Z
 SUMMARY:Betlémské světlo
 LOCATION:Kaple sv. Jana Křtitele
-DESCRIPTION:Zdroj: Připravované akce
+DESCRIPTION:Zdroj: Obec
+URL:https://www.facebook.com/Ostopovice/posts/pfbid02AyVkiyoPkvnA71zuSq2LLE
+ X3wroXuvGbD24Z47jYYQ4nMQrynmvEYeGDYAgaVucUl
 CATEGORIES:Církev,Pro děti
 END:VEVENT
 BEGIN:VEVENT
@@ -234,7 +236,7 @@ DTSTART:20261226T140000Z
 DTEND:20261226T170000Z
 SUMMARY:Výstava ostopovického betlému
 LOCATION:Kaple sv. Jana Křtitele
-DESCRIPTION:Zdroj: Připravované akce
+DESCRIPTION:Zdroj: Obec
 CATEGORIES:Pro děti,Církev,Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
@@ -264,7 +266,7 @@ DTSTART;VALUE=DATE:20271224
 DTEND;VALUE=DATE:20271225
 SUMMARY:Betlémské světlo
 LOCATION:Kaple sv. Jana Křtitele
-DESCRIPTION:Zdroj: Připravované akce
+DESCRIPTION:Zdroj: Obec
 CATEGORIES:Pro děti,Církev
 END:VEVENT
 BEGIN:VEVENT

@@ -7302,13 +7302,13 @@
   },
   {
    "id": "pripravovane-vdnv5i",
-   "source": "pripravovane",
+   "source": "obec",
    "title": "Betlémské světlo",
    "start": "2026-12-24T09:00:00.000Z",
    "end": "2026-12-24T10:30:00.000Z",
    "allDay": false,
    "location": "Kaple sv. Jana Křtitele",
-   "url": "",
+   "url": "https://www.facebook.com/Ostopovice/posts/pfbid02AyVkiyoPkvnA71zuSq2LLEX3wroXuvGbD24Z47jYYQ4nMQrynmvEYeGDYAgaVucUl",
    "description": "",
    "image": "",
    "icon": "candle",
@@ -7321,9 +7321,11 @@
     "deti"
    ],
    "added": "2026-10-08T14:26:43.000Z",
+   "originalUrl": "",
    "originalStart": "2026-12-24",
    "originalEnd": "2026-12-24",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "originalSource": "pripravovane"
   },
   {
    "id": "svatky-1seqtp3",
@@ -7355,7 +7357,7 @@
   },
   {
    "id": "pripravovane-1jk17de",
-   "source": "pripravovane",
+   "source": "obec",
    "title": "Výstava ostopovického betlému",
    "start": "2026-12-26T14:00:00.000Z",
    "end": "2026-12-26T17:00:00.000Z",
@@ -7363,7 +7365,7 @@
    "location": "Kaple sv. Jana Křtitele",
    "url": "",
    "description": "",
-   "image": "",
+   "image": "https://scontent.fprg5-1.fna.fbcdn.net/v/t39.99422-6/935359350_1869671744221448_163649286318781249_n.png?stp=dst-jpg_tt6&cstp=mx1206x1702&ctp=s1206x1702&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=nnsYzAgljoAQ7kNvwHoebPG&_nc_oc=Adpdw432oucibnifCXtpYilUP04En9C_n5FpC5J0LcnRjwOG3rlpLlRBBakdNWVymNs&_nc_zt=14&_nc_ht=scontent.fprg5-1.fna&_nc_gid=brmhhr0JCH9FKPM45hu8Nw&_nc_ss=7b3a8&oh=00_AQVaGOTmTWHmcGcBvny0ESApvKOYCt4u2171qzCLd6utIA&oe=6B1F62A3",
    "tagCategories": [
     "deti",
     "cirkev",
@@ -7375,9 +7377,11 @@
     "kultura"
    ],
    "added": "2026-11-16T03:00:36.548Z",
+   "originalImage": "",
    "originalStart": "2026-12-26",
    "originalEnd": "2026-12-26",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "originalSource": "pripravovane"
   },
   {
    "id": "nezarazene-uhkgn9",
@@ -9461,22 +9465,8 @@
    "added": "2026-11-04T23:15:22.171Z"
   },
   {
-   "id": "svatky-1307yow",
-   "source": "svatky",
-   "title": "Štědrý den",
-   "start": "2027-12-24",
-   "end": "2027-12-24",
-   "allDay": true,
-   "location": "",
-   "url": "",
-   "description": "Státní svátek",
-   "image": "",
-   "categories": [],
-   "added": "2026-11-22T12:37:00.553Z"
-  },
-  {
    "id": "pripravovane-zjaazp",
-   "source": "pripravovane",
+   "source": "obec",
    "title": "Betlémské světlo",
    "start": "2027-12-24",
    "end": "2027-12-24",
@@ -9493,7 +9483,22 @@
     "deti",
     "cirkev"
    ],
-   "added": "2026-11-19T13:12:30.445Z"
+   "added": "2026-11-19T13:12:30.445Z",
+   "originalSource": "pripravovane"
+  },
+  {
+   "id": "svatky-1307yow",
+   "source": "svatky",
+   "title": "Štědrý den",
+   "start": "2027-12-24",
+   "end": "2027-12-24",
+   "allDay": true,
+   "location": "",
+   "url": "",
+   "description": "Státní svátek",
+   "image": "",
+   "categories": [],
+   "added": "2026-11-22T12:37:00.553Z"
   },
   {
    "id": "svatky-uhotpv",
