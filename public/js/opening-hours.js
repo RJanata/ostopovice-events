@@ -83,7 +83,7 @@ const SOCIAL = {
 
 const ICON_MAIL = '<svg class="hours-social__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>';
 
-const STATUS_LABEL = { open: 'Otevřeno', closed: 'Zavřeno' };
+const STATUS_LABEL = { open: 'otevřeno', closed: 'zavřeno' };
 
 /** Fazolka se stavem teď; zavírají do hodiny → oranžová s počtem minut. Celý text v bublině. */
 function statusBadge(status) {

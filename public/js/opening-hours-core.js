@@ -95,11 +95,11 @@ window.OpeningHours = (function () {
   function bigShops(day, holiday) {
     if (!holiday?.length) return null;
     const md = day.slice(5);
-    if (md === '12-24') return { closed: false, notice: true, text: 'Prodejny nad 200 m² otevřeno jen do 12:00' };
+    if (md === '12-24') return { closed: false, notice: true, text: 'Prodejny nad 200 m² otevřeny jen do 12:00' };
     if (SHOPS_CLOSED.includes(md) || holiday.some((name) => /velikono[cč]n[ií] pond[eě]l[ií]/i.test(name))) {
-      return { closed: true, text: 'Prodejny nad 200 m² zavřeno' };
+      return { closed: true, text: 'Prodejny nad 200 m² zavřeny' };
     }
-    return { closed: false, text: 'Prodejny nad 200 m² otevřeno' };
+    return { closed: false, text: 'Prodejny nad 200 m² otevřeny' };
   }
 
   /**
