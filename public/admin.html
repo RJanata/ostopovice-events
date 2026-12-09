@@ -80,6 +80,11 @@
 
   <template id="edit-form">
     <form class="admin-edit">
+      <label class="admin-field">
+        <span>Název</span>
+        <input type="text" name="title">
+        <small class="admin-original"></small>
+      </label>
       <fieldset class="admin-field admin-when">
         <legend>Datum a čas</legend>
         <div class="admin-when__row">
@@ -91,11 +96,6 @@
         <small>Bez času = celodenní akce. Datum konce vyplňte jen u vícedenní akce. <span class="admin-original-when"></span></small>
         <small class="admin-when-series" hidden>Datum a čas lze měnit jen pro jeden termín – přepněte níže na „jen tento termín“.</small>
       </fieldset>
-      <label class="admin-field">
-        <span>Název</span>
-        <input type="text" name="title">
-        <small class="admin-original"></small>
-      </label>
       <fieldset class="admin-field">
         <legend>Odkaz na akci (adresa)</legend>
         <div class="admin-image">
@@ -103,6 +103,18 @@
           <button type="button" class="button button--small button--ghost" data-action="url-restore">Vrátit ze zdroje</button>
         </div>
         <small>Na webu se z něj stane odkaz v názvu akce (např. stránka akce, Facebook, vstupenky). <span class="admin-original-url"></span></small>
+      </fieldset>
+      <fieldset class="admin-field">
+        <legend>Obrázek / plakát (adresa)</legend>
+        <div class="admin-image">
+          <input type="text" name="image" inputmode="url" placeholder="https://… (prázdné = bez obrázku)">
+          <button type="button" class="button button--small" data-action="image-upload">Nahrát…</button>
+          <input type="file" name="imageFile" accept="image/jpeg,image/png,image/webp,image/heic,image/*" hidden>
+          <button type="button" class="button button--small button--ghost" data-action="image-restore">Vrátit ze zdroje</button>
+          <a class="admin-image__preview" target="_blank" rel="noopener" title="Otevřít obrázek" hidden><img alt="" referrerpolicy="no-referrer"></a>
+        </div>
+        <small>Nahraný obrázek se zmenší (nejvýš 2000 px) a uloží na server správy; adresa se doplní sama.</small>
+        <small class="admin-original-image"></small>
       </fieldset>
       <label class="admin-field admin-source-field" hidden>
         <span>Zdroj (pořadatel)</span>
@@ -135,18 +147,6 @@
         <small>Zobrazí se na webu po rozkliknutí „Podrobnosti“. Předvyplněno textem ze zdroje; prázdné = bez podrobností. Odkaz: [text](https://…).
           <button type="button" class="link-button" data-action="restore-description" hidden>Vrátit text ze zdroje</button></small>
       </div>
-      <fieldset class="admin-field">
-        <legend>Obrázek / plakát (adresa)</legend>
-        <div class="admin-image">
-          <input type="text" name="image" inputmode="url" placeholder="https://… (prázdné = bez obrázku)">
-          <button type="button" class="button button--small" data-action="image-upload">Nahrát…</button>
-          <input type="file" name="imageFile" accept="image/jpeg,image/png,image/webp,image/heic,image/*" hidden>
-          <button type="button" class="button button--small button--ghost" data-action="image-restore">Vrátit ze zdroje</button>
-          <a class="admin-image__preview" target="_blank" rel="noopener" title="Otevřít obrázek" hidden><img alt="" referrerpolicy="no-referrer"></a>
-        </div>
-        <small>Nahraný obrázek se zmenší (nejvýš 2000 px) a uloží na server správy; adresa se doplní sama.</small>
-        <small class="admin-original-image"></small>
-      </fieldset>
       <label class="admin-field">
         <span>Zobrazení akce</span>
         <select class="admin-select" name="display">
