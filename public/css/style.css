@@ -313,7 +313,16 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
   display: block; width: calc(var(--thumb-h) * var(--thumb-ratio, 1)); height: var(--thumb-h); padding: 0; margin: 0;
   border: 1px solid var(--border); border-radius: 6px; overflow: hidden; background: var(--surface-2); cursor: zoom-in;
 }
-.event__image img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* výřez jako object-fit: cover, ale bez něj: celý obrázek ve správném měřítku, vycentrovaný a oříznutý
+   rámečkem. Chrome obrázek s object-fit zmenšuje horším filtrem (zubaté hrany u velkého zmenšení).
+   --img-ratio nastaví app.js (fitThumb) po stažení; cqw/cqh = rozměry náhledu */
+.event__image { container-type: size; }
+.event__image img {
+  --cover-w: max(100cqw, 100cqh * var(--img-ratio, 1));
+  position: absolute; display: block; max-width: none;
+  width: var(--cover-w); height: calc(var(--cover-w) / var(--img-ratio, 1));
+  left: calc((100cqw - var(--cover-w)) / 2); top: calc((100cqh - var(--cover-w) / var(--img-ratio, 1)) / 2);
+}
 .event__image:hover { box-shadow: 0 0 0 2px var(--accent); }
 .event__image:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 

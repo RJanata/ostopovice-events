@@ -517,6 +517,8 @@ function imageUrl(url, size) {
  */
 function fitThumb(img) {
   const ratio = img.naturalWidth / img.naturalHeight;
+  // poměr obrázku pro výřez v CSS (.event__image img) — bez object-fit, viz tam
+  img.style.setProperty('--img-ratio', ratio.toFixed(4));
   // poměr na kartě: podle něj má text vpravo místo pro náhled
   if (ratio > 1.05) (img.closest('.event') || img.parentElement).style.setProperty('--thumb-ratio', Math.min(ratio, 2).toFixed(3));
 }
