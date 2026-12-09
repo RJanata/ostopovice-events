@@ -274,16 +274,6 @@ URL:https://www.ostopovice.cz/odpadove-hospodarstvi
 CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT
-UID:obec-1lr80v5@ostopovice-events
-DTSTAMP:20261209T160714Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Novoroční vycházka
-DESCRIPTION:Zdroj: Obec
-URL:https://www.ostopovice.cz/kalendar-akci/novorocni-vychazka
-CATEGORIES:Obec
-END:VEVENT
-BEGIN:VEVENT
 UID:nezarazene-yewcg2@ostopovice-events
 DTSTAMP:20261012T101029Z
 DTSTART;VALUE=DATE:20270105

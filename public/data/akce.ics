@@ -1971,20 +1971,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:obec-1lr80v5@ostopovice-events
 DTSTAMP:20261209T160714Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Novoroční vycházka
-DESCRIPTION:Zdroj: Obec
-URL:https://www.ostopovice.cz/kalendar-akci/novorocni-vychazka
-CATEGORIES:Obec
-END:VEVENT
-BEGIN:VEVENT
-UID:pripravovane-1w5yr9q@ostopovice-events
-DTSTAMP:20261116T025316Z
 DTSTART:20270101T090000Z
 DTEND:20270101T090000Z
-SUMMARY:Novoroční procházka
-DESCRIPTION:sraz u Sokolovny\n\nZdroj: Připravované akce
+SUMMARY:Novoroční vycházka
+DESCRIPTION:sraz u Sokolovny\n\nZdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/novorocni-vychazka
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
@@ -2143,26 +2134,6 @@ URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
-UID:obec-n99b49@ostopovice-events
-DTSTAMP:20261209T160714Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-SUMMARY:30. společenský ples
-DESCRIPTION:Zdroj: Obec
-URL:https://www.ostopovice.cz/kalendar-akci/30-spolecensky-ples
-CATEGORIES:Zábava
-END:VEVENT
-BEGIN:VEVENT
-UID:pripravovane-133uvg@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-SUMMARY:Obecní ples
-LOCATION:Sokolovna
-DESCRIPTION:Zdroj: Připravované akce
-CATEGORIES:Zábava
-END:VEVENT
-BEGIN:VEVENT
 UID:knihovna-qt54mf@ostopovice-events
 DTSTAMP:20261117T001528Z
 DTSTART:20270116T080000Z
@@ -2176,6 +2147,17 @@ DESCRIPTION:Předprodej v síti [GoOut](https://goout.net/cs/pisu-kreslim-z
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
  isu-kreslim-zaznamy-kazdodennosti-denikovy-workshop
 CATEGORIES:Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
+UID:obec-n99b49@ostopovice-events
+DTSTAMP:20261209T160714Z
+DTSTART:20270116T190000Z
+DTEND:20270116T190000Z
+SUMMARY:30. společenský ples
+LOCATION:Sokolovna
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/30-spolecensky-ples
+CATEGORIES:Zábava
 END:VEVENT
 BEGIN:VEVENT
 UID:nezarazene-89bg6d@ostopovice-events

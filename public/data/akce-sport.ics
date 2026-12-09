@@ -799,12 +799,13 @@ URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
-UID:pripravovane-1w5yr9q@ostopovice-events
-DTSTAMP:20261116T025316Z
+UID:obec-1lr80v5@ostopovice-events
+DTSTAMP:20261209T160714Z
 DTSTART:20270101T090000Z
 DTEND:20270101T090000Z
-SUMMARY:Novoroční procházka
-DESCRIPTION:sraz u Sokolovny\n\nZdroj: Připravované akce
+SUMMARY:Novoroční vycházka
+DESCRIPTION:sraz u Sokolovny\n\nZdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/novorocni-vychazka
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
