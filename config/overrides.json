@@ -495,9 +495,12 @@
     },
     "nezarazene-1dr94ua": {
       "title": "5. zasedání zastupitelstva obce",
-      "note": "https://www.ostopovice.cz/aktuality/pozvanka-na-5-zasedani-zastupitelstva-obce",
+      "url": "https://www.ostopovice.cz/aktuality/pozvanka-na-5-zasedani-zastupitelstva-obce",
+      "start": "2026-12-16T16:30:00.000Z",
+      "end": "2026-12-16T16:30:00.000Z",
+      "allDay": false,
       "editedBy": "Radek",
-      "editedAt": "2026-12-09T16:14:54.831Z"
+      "editedAt": "2026-12-09T16:23:04.962Z"
     }
   }
 }
