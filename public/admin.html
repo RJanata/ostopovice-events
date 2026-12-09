@@ -80,22 +80,6 @@
 
   <template id="edit-form">
     <form class="admin-edit">
-      <label class="admin-field">
-        <span>Název</span>
-        <input type="text" name="title">
-        <small class="admin-original"></small>
-      </label>
-      <label class="admin-field">
-        <span>Poznámka</span>
-        <textarea name="note" rows="2" placeholder="např. Změna místa – koná se v sokolovně"></textarea>
-        <small>Jen důležité věci (změna místa, času…). Zobrazí se na webu vždy u akce, pod zdrojem, typem a adresou. V Google kalendáři jde zadat i do popisu: „#note: Koná se v sokolovně“ (do konce řádku).</small>
-      </label>
-      <div class="admin-field">
-        <label for="admin-description"><span>Podrobnosti</span></label>
-        <textarea id="admin-description" name="description" rows="5" placeholder="Popis akce – program, vstupné, pro koho je…"></textarea>
-        <small>Zobrazí se na webu po rozkliknutí „Podrobnosti“. Předvyplněno textem ze zdroje; prázdné = bez podrobností. Odkaz: [text](https://…).
-          <button type="button" class="link-button" data-action="restore-description" hidden>Vrátit text ze zdroje</button></small>
-      </div>
       <fieldset class="admin-field admin-when">
         <legend>Datum a čas</legend>
         <div class="admin-when__row">
@@ -108,10 +92,18 @@
         <small class="admin-when-series" hidden>Datum a čas lze měnit jen pro jeden termín – přepněte níže na „jen tento termín“.</small>
       </fieldset>
       <label class="admin-field">
-        <span>Místo / adresa</span>
-        <input type="text" name="location">
-        <small class="admin-original-location"></small>
+        <span>Název</span>
+        <input type="text" name="title">
+        <small class="admin-original"></small>
       </label>
+      <fieldset class="admin-field">
+        <legend>Odkaz na akci (adresa)</legend>
+        <div class="admin-image">
+          <input type="text" name="url" inputmode="url" placeholder="https://… (prázdné = bez odkazu)">
+          <button type="button" class="button button--small button--ghost" data-action="url-restore">Vrátit ze zdroje</button>
+        </div>
+        <small>Na webu se z něj stane odkaz v názvu akce (např. stránka akce, Facebook, vstupenky). <span class="admin-original-url"></span></small>
+      </fieldset>
       <label class="admin-field admin-source-field" hidden>
         <span>Zdroj (pořadatel)</span>
         <select class="admin-select" name="source"></select>
@@ -122,6 +114,27 @@
         <select class="admin-select" name="place"></select>
         <small>Akce v podniku (Šenk, Vechtrovna, U Volejníků) se u akce ukáže s jeho názvem a ikonou. Automaticky podle místa nebo názvu akce; „žádný“ = zůstane „Nezařazené“ (např. akci jen pořádá někdo jiný). V Google kalendáři jde zadat i do popisu: „#place: senk“, „#place: zadny“.</small>
       </label>
+      <label class="admin-field">
+        <span>Místo / adresa</span>
+        <input type="text" name="location">
+        <small class="admin-original-location"></small>
+      </label>
+      <fieldset class="admin-field">
+        <legend><label class="admin-check"><input type="checkbox" name="customCategories"> Vlastní kategorie</label></legend>
+        <div class="admin-categories"></div>
+        <small>Bez zaškrtnutí se kategorie určují automaticky podle pravidel.</small>
+      </fieldset>
+      <label class="admin-field">
+        <span>Poznámka</span>
+        <textarea name="note" rows="2" placeholder="např. Změna místa – koná se v sokolovně"></textarea>
+        <small>Jen důležité věci (změna místa, času…). Zobrazí se na webu vždy u akce, pod zdrojem, typem a adresou. V Google kalendáři jde zadat i do popisu: „#note: Koná se v sokolovně“ (do konce řádku).</small>
+      </label>
+      <div class="admin-field">
+        <label for="admin-description"><span>Podrobnosti</span></label>
+        <textarea id="admin-description" name="description" rows="5" placeholder="Popis akce – program, vstupné, pro koho je…"></textarea>
+        <small>Zobrazí se na webu po rozkliknutí „Podrobnosti“. Předvyplněno textem ze zdroje; prázdné = bez podrobností. Odkaz: [text](https://…).
+          <button type="button" class="link-button" data-action="restore-description" hidden>Vrátit text ze zdroje</button></small>
+      </div>
       <fieldset class="admin-field">
         <legend>Obrázek / plakát (adresa)</legend>
         <div class="admin-image">
@@ -130,19 +143,6 @@
           <a class="admin-image__preview" target="_blank" rel="noopener" title="Otevřít obrázek" hidden><img alt="" referrerpolicy="no-referrer"></a>
         </div>
         <small class="admin-original-image"></small>
-      </fieldset>
-      <fieldset class="admin-field">
-        <legend>Odkaz na akci (adresa)</legend>
-        <div class="admin-image">
-          <input type="text" name="url" inputmode="url" placeholder="https://… (prázdné = bez odkazu)">
-          <button type="button" class="button button--small button--ghost" data-action="url-restore">Vrátit ze zdroje</button>
-        </div>
-        <small>Na webu se z něj stane odkaz v názvu akce (např. stránka akce, Facebook, vstupenky). <span class="admin-original-url"></span></small>
-      </fieldset>
-      <fieldset class="admin-field">
-        <legend><label class="admin-check"><input type="checkbox" name="customCategories"> Vlastní kategorie</label></legend>
-        <div class="admin-categories"></div>
-        <small>Bez zaškrtnutí se kategorie určují automaticky podle pravidel.</small>
       </fieldset>
       <label class="admin-field">
         <span>Zobrazení akce</span>
