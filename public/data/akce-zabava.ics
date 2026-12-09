@@ -19,6 +19,16 @@ URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři,Zábava
 END:VEVENT
 BEGIN:VEVENT
+UID:obec-n99b49@ostopovice-events
+DTSTAMP:20261209T160714Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:30. společenský ples
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/30-spolecensky-ples
+CATEGORIES:Zábava
+END:VEVENT
+BEGIN:VEVENT
 UID:pripravovane-133uvg@ostopovice-events
 DTSTAMP:20261007T224336Z
 DTSTART;VALUE=DATE:20270116

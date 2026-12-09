@@ -1969,6 +1969,16 @@ URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:obec-1lr80v5@ostopovice-events
+DTSTAMP:20261209T160714Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Novoroční vycházka
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/novorocni-vychazka
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
 UID:pripravovane-1w5yr9q@ostopovice-events
 DTSTAMP:20261116T025316Z
 DTSTART:20270101T090000Z
@@ -2133,6 +2143,16 @@ URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:obec-n99b49@ostopovice-events
+DTSTAMP:20261209T160714Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:30. společenský ples
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/30-spolecensky-ples
+CATEGORIES:Zábava
+END:VEVENT
+BEGIN:VEVENT
 UID:pripravovane-133uvg@ostopovice-events
 DTSTAMP:20261007T224336Z
 DTSTART;VALUE=DATE:20270116
@@ -2149,10 +2169,10 @@ DTSTART:20270116T080000Z
 DTEND:20270116T150000Z
 SUMMARY:Píšu\, kreslím. Záznamy každodennosti / deníkový workshop
 LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Vstupné 750 Kč. Předprodej v síti [GoOut](https://goout.net
- /cs/pisu-kreslim-zaznamy-kazdodennosti/szjltpy/).\n\nWorkshop zaměřený 
- na kreativní psaní se spisovatelkou Markétou Pilátovou a ilustrátorko
- u Andreou Tachezy.\n\nZdroj: Knihovna
+DESCRIPTION:Předprodej v síti [GoOut](https://goout.net/cs/pisu-kreslim-z
+ aznamy-kazdodennosti/szjltpy/).\n\nWorkshop zaměřený na kreativní psan
+ í se spisovatelkou Markétou Pilátovou a ilustrátorkou Andreou Tachezy.
+ \n\nZdroj: Knihovna
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
  isu-kreslim-zaznamy-kazdodennosti-denikovy-workshop
 CATEGORIES:Kultura/Umění
