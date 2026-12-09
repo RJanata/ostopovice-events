@@ -156,6 +156,19 @@ function extractImportant(description) {
   return { important, description: text };
 }
 
+/**
+ * „#bezuvodu“ v popisu = akce se neukáže v nejbližších akcích na úvodu webu obce (embed-upcoming);
+ * v kalendáři zůstává. V adminu checkbox „Nezobrazovat v nejbližších akcích“ (overrides upcomingHidden).
+ */
+function extractUpcomingHidden(description) {
+  let upcomingHidden = false;
+  const text = String(description || '').replace(/(^|\s)#(bez-?[uú]vodu|no-?upcoming)(?![\p{L}\p{N}_-])/giu, (match, space) => {
+    upcomingHidden = true;
+    return space;
+  });
+  return { upcomingHidden, description: text };
+}
+
 /** „#long“ v popisu = vícedenní akce se zobrazí jako dlouhodobá (tenká čára), i když je kratší než 8 dní. */
 function extractLong(description) {
   let long = false;
@@ -192,7 +205,8 @@ async function ensureIcons(events) {
 function finalizeEvent(raw, source, rules, tagMap) {
   const noted = extractNote(raw.description);
   const important = extractImportant(noted.description);
-  const longTagged = extractLong(important.description);
+  const upcomingTagged = extractUpcomingHidden(important.description);
+  const longTagged = extractLong(upcomingTagged.description);
   const iconed = extractIcon(longTagged.description);
   const imaged = extractImage(iconed.description);
   const placed = extractPlace(imaged.description);
@@ -218,6 +232,7 @@ function finalizeEvent(raw, source, rules, tagMap) {
   if (sourced.source !== null) event.sourceTag = sourced.source; // zdroj z #source: (vyhodnotí withSource)
   if (longTagged.long) event.long = true;
   if (important.important) event.important = true;
+  if (upcomingTagged.upcomingHidden) event.upcomingHidden = true;
   if (raw.extra) event.extra = raw.extra;
   if (raw.recurring) event.recurring = true;
   if (raw.shortTitle) event.shortTitle = raw.shortTitle;
@@ -276,6 +291,8 @@ const OVERRIDABLE = {
   recurring: 'originalRecurring',
   // true = dlouhodobá akce (tenká čára), false = vždy plný pruh; bez pole rozhoduje délka (8+ dní)
   long: 'originalLong',
+  // true = nezobrazovat v nejbližších akcích na úvodu webu obce (i z #bezuvodu v popisu)
+  upcomingHidden: 'originalUpcomingHidden',
 };
 // pole, která vznikají jen z ručních úprav (ze zdroje nikdy nepřijdou); poznámka i z #note: (sourceNote)
 const OVERRIDE_ONLY = ['note', 'hidden'];

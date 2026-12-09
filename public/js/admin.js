@@ -254,6 +254,8 @@ const baseWhen = (e) => ({
 const WHEN_FIELDS = ['start', 'end', 'allDay'];
 // long ze zdroje (#long v popisu); undefined = rozhoduje délka akce
 const baseLong = (e) => ('originalLong' in e ? (e.originalLong ?? undefined) : e.long);
+// vyřazení z nejbližších akcí na úvodu ze zdroje (#bezuvodu v popisu)
+const baseUpcomingHidden = (e) => Boolean('originalUpcomingHidden' in e ? e.originalUpcomingHidden : e.upcomingHidden);
 const DISPLAY_VALUES = { auto: undefined, long: true, bar: false };
 const displayOf = (long) => (long === true ? 'long' : long === false ? 'bar' : 'auto');
 
@@ -291,6 +293,7 @@ function effective(e) {
     source: 'source' in changes ? changes.source : autoSource(e),
     categories: changes.categories || e.categories,
     hidden: Boolean(changes.hidden),
+    upcomingHidden: 'upcomingHidden' in changes ? Boolean(changes.upcomingHidden) : baseUpcomingHidden(e),
     long: 'long' in changes ? changes.long : baseLong(e),
     changed: Object.keys(changes).length > 0,
   };
@@ -308,6 +311,7 @@ function isUnpublished(e, eff = effective(e)) {
     || (sourcesById[baseSource(e)]?.unofficial && eff.source !== e.source)
     || !same(eff.note, e.note)
     || eff.hidden !== Boolean(e.hidden)
+    || eff.upcomingHidden !== Boolean(e.upcomingHidden)
     || eff.long !== e.long
     || WHEN_FIELDS.some((f) => !same(eff.when[f], e[f]))
     || (eff.changes.categories && !same(eff.changes.categories, e.categories));
@@ -507,6 +511,8 @@ function mountEditForm(slot, e) {
   syncCats();
 
   form.elements.hidden.checked = eff.hidden;
+  form.elements.upcomingHidden.checked = eff.upcomingHidden;
+  if (baseUpcomingHidden(e)) form.querySelector('.admin-original-upcoming').textContent = 'Ze zdroje: vyřazeno (#bezuvodu v popisu).';
   form.elements.display.value = displayOf(eff.long);
   form.querySelector('.admin-original-display').textContent = baseLong(e) === true
     ? 'Ze zdroje: tenká čára (#long v popisu).'
@@ -588,6 +594,7 @@ function mountEditForm(slot, e) {
       changes.categories = picked;
     }
     if (form.elements.hidden.checked) changes.hidden = true;
+    if (form.elements.upcomingHidden.checked !== baseUpcomingHidden(e)) changes.upcomingHidden = form.elements.upcomingHidden.checked;
     const long = DISPLAY_VALUES[form.elements.display.value];
     if (long !== baseLong(e)) changes.long = long ?? null;
     const note = form.elements.note.value.trim();

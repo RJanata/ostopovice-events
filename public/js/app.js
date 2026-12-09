@@ -1237,22 +1237,33 @@ function renderMunicipal() {
 const UPCOMING_MIN = 5;
 
 /**
- * Všechny akce dnes a zítra; je-li jich méně než UPCOMING_MIN, doplní je další nejbližší akce.
- * Jen „důležitější“ akce: bez pravidelných (cvičení, bohoslužby, svozy odpadu), bez skrytých
- * a ze Sokola jen zápasy mužů (ne přípravky a žáci). Dlouhodobá akce (výstava…) jen v den
+ * Všechny akce dnes a zítra; je-li jich méně než UPCOMING_MIN, doplní se další dny — vždy celé:
+ * den, jehož akce by počet přesáhly, se už nepřidá (a ani žádný po něm). Jen když by seznam
+ * zůstal úplně prázdný, ukáže se celý nejbližší den s akcemi.
+ * Jen „důležitější“ akce: bez pravidelných (cvičení, bohoslužby, svozy odpadu), bez skrytých,
+ * bez vyřazených z úvodu (#bezuvodu / admin) a ze Sokola jen zápasy mužů (ne přípravky a žáci). Dlouhodobá akce (výstava…) jen v den
  * začátku, jinak by měsíc zabírala místo.
  */
 function upcomingSelection() {
   const tomorrow = addDays(today, 1);
-  const candidates = data.events.filter((e) => !e.hidden && !e.recurring && e._last >= today
+  const candidates = data.events.filter((e) => !e.hidden && !e.upcomingHidden && !e.recurring && e._last >= today
     && sourcesById[e.source]?.display !== 'dayLabel'
     && !(e.source === 'sokol' && !/muži/i.test(e.title)));
   const shownDay = (e) => (e._first < today ? today : e._first);
   const byDay = (a, b) => shownDay(a).localeCompare(shownDay(b)) || compareEvents(a, b);
   const near = candidates.filter((e) => e._first <= tomorrow && (!e._long || e._first >= today)).sort(byDay);
   const later = candidates.filter((e) => e._first > tomorrow).sort(byDay);
-  return [...near, ...later.slice(0, Math.max(0, UPCOMING_MIN - near.length))]
-    .map((e) => ({ event: e, day: shownDay(e) }));
+  const picked = [...near];
+  for (let i = 0; i < later.length;) {
+    const day = shownDay(later[i]);
+    let end = i;
+    while (end < later.length && shownDay(later[end]) === day) end += 1;
+    if (picked.length && picked.length + end - i > UPCOMING_MIN) break;
+    picked.push(...later.slice(i, end));
+    if (picked.length >= UPCOMING_MIN) break;
+    i = end;
+  }
+  return picked.map((e) => ({ event: e, day: shownDay(e) }));
 }
 
 /**
