@@ -421,11 +421,15 @@
     },
     "obec-5prnis": {
       "location": "vlaková zastávka Ostopovice",
+      "categories": [
+        "deti",
+        "obec"
+      ],
       "start": "2026-12-19T07:54:00.000Z",
       "end": "2026-12-19T07:54:00.000Z",
       "allDay": false,
       "editedBy": "Radek",
-      "editedAt": "2026-12-08T01:03:19.670Z"
+      "editedAt": "2026-12-09T16:30:33.756Z"
     },
     "skola-tictsv": {
       "hidden": true,
