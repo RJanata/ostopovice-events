@@ -231,6 +231,8 @@ const baseNote = (e) => e.sourceNote || '';
 const baseDescription = (e) => ('originalDescription' in e ? e.originalDescription : e.description) || '';
 // obrázek ze zdroje: ze stránky akce (obec, knihovna) nebo z popisu v Google kalendáři (#img:)
 const baseImage = (e) => ('originalImage' in e ? e.originalImage : e.image) || '';
+// odkaz na akci ze zdroje: stránka akce (obec, knihovna…) nebo z popisu v Google kalendáři (#link:)
+const baseUrl = (e) => ('originalUrl' in e ? e.originalUrl : e.url) || '';
 // podnik (Šenk, Vechtrovna…) u neoficiální akce: automaticky podle místa / názvu, '' = žádný
 const basePlace = (e) => ('originalPlace' in e ? e.originalPlace : e.place) || '';
 // zdroj akce: původní (Nezařazené / Připravované), i když ji admin nebo #source: přesunul pod jiný
@@ -284,6 +286,7 @@ function effective(e) {
     location: 'location' in changes ? changes.location : baseLocation(e),
     description: 'description' in changes ? changes.description : baseDescription(e),
     image: 'image' in changes ? changes.image : baseImage(e),
+    url: 'url' in changes ? changes.url : baseUrl(e),
     place: 'place' in changes ? changes.place : basePlace(e),
     source: 'source' in changes ? changes.source : autoSource(e),
     categories: changes.categories || e.categories,
@@ -300,6 +303,7 @@ function isUnpublished(e, eff = effective(e)) {
     || !same(eff.location, e.location)
     || !same(eff.description, e.description)
     || !same(eff.image, e.image)
+    || !same(eff.url, e.url)
     || !same(eff.place, e.place)
     || (sourcesById[baseSource(e)]?.unofficial && eff.source !== e.source)
     || !same(eff.note, e.note)
@@ -376,7 +380,10 @@ function renderList() {
     const placeName = (id) => (id ? placesById[id]?.name || id : 'bez podniku');
     const venue = 'place' in ch && ch.place !== basePlace(e)
       ? `<span${edited(true, placeName(basePlace(e)))}>${escapeHtml(placeName(ch.place))}</span>` : '';
-    const link = e.url ? `<a href="${escapeHtml(e.url)}" target="_blank" rel="noopener">původní akce ↗</a>` : '';
+    const urlEdited = 'url' in ch && ch.url !== baseUrl(e);
+    const link = urlEdited
+      ? `<span${edited(true, baseUrl(e) || 'bez odkazu')}>${eff.url ? `<a href="${escapeHtml(eff.url)}" target="_blank" rel="noopener">vlastní odkaz ↗</a>` : 'odkaz odebrán'}</span>`
+      : baseUrl(e) ? `<a href="${escapeHtml(baseUrl(e))}" target="_blank" rel="noopener">původní akce ↗</a>` : '';
     const moved = formatWhen(eff.when) !== formatWhen(baseWhen(e)) ? `<span>původně: ${escapeHtml(formatWhen(baseWhen(e)))}</span>` : '';
     return `<div class="admin-row${eff.hidden ? ' admin-row--hidden' : ''}" data-id="${escapeHtml(e.id)}">
         <div class="admin-row__date"><span${edited(moved, formatWhen(baseWhen(e)))}>${escapeHtml(formatWhen(eff.when))}</span></div>
@@ -473,6 +480,21 @@ function mountEditForm(slot, e) {
     originalImage.textContent = 'Zdroj obrázek nemá. Ve vlastním Google kalendáři ho lze zadat i do popisu akce jako „#img: https://…“.';
   }
 
+  // odkaz na akci: vlastní adresa, nebo zpět ten ze zdroje
+  const urlInput = form.elements.url;
+  const restoreUrl = form.querySelector('[data-action="url-restore"]');
+  const syncUrl = () => { restoreUrl.hidden = urlInput.value.trim() === baseUrl(e); };
+  urlInput.value = eff.url;
+  urlInput.addEventListener('input', syncUrl);
+  restoreUrl.addEventListener('click', () => { urlInput.value = baseUrl(e); syncUrl(); });
+  syncUrl();
+  const originalUrl = form.querySelector('.admin-original-url');
+  if (baseUrl(e)) {
+    originalUrl.innerHTML = `Ze zdroje: <a href="${escapeHtml(baseUrl(e))}" target="_blank" rel="noopener">${escapeHtml(baseUrl(e))}</a>`;
+  } else {
+    originalUrl.textContent = 'Zdroj odkaz nemá. Ve vlastním Google kalendáři ho lze zadat i do popisu akce jako samostatný řádek „#link: https://…“.';
+  }
+
   const catBox = form.querySelector('.admin-categories');
   catBox.innerHTML = categories.map((c) => `<label class="admin-check"><input type="checkbox" name="cat" value="${escapeHtml(c.id)}"${eff.categories.includes(c.id) ? ' checked' : ''}> ${escapeHtml(c.label)}</label>`).join('');
   form.elements.customCategories.checked = Boolean(eff.changes.categories);
@@ -547,6 +569,12 @@ function mountEditForm(slot, e) {
       return;
     }
     if (image !== baseImage(e)) changes.image = image;
+    const url = form.elements.url.value.trim();
+    if (url && !/^https?:\/\/\S+$/i.test(url)) {
+      setMessage($('admin-message'), 'Odkaz musí začínat https:// (nebo pole nechte prázdné = bez odkazu).', 'error');
+      return;
+    }
+    if (url !== baseUrl(e)) changes.url = url;
     // podnik: „automaticky“ = bez úpravy; jinak id podniku nebo '' (žádný)
     if (sourcesById[e.source]?.unofficial && form.elements.place.value !== 'auto') changes.place = form.elements.place.value;
     // zdroj: „automaticky“ = bez úpravy (platí #source: z popisu), jinak id zdroje

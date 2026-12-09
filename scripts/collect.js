@@ -268,6 +268,8 @@ const OVERRIDABLE = {
   description: 'originalDescription',
   // vlastní obrázek / plakát z adminu ('' = bez obrázku); původní je ze zdroje nebo z #img: v popisu
   image: 'originalImage',
+  // odkaz na akci z adminu ('' = bez odkazu); původní je ze zdroje nebo z #link: v popisu
+  url: 'originalUrl',
   start: 'originalStart',
   end: 'originalEnd',
   allDay: 'originalAllDay',

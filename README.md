@@ -49,7 +49,8 @@ zdroje (RSS, Wix, rozpis hřiště, Google iCal)
   Platí id i název kategorie, bez ohledu na diakritiku (`#vzdelavani` = `#Vzdělávání`).
   Štítky mají přednost před pravidly a z popisu na webu zmizí.
   Odkaz na akci jde zapsat samostatným řádkem `#link: https://…` — stane se z něj odkaz
-  v názvu akce a v popisu se nezobrazí.
+  v názvu akce a v popisu se nezobrazí. Přednost má pole „Odkaz na akci“ v adminu (overrides `url`,
+  '' = bez odkazu; původní je v `originalUrl`) — jde tak doplnit i akci z kteréhokoli zdroje.
   Vlastní ikona akce: `#icon:ball-football` (kdekoli v popisu, hlavně u pravidelných akcí
   z Google kalendáře). Název je z [Tabler Icons](https://tabler.io/icons); sběr ikonu stáhne
   do `public/icons/tabler/` (commituje se s daty), neexistující název jen zaloguje a ignoruje.
