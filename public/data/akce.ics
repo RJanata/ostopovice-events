@@ -1612,6 +1612,21 @@ URL:https://www.ostopovice.cz/kalendar-akci/vanoce-s-karlem-fashion-strings
 CATEGORIES:Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-1avlkww@ostopovice-events
+DTSTAMP:20261209T185406Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Upozornění: Myslivecký hon
+LOCATION:k.ú. Ostopovice
+DESCRIPTION:Myslivecké sdružení Bobrava informuje\, že v sobotu 12.12. 
+ bude v čase od 8. do 15. hodin na území obcí Ostopovice a Nebovidy pro
+ bíhat hon. Dbejte proto v tomto čase při pohybu v okolí obou obcí zv
+ ýšené opatrnosti.\n\nZdroj: Nezařazené
+URL:https://www.ostopovice.cz/aktuality/1212-bude-na-uzemi-obce-probihat-ho
+ n
+CATEGORIES:Ostatní
+END:VEVENT
+BEGIN:VEVENT
 UID:obec-1fjtm9h@ostopovice-events
 DTSTAMP:20261202T080024Z
 DTSTART:20261212T170000Z
