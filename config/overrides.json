@@ -479,6 +479,14 @@
       "allDay": false,
       "editedBy": "Radek",
       "editedAt": "2026-12-09T16:10:43.968Z"
+    },
+    "obec-n99b49": {
+      "location": "Sokolovna",
+      "start": "2027-01-16T19:00:00.000Z",
+      "end": "2027-01-16T19:00:00.000Z",
+      "allDay": false,
+      "editedBy": "Radek",
+      "editedAt": "2026-12-09T16:11:36.909Z"
     }
   }
 }
