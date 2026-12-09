@@ -640,7 +640,7 @@ function dayHeading(day, holidays) {
 function shopsBadge(day, holiday) {
   const shops = window.OpeningHours?.bigShops(day, holiday);
   if (!shops) return '';
-  return `<span class="day__shops${shops.closed ? ' day__shops--closed' : ''}" title="Zákon o prodejní době: obchody s prodejní plochou nad 200 m²">${escapeHtml(shops.text)}</span>`;
+  return `<span class="day__shops${shops.closed ? ' day__shops--closed' : ''}${shops.notice ? ' day__shops--notice' : ''}" title="Zákon o prodejní době: obchody s prodejní plochou nad 200 m²">${escapeHtml(shops.text)}</span>`;
 }
 
 /** Žluté upozornění ke dni, který není svátek (Silvestr: prodejny mají zkrácenou otevírací dobu). */

@@ -317,7 +317,7 @@ function dayInfo(day) {
 
 function shopsBadge(day, holiday) {
   const shops = window.OpeningHours.bigShops(day, holiday);
-  return shops ? `<span class="hours-shops${shops.closed ? ' hours-shops--closed' : ''}" title="Zákon o prodejní době: obchody s prodejní plochou nad 200 m²">${escapeHtml(shops.text)}</span>` : '';
+  return shops ? `<span class="hours-shops${shops.closed ? ' hours-shops--closed' : ''}${shops.notice ? ' hours-shops--notice' : ''}" title="Zákon o prodejní době: obchody s prodejní plochou nad 200 m²">${escapeHtml(shops.text)}</span>` : '';
 }
 
 /** Řádek místa v denním přehledu: ikona, název, stav, doba, akce; klepnutí rozbalí akce a běžnou dobu u výjimky. */
