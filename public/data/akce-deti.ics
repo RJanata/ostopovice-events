@@ -398,6 +398,17 @@ URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#1
 CATEGORIES:Pro děti,Kultura/Umění,Senioři
 END:VEVENT
 BEGIN:VEVENT
+UID:obec-5prnis@ostopovice-events
+DTSTAMP:20261207T152643Z
+DTSTART:20261219T075400Z
+DTEND:20261219T075400Z
+SUMMARY:Betlémské světlo v Ostopovicích
+LOCATION:vlaková zastávka Ostopovice
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/betlemske-svetlo-v-ostopovicich
+CATEGORIES:Pro děti,Obec
+END:VEVENT
+BEGIN:VEVENT
 UID:nezarazene-1lcwo9o@ostopovice-events
 DTSTAMP:20261208T223745Z
 DTSTART:20261220T120000Z
