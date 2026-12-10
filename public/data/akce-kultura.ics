@@ -8,31 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:obec-c0pv8v@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART;VALUE=DATE:20261010
-DTEND;VALUE=DATE:20261011
-SUMMARY:Babský hody
-LOCATION:náves a sokolovna
-DESCRIPTION:14:30 na návsi | 15:30 průvod obcí | 17:00 sokolovna – vys
- toupení | 20:00 hodová zábava\n\nZdroj: Obec
-URL:https://www.ostopovice.cz/kalendar-akci/pozvanka-na-babsky-hody-10-10-2
- 026
-CATEGORIES:Kultura/Umění
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-k999au@ostopovice-events
-DTSTAMP:20261012T123725Z
-DTSTART:20261010T080000Z
-DTEND:20261010T150000Z
-SUMMARY:Bwindi Orphans slaví 20 let činnosti
-LOCATION:Stodola ZŠ a MŠ Ostopovice
-DESCRIPTION:Akce je určena dárcům a podporovatelům. Tedy také všem n
- ám kolem školy\, která má adoptivního bratra z Ugandy Dawise.\n\nZdro
- j: Nezařazené
-CATEGORIES:Kultura/Umění
-END:VEVENT
-BEGIN:VEVENT
 UID:knihovna-t70nxm@ostopovice-events
 DTSTAMP:20261007T224336Z
 DTSTART:20261014T170000Z

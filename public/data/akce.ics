@@ -8,67 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:obec-fjsj2r@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART;VALUE=DATE:20261009
-DTEND;VALUE=DATE:20261011
-SUMMARY:Komunální volby 2026
-LOCATION:Knihovna Ostopovice
-DESCRIPTION:Pá 14:00–22:00 | So 08:00–14:00\n\nZdroj: Obec
-URL:https://www.ostopovice.cz/kalendar-akci/oznameni-o-dobe-a-miste-konani-
- voleb-do-zastupitelstev-obci
-CATEGORIES:Obec
-END:VEVENT
-BEGIN:VEVENT
-UID:obec-c0pv8v@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART;VALUE=DATE:20261010
-DTEND;VALUE=DATE:20261011
-SUMMARY:Babský hody
-LOCATION:náves a sokolovna
-DESCRIPTION:14:30 na návsi | 15:30 průvod obcí | 17:00 sokolovna – vys
- toupení | 20:00 hodová zábava\n\nZdroj: Obec
-URL:https://www.ostopovice.cz/kalendar-akci/pozvanka-na-babsky-hody-10-10-2
- 026
-CATEGORIES:Kultura/Umění
-END:VEVENT
-BEGIN:VEVENT
-UID:sokol-3xp067@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20261010T063000Z
-DTEND:20261010T074500Z
-SUMMARY:Národní házená: Mladší žáci · TJ Sokol Ostopovice – 1. N
- H BRNO
-LOCATION:TJ Sokol Ostopovice\, Osvobození 17/4\, Ostopovice
-DESCRIPTION:Výsledek: 7:6\n\nZdroj: TJ Sokol
-URL:https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice
-CATEGORIES:Sport/Pohyb,Pro děti
-END:VEVENT
-BEGIN:VEVENT
-UID:sokol-ashlf7@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20261010T080000Z
-DTEND:20261010T091500Z
-SUMMARY:Národní házená: Starší žáci · TJ Sokol Ostopovice – 1. N
- H BRNO
-LOCATION:TJ Sokol Ostopovice\, Osvobození 17/4\, Ostopovice
-DESCRIPTION:Výsledek: 19:10\n\nZdroj: TJ Sokol
-URL:https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice
-CATEGORIES:Sport/Pohyb,Pro děti
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-k999au@ostopovice-events
-DTSTAMP:20261012T123725Z
-DTSTART:20261010T080000Z
-DTEND:20261010T150000Z
-SUMMARY:Bwindi Orphans slaví 20 let činnosti
-LOCATION:Stodola ZŠ a MŠ Ostopovice
-DESCRIPTION:Akce je určena dárcům a podporovatelům. Tedy také všem n
- ám kolem školy\, která má adoptivního bratra z Ugandy Dawise.\n\nZdro
- j: Nezařazené
-CATEGORIES:Kultura/Umění
-END:VEVENT
-BEGIN:VEVENT
 UID:nezarazene-17yrhm2@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20261011T150000Z

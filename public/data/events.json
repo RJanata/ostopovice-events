@@ -231,38 +231,6 @@
  ],
  "events": [
   {
-   "id": "knihovna-kzw075",
-   "source": "knihovna",
-   "title": "Hernička mezi knihami / pohybovky",
-   "start": "2025-11-04T08:00:00.000Z",
-   "end": "2025-11-04T10:00:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/hernicka-mezi-knihami-pohybovky-5",
-   "description": "Pravidelné dopolední herničky pro nejmenší děti. Setkávání plné tvoření, hudby, tance, hraní a radosti z pohybu.\n\nProgram je určený pro děti od 0 do 3 let v doprovodu dospělého. Dospělý zodpovídá za doprovázené dítě.\n\nS sebou: přezůvky, deku nebo podložku na sezení a válení na zemi, svačinu pro děti.\n\nMinimální doporučený příspěvek: 50,-\n\nAktivity připravuje Anna Juklová.",
-   "image": "https://static.wixstatic.com/media/9efc7356ddba4f339859809959fdeef9.jpg",
-   "categories": [
-    "deti"
-   ],
-   "added": "2026-10-07T22:43:36.000Z"
-  },
-  {
-   "id": "knihovna-5y0k56",
-   "source": "knihovna",
-   "title": "Viktorka Rys: Přes Balkán za polární kruh / cestovatelský stand-up",
-   "start": "2025-11-04T17:00:00.000Z",
-   "end": "2025-11-04T18:30:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/viktorka-rys-pres-balkan-za-polarni-kruh-cestovatelsky-stand-up",
-   "description": "Měla řidičák, ale neuměla řídit. Za volantem prožívala hrůzu. Viktorka si proto koupila klisnu plemene Volkswagen, pojmenovala ji Rocinante, naložila na ni 60 knih, 7 pilulek na ADHD, a vyrazila na cestu. Plán: jet někam a vrátit se někdy.",
-   "image": "https://static.wixstatic.com/media/6e4a73_4ddadbc3a99b4cdcba3b27769706920f~mv2.jpg",
-   "categories": [
-    "kultura"
-   ],
-   "added": "2026-10-07T22:43:36.000Z"
-  },
-  {
    "id": "seniori-7moacj",
    "source": "seniori",
    "title": "Vila Tugendhat",
@@ -6022,6 +5990,26 @@
    "originalAllDay": true
   },
   {
+   "id": "nezarazene-4suete",
+   "source": "nezarazene",
+   "title": "Mše svatá",
+   "start": "2026-11-25T17:00:00.000Z",
+   "end": "2026-11-25T18:00:00.000Z",
+   "allDay": false,
+   "location": "Kaple Ostopovice",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
+   "description": "Sv. Kateřiny Alexandrijské, panny a mučednice\nÚmysl: za Josefa a Františku Pernických, děti, rodiče Burianovy, syna Zdeňka a vnuka",
+   "image": "",
+   "tagCategories": [
+    "cirkev"
+   ],
+   "categories": [
+    "cirkev"
+   ],
+   "feed": "farnost-troubsko",
+   "added": "2026-11-22T21:47:43.160Z"
+  },
+  {
    "id": "nezarazene-1uclek6",
    "source": "nezarazene",
    "title": "Adventní dílna s Monikou Stoklasovou",
@@ -6041,26 +6029,6 @@
    ],
    "hidden": true,
    "added": "2026-11-06T10:48:43.168Z"
-  },
-  {
-   "id": "nezarazene-4suete",
-   "source": "nezarazene",
-   "title": "Mše svatá",
-   "start": "2026-11-25T17:00:00.000Z",
-   "end": "2026-11-25T18:00:00.000Z",
-   "allDay": false,
-   "location": "Kaple Ostopovice",
-   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
-   "description": "Sv. Kateřiny Alexandrijské, panny a mučednice\nÚmysl: za Josefa a Františku Pernických, děti, rodiče Burianovy, syna Zdeňka a vnuka",
-   "image": "",
-   "tagCategories": [
-    "cirkev"
-   ],
-   "categories": [
-    "cirkev"
-   ],
-   "feed": "farnost-troubsko",
-   "added": "2026-11-22T21:47:43.160Z"
   },
   {
    "id": "nezarazene-1p8xtg0",
