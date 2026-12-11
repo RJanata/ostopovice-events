@@ -8,29 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:nezarazene-17yrhm2@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20261011T150000Z
-DTEND:20261011T163000Z
-SUMMARY:Malá kopaná
-LOCATION:Sokolovna (venkovní hřiště)
-DESCRIPTION:Marek Vašák tel. [724 063 294](tel:+420724063294)  - muži 
- všech věkových kategorií.\n\n #fotbal\n\nZdroj: Nezařazené
-URL:https://www.ostopovice.cz/spolky-a-kluby
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-1f0nfl@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20261011T170000Z
-DTEND:20261011T180000Z
-SUMMARY:Cvičení ženy
-LOCATION:Sokolovna
-DESCRIPTION:cvičitelka Ivana Budíková\n\nZdroj: Nezařazené
-URL:https://www.ostopovice.cz/spolky-a-kluby
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
 UID:nezarazene-1mncwcw@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20261014T163000Z
