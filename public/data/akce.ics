@@ -1556,6 +1556,18 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/v
 CATEGORIES:Kultura/Umění,Vzdělávání
 END:VEVENT
 BEGIN:VEVENT
+UID:nezarazene-1lkdjgr@ostopovice-events
+DTSTAMP:20261213T190747Z
+DTSTART:20261216T130000Z
+DTEND:20261216T140000Z
+SUMMARY:Mše svatá
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Úmysl: Mše svatá s rozloučením se zesnulou paní Jaroslavo
+ u Bartoňkovou z Bosonoh\n\nZdroj: Nezařazené
+URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
+CATEGORIES:Církev
+END:VEVENT
+BEGIN:VEVENT
 UID:nezarazene-1dr94ua@ostopovice-events
 DTSTAMP:20261130T153018Z
 DTSTART:20261216T163000Z
@@ -1568,13 +1580,14 @@ URL:https://www.ostopovice.cz/aktuality/pozvanka-na-5-zasedani-zastupitelst
 CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT
-UID:nezarazene-y8rz9p@ostopovice-events
-DTSTAMP:20261008T085748Z
+UID:nezarazene-plcdr@ostopovice-events
+DTSTAMP:20261213T190747Z
 DTSTART:20261216T170000Z
 DTEND:20261216T180000Z
 SUMMARY:Mše svatá
-LOCATION:Kaple sv. Jana Křtitele
-DESCRIPTION:Zdroj: Nezařazené
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Úmysl: za Václava Dobšíka\, dvoje rodiče a zemřelou pří
+ zeň\n\nZdroj: Nezařazené
 URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
 CATEGORIES:Církev
 END:VEVENT
