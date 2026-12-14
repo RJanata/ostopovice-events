@@ -206,7 +206,7 @@ for name, html in outputs:
 if BUNDLE:
     target = OUT / 'kalendar'
     for rel in ('embed.html', 'embed-upcoming.html', 'embed-oteviraci-doby.html', 'favicon.ico', 'css/style.css',
-                'css/opening-hours.css', 'js/app.js', 'js/embed.js', 'js/ics-export.js', 'js/opening-hours-core.js',
+                'css/opening-hours.css', 'js/event-card.js', 'js/app.js', 'js/embed.js', 'js/ics-export.js', 'js/opening-hours-core.js',
                 'js/opening-hours.js'):
         (target / rel).parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(PUBLIC / rel, target / rel)
