@@ -30,6 +30,17 @@ let editor = null; // přihlášený editor { id, firstName, name }
 
 const $ = (id) => document.getElementById(id);
 
+// karta akce v editoru se kreslí stejně jako na webu (js/event-card.js); data čte až při vykreslení
+let categoriesById = {};
+window.EventCard.configure({
+  get sourcesById() { return sourcesById; },
+  get placesById() { return placesById; },
+  get categoriesById() { return categoriesById; },
+  get today() { return dayKey(new Date()); },
+  isEmbed: false,
+  icsLinks: false,
+});
+
 // ---------- Pomocné ----------
 
 // ikona místa: klasický „pin“ (obrácená kapka) místo emoji 📍
@@ -433,237 +444,595 @@ function renderList() {
   }).join('');
 
   const slot = document.querySelector('.admin-edit-slot');
-  if (slot) mountEditForm(slot, data.events.find((e) => e.id === editingId));
+  if (slot) mountEditor(slot, data.events.find((e) => e.id === editingId));
 }
 
-// ---------- Úprava ----------
+// ---------- Úprava: editor ve tvaru karty ----------
 
-function mountEditForm(slot, e) {
-  const form = $('edit-form').content.firstElementChild.cloneNode(true);
+/*
+ * Akce se v editoru ukáže stejně jako na webu (EventCard.eventCard s edit: true). Klik na část karty:
+ * název, místo, poznámka a podrobnosti se změní v pole přímo v kartě, čas, odkaz, obrázek, zdroj
+ * a kategorie otevřou bublinu pod sebou. Změny jdou do konceptu (draft) a karta se hned překreslí;
+ * uloží se až tlačítkem Uložit. Pod kartou jsou nastavení, která na kartě vidět nejsou.
+ */
+
+const URL_PATTERN = /^https?:\/\/\S+$/i;
+const INLINE_FIELDS = ['title', 'location', 'note', 'description'];
+const INLINE_PLACEHOLDERS = {
+  title: 'Název akce',
+  location: 'např. Sokolovna Ostopovice, Školní 5',
+  note: 'např. Změna místa – koná se v sokolovně',
+  description: 'Popis akce – program, vstupné, pro koho je…',
+};
+
+const sameValue = (a, b) => JSON.stringify(a ?? '') === JSON.stringify(b ?? '');
+const linkTo = (url) => `<a href="${escapeHtml(url)}" target="_blank" rel="noopener">${escapeHtml(url)}</a>`;
+
+function mountEditor(slot, e) {
   const eff = effective(e);
   const count = seriesCount(e);
-  const ownChanges = overrides.events[e.id];
+  // zdroj (pořadatel) jde měnit jen u neoficiálních zdrojů: přesun pod oficiální (obec…);
+  // podnik (Šenk, Vechtrovna…) jen u akcí, které jsou teď pod neoficiálním zdrojem
+  const sourceEditable = Boolean(sourcesById[baseSource(e)]?.unofficial);
+  const placeEditable = Boolean(sourcesById[e.source]?.unofficial) && Object.keys(placesById).length > 0;
+  const draft = {
+    title: eff.title,
+    url: eff.url,
+    image: eff.image,
+    location: eff.location,
+    note: eff.note,
+    description: eff.description,
+    source: 'source' in eff.changes ? eff.changes.source : 'auto',
+    place: 'place' in eff.changes ? eff.changes.place : 'auto',
+    customCategories: Boolean(eff.changes.categories),
+    categories: [...eff.categories],
+    when: { ...eff.when },
+    hidden: eff.hidden,
+    upcomingHidden: eff.upcomingHidden,
+    display: displayOf(eff.long),
+    scope: count > 1 ? (overrides.events[e.id] ? 'event' : 'series') : 'event',
+  };
+  const resolvedSource = () => (draft.source === 'auto' ? autoSource(e) : draft.source);
+  const resolvedPlace = () => (draft.place === 'auto' ? basePlace(e) : draft.place);
+  const sourceName = (id) => sourcesById[id]?.name || id;
+  const placeName = (id) => (id ? placesById[id]?.name || id : 'žádný');
 
-  form.elements.title.value = eff.title;
-  form.elements.title.placeholder = baseTitle(e);
-  form.querySelector('.admin-original').textContent = `Původní název ze zdroje: ${baseTitle(e)}`;
-  form.elements.location.value = eff.location;
-  // podrobnosti: předvyplněné textem ze zdroje, ten jde upravit, smazat, nebo napsat vlastní
-  const description = form.elements.description;
-  const restoreDescription = form.querySelector('[data-action="restore-description"]');
-  description.value = eff.description;
-  const syncDescription = () => { restoreDescription.hidden = description.value.trim() === baseDescription(e); };
-  restoreDescription.addEventListener('click', () => {
-    description.value = baseDescription(e);
-    syncDescription();
-  });
-  description.addEventListener('input', syncDescription);
-  syncDescription();
-  form.elements.location.placeholder = baseLocation(e) || 'např. Sokolovna Ostopovice, Školní 5';
-  // zdroj (pořadatel) jen u neoficiálních zdrojů: přesun pod oficiální (obec…)
-  const sourceField = form.querySelector('.admin-source-field');
-  if (sourcesById[baseSource(e)]?.unofficial) {
-    sourceField.hidden = false;
+  const root = document.createElement('div');
+  root.className = 'admin-edit admin-editor';
+  root.innerHTML = `
+    <p class="admin-help admin-editor__help">Klikněte na část akce, kterou chcete změnit. Oranžově = upraveno ručně (původní hodnota v bublině po najetí myší).</p>
+    <div class="admin-editor__card"></div>
+    <div class="admin-editor__pop" role="dialog" hidden></div>
+    <div class="admin-editor__settings">
+      ${count > 1 ? `<fieldset class="admin-field admin-scope">
+        <legend>Platí pro</legend>
+        <label class="admin-check"><input type="radio" name="scope" value="series"> všechny termíny „${escapeHtml(baseTitle(e))}“ (${count}, i budoucí)</label>
+        <label class="admin-check"><input type="radio" name="scope" value="event"> jen tento termín</label>
+      </fieldset>` : ''}
+      <label class="admin-field">
+        <span>Zobrazení akce</span>
+        <select class="admin-select" name="display">
+          <option value="auto">Automaticky (od 8 dní tenká čára)</option>
+          <option value="long">Tenká čára – dlouhodobá akce</option>
+          <option value="bar">Normálně (pruh v kalendáři)</option>
+        </select>
+        <small>${baseLong(e) === true ? 'Ze zdroje: tenká čára (#long v popisu).' : 'Tenká čára = dlouhodobá akce (výstava, uzavírka…): v měsíci čára u čísel dnů, v seznamu zvlášť.'}</small>
+      </label>
+      <div class="admin-field">
+        <label class="admin-check"><input type="checkbox" name="upcomingHidden"> Nezobrazovat v nejbližších akcích na úvodu webu obce (v kalendáři zůstane)</label>
+        <small>V Google kalendáři jde zadat i do popisu: „#bezuvodu“.${baseUpcomingHidden(e) ? ' Ze zdroje: vyřazeno (#bezuvodu v popisu).' : ''}</small>
+      </div>
+      <label class="admin-check"><input type="checkbox" name="hidden"> Skrýt akci (na webu ani v kalendářích se nezobrazí)</label>
+    </div>
+    <div class="admin-actions">
+      <button type="button" class="button" data-action="save">Uložit</button>
+      <button type="button" class="button button--ghost" data-action="cancel">Zrušit</button>
+      <button type="button" class="link-button admin-reset" data-action="reset">Vrátit původní stav</button>
+    </div>`;
+  const cardBox = root.querySelector('.admin-editor__card');
+  const pop = root.querySelector('.admin-editor__pop');
+  const settings = root.querySelector('.admin-editor__settings');
+
+  // ---- karta ----
+
+  /** Koncept jako akce pro EventCard; reveal = pole, které se právě začíná psát (i když je prázdné). */
+  function draftEvent(reveal) {
+    const ev = {
+      ...e,
+      title: draft.title.trim() || baseTitle(e),
+      url: draft.url.trim(),
+      image: draft.image.trim(),
+      location: draft.location.trim(),
+      note: draft.note.trim(),
+      description: draft.description.trim(),
+      source: resolvedSource(),
+      place: resolvedPlace(),
+      categories: draft.customCategories ? draft.categories : e.categories,
+      start: draft.when.start,
+      end: draft.when.end,
+      allDay: draft.when.allDay,
+      long: DISPLAY_VALUES[draft.display],
+      hidden: false,
+    };
+    if (reveal && !ev[reveal]) ev[reveal] = ' ';
+    // akce z doplňkového kanálu (bohoslužby farnosti) má jeho ikonu — po přesunu pod jiný zdroj už ne
+    if (ev.source !== e.source) delete ev.feed;
+    return EventCard.prepareEvent(ev);
+  }
+
+  /** Ručně změněné části oranžově, v bublině (title) původní hodnota ze zdroje. */
+  function markEdited(card) {
+    const mark = (name, changed, original) => {
+      if (!changed) return;
+      const text = `Upraveno ručně, původně: ${original}`;
+      card.querySelectorAll(`[data-edit="${name}"]`).forEach((el) => {
+        el.classList.add('is-edited');
+        el.title = el.title ? `${el.title}\n${text}` : text;
+      });
+    };
+    const changed = (name, base) => draft[name].trim() !== base;
+    mark('title', draft.title.trim() && changed('title', baseTitle(e)), baseTitle(e));
+    mark('location', changed('location', baseLocation(e)), baseLocation(e) || 'bez místa');
+    mark('note', changed('note', baseNote(e)), baseNote(e) || 'bez poznámky');
+    mark('description', changed('description', baseDescription(e)), baseDescription(e) ? 'text ze zdroje (lze vrátit)' : 'bez podrobností');
+    mark('image', changed('image', baseImage(e)), baseImage(e) || 'bez obrázku');
+    mark('url', changed('url', baseUrl(e)), baseUrl(e) || 'bez odkazu');
+    const base = baseWhen(e);
+    mark('when', WHEN_FIELDS.some((f) => !sameValue(draft.when[f], base[f])), formatWhen(base));
+    const sourceChanged = resolvedSource() !== baseSource(e) || (placeEditable && resolvedPlace() !== basePlace(e));
+    mark('source', sourceChanged, `${sourceName(baseSource(e))}${basePlace(e) ? ` (${placeName(basePlace(e))})` : ''}`);
+    const autoNames = e.categories.map((id) => categories.find((c) => c.id === id)?.label || id).join(', ');
+    mark('categories', draft.customCategories, `automaticky: ${autoNames || 'žádné'}`);
+  }
+
+  function renderCard(reveal) {
+    const ev = draftEvent(reveal);
+    cardBox.innerHTML = EventCard.eventCard(ev, ev._first, { edit: true });
+    cardBox.classList.toggle('is-hidden', draft.hidden);
+    const card = cardBox.firstElementChild;
+    if (!sourceEditable && !placeEditable) card.querySelector('.event__source')?.removeAttribute('data-edit');
+    // části karty jako tlačítka i z klávesnice
+    card.querySelectorAll('[data-edit]').forEach((el) => {
+      if (el.tagName === 'BUTTON') return;
+      el.tabIndex = 0;
+      el.setAttribute('role', 'button');
+    });
+    markEdited(card);
+    const img = card.querySelector('.event__image img');
+    if (img) {
+      img.addEventListener('load', () => EventCard.fitThumb(img));
+      img.addEventListener('error', () => {
+        img.parentElement.classList.add('is-broken');
+        img.parentElement.title = 'Obrázek se nepodařilo načíst – zkontrolujte adresu';
+      });
+    }
+  }
+
+  // ---- otevřená část (pole v kartě nebo bublina) ----
+
+  let active = null; // { name, el, snapshot }
+
+  const anchorFor = (name) => [...cardBox.querySelectorAll(`[data-edit="${name}"]`)].find((el) => el.offsetParent) || cardBox;
+
+  function placePop(anchor) {
+    pop.hidden = false;
+    const box = root.getBoundingClientRect();
+    const a = anchor.getBoundingClientRect();
+    pop.style.top = `${a.bottom - box.top + 6}px`;
+    pop.style.left = `${Math.max(0, Math.min(a.left - box.left, box.width - pop.offsetWidth))}px`;
+  }
+
+  function openField(name) {
+    if (active?.name === name) return;
+    if (!closeField()) return;
+    const snapshot = JSON.stringify(draft);
+    if (INLINE_FIELDS.includes(name)) openInline(name);
+    else openPopover(name);
+    active.snapshot = snapshot;
+  }
+
+  /** Zavře otevřenou část; neplatné datum/čas nechá otevřené (vrací false). force = zahodit. */
+  function closeField(force = false) {
+    if (!active) return true;
+    if (!force && active.validate && !active.validate()) return false;
+    active = null;
+    pop.hidden = true;
+    pop.innerHTML = '';
+    renderCard();
+    return true;
+  }
+
+  function cancelField() {
+    if (!active) return;
+    Object.assign(draft, JSON.parse(active.snapshot));
+    closeField(true);
+  }
+
+  /** Spodek bubliny: nápověda, „Vrátit ze zdroje“ a Hotovo. */
+  function popFooter(help, { restore = false } = {}) {
+    return `${help ? `<small class="admin-editor__pop-help">${help}</small>` : ''}
+      <div class="admin-editor__pop-actions">
+        ${restore ? '<button type="button" class="link-button" data-pop="restore">Vrátit ze zdroje</button>' : ''}
+        <button type="button" class="button button--small" data-pop="done">Hotovo</button>
+      </div>`;
+  }
+
+  // název, místo, poznámka, podrobnosti: pole přímo v kartě
+  function openInline(name) {
+    renderCard(name);
+    const el = cardBox.querySelector(`[data-edit="${name}"]`);
+    const multiline = name === 'note' || name === 'description';
+    const input = document.createElement(multiline ? 'textarea' : 'input');
+    input.className = 'admin-editor__inline';
+    if (multiline) input.rows = name === 'description' ? 6 : 2;
+    else input.type = 'text';
+    input.value = draft[name];
+    input.placeholder = name === 'title' ? baseTitle(e) : name === 'location' ? baseLocation(e) || INLINE_PLACEHOLDERS.location : INLINE_PLACEHOLDERS[name];
+    el.innerHTML = name === 'location' ? ICON_PIN : '';
+    el.append(input);
+    el.classList.add('is-active');
+    el.removeAttribute('title');
+
+    const base = { title: baseTitle(e), location: baseLocation(e), note: baseNote(e), description: baseDescription(e) }[name];
+    const help = {
+      title: `Původní název ze zdroje: ${escapeHtml(baseTitle(e))}. Enter = hotovo, Esc = zpět.`,
+      location: baseLocation(e) ? `Ze zdroje: ${escapeHtml(baseLocation(e))}. Prázdné = bez místa.`
+        : 'Zdroj místo neuvádí (nebo jde o „domácí“ místo pořadatele, které se nezobrazuje).',
+      note: 'Jen důležité věci (změna místa, času…). Zobrazí se na webu vždy u akce. V Google kalendáři jde zadat i do popisu: „#note: Koná se v sokolovně“ (do konce řádku).',
+      description: 'Zobrazí se na webu po rozkliknutí „Podrobnosti“. Předvyplněno textem ze zdroje; prázdné = bez podrobností. Odkaz: [text](https://…). Ctrl+Enter = hotovo.',
+    }[name];
+    pop.innerHTML = popFooter(help, { restore: true });
+    const restore = pop.querySelector('[data-pop="restore"]');
+    const syncRestore = () => { restore.hidden = input.value.trim() === base; };
+    restore.addEventListener('click', () => {
+      input.value = base;
+      draft[name] = base;
+      syncRestore();
+      input.focus();
+    });
+    input.addEventListener('input', () => {
+      draft[name] = input.value;
+      syncRestore();
+    });
+    input.addEventListener('keydown', (ev) => {
+      ev.stopPropagation(); // Enter by jinak v kartě (keydown níž) pole hned znovu otevřel
+      if (ev.key === 'Escape') { ev.preventDefault(); cancelField(); }
+      if (ev.key === 'Enter' && (!multiline || ev.ctrlKey || ev.metaKey)) { ev.preventDefault(); closeField(); }
+    });
+    syncRestore();
+    active = { name, el };
+    placePop(input);
+    input.focus();
+    input.setSelectionRange(input.value.length, input.value.length);
+  }
+
+  // čas, odkaz, obrázek, zdroj, kategorie: bublina pod částí karty
+  function openPopover(name) {
+    active = { name, el: null };
+    const build = { when: popWhen, url: popUrl, image: popImage, source: popSource, categories: popCategories }[name];
+    build();
+    placePop(anchorFor(name));
+    pop.querySelector('input:not([disabled]), select, textarea')?.focus();
+  }
+
+  /** Po změně v bublině: překreslit kartu a bublinu posunout k části, ke které patří. */
+  function refresh() {
+    renderCard();
+    placePop(anchorFor(active.name));
+  }
+
+  function popUrl() {
+    pop.innerHTML = `
+      <label class="admin-field"><span>Odkaz na akci</span>
+        <input type="text" name="url" inputmode="url" placeholder="https://… (prázdné = bez odkazu)"></label>
+      <p class="admin-status is-error" data-pop="error"></p>
+      ${popFooter(`Na webu se z něj stane odkaz v názvu akce (např. stránka akce, Facebook, vstupenky). ${baseUrl(e)
+    ? `Ze zdroje: ${linkTo(baseUrl(e))}`
+    : 'Zdroj odkaz nemá. Ve vlastním Google kalendáři ho lze zadat i do popisu akce jako samostatný řádek „#link: https://…“.'}`, { restore: true })}`;
+    const input = pop.querySelector('[name="url"]');
+    const error = pop.querySelector('[data-pop="error"]');
+    const restore = pop.querySelector('[data-pop="restore"]');
+    const sync = () => {
+      const url = input.value.trim();
+      const valid = !url || URL_PATTERN.test(url);
+      setMessage(error, valid ? '' : 'Odkaz musí začínat https:// (nebo pole nechte prázdné = bez odkazu).', 'error');
+      restore.hidden = url === baseUrl(e);
+      if (valid && url !== draft.url.trim()) { draft.url = url; refresh(); }
+    };
+    input.value = draft.url;
+    input.addEventListener('input', sync);
+    restore.addEventListener('click', () => { input.value = baseUrl(e); sync(); });
+    active.validate = () => !input.value.trim() || URL_PATTERN.test(input.value.trim());
+    sync();
+  }
+
+  function popImage() {
+    pop.innerHTML = `
+      <label class="admin-field"><span>Obrázek / plakát (adresa)</span>
+        <input type="text" name="image" inputmode="url" placeholder="https://… (prázdné = bez obrázku)"></label>
+      <div class="admin-image">
+        <button type="button" class="button button--small" data-pop="upload">Nahrát…</button>
+        <input type="file" accept="image/jpeg,image/png,image/webp,image/heic,image/*" hidden>
+        <button type="button" class="button button--small button--ghost" data-pop="remove">Odebrat obrázek</button>
+      </div>
+      <p class="admin-status is-error" data-pop="error"></p>
+      ${popFooter(`Nahraný obrázek se zmenší (nejvýš 2000 px) a uloží na server správy; adresa se doplní sama. ${baseImage(e)
+    ? `Ze zdroje: ${linkTo(baseImage(e))}`
+    : 'Zdroj obrázek nemá. Ve vlastním Google kalendáři ho lze zadat i do popisu akce jako „#img: https://…“.'}`, { restore: true })}`;
+    const input = pop.querySelector('[name="image"]');
+    const error = pop.querySelector('[data-pop="error"]');
+    const restore = pop.querySelector('[data-pop="restore"]');
+    const remove = pop.querySelector('[data-pop="remove"]');
+    const sync = () => {
+      const url = input.value.trim();
+      const valid = !url || URL_PATTERN.test(url);
+      setMessage(error, valid ? '' : 'Adresa obrázku musí začínat https:// (nebo pole nechte prázdné = bez obrázku).', 'error');
+      restore.hidden = url === baseImage(e);
+      remove.hidden = !url;
+      if (valid && url !== draft.image.trim()) { draft.image = url; refresh(); }
+    };
+    input.value = draft.image;
+    input.addEventListener('input', sync);
+    restore.addEventListener('click', () => { input.value = baseImage(e); sync(); });
+    remove.addEventListener('click', () => { input.value = ''; sync(); });
+    // nahrání vlastního obrázku: zmenší se v prohlížeči, server vrátí adresu a ta se doplní do pole
+    const upload = pop.querySelector('[data-pop="upload"]');
+    const fileInput = pop.querySelector('input[type="file"]');
+    upload.addEventListener('click', () => fileInput.click());
+    fileInput.addEventListener('change', async () => {
+      const file = fileInput.files[0];
+      fileInput.value = '';
+      if (!file) return;
+      upload.disabled = true;
+      upload.textContent = 'Nahrávám…';
+      try {
+        const { url } = await api('/images', { method: 'POST', body: await prepareUpload(file) });
+        input.value = url;
+        sync();
+        setMessage($('admin-message'), 'Obrázek nahraný – nezapomeňte akci uložit.', 'ok');
+      } catch (err) {
+        setMessage(error, `Obrázek se nepodařilo nahrát: ${err.message}`, 'error');
+      } finally {
+        upload.disabled = false;
+        upload.textContent = 'Nahrát…';
+      }
+    });
+    active.validate = () => !input.value.trim() || URL_PATTERN.test(input.value.trim());
+    sync();
+  }
+
+  function popSource() {
+    const option = (value, label) => `<option value="${escapeHtml(value)}">${escapeHtml(label)}</option>`;
     const auto = autoSource(e);
     const own = baseSource(e);
-    const option = (value, label) => `<option value="${escapeHtml(value)}">${escapeHtml(label)}</option>`;
-    form.elements.source.innerHTML = option('auto', `automaticky (${sourcesById[auto]?.name || auto})`)
-      + (auto !== own ? option(own, `${sourcesById[own]?.name || own} (bez přesunu)`) : '')
-      + Object.keys(sourcesById).filter(officialSource).map((id) => option(id, sourcesById[id].name)).join('');
-    form.elements.source.value = 'source' in eff.changes ? eff.changes.source : 'auto';
-  }
-  // podnik jen u neoficiálních zdrojů (Nezařazené, Připravované); automaticky = podle místa / názvu při sběru
-  const placeField = form.querySelector('.admin-place');
-  if (sourcesById[e.source]?.unofficial && Object.keys(placesById).length) {
-    placeField.hidden = false;
-    const auto = basePlace(e);
-    const option = (value, label) => `<option value="${escapeHtml(value)}">${escapeHtml(label)}</option>`;
-    form.elements.place.innerHTML = option('auto', `automaticky (${auto ? placesById[auto]?.name || auto : 'žádný'})`)
-      + option('', 'žádný – zůstane „Nezařazené“')
-      + Object.values(placesById).map((p) => option(p.id, p.name)).join('');
-    form.elements.place.value = 'place' in eff.changes ? eff.changes.place : 'auto';
-  }
-  form.querySelector('.admin-original-location').textContent = baseLocation(e)
-    ? `Ze zdroje: ${baseLocation(e)}`
-    : 'Zdroj místo neuvádí (nebo jde o „domácí“ místo pořadatele, které se nezobrazuje).';
-
-  // obrázek: vlastní adresa, nebo zpět ten ze zdroje; náhled podle toho, co je v poli
-  const imageInput = form.elements.image;
-  const preview = form.querySelector('.admin-image__preview');
-  const restoreImage = form.querySelector('[data-action="image-restore"]');
-  const syncImage = () => {
-    const url = imageInput.value.trim();
-    const valid = /^https?:\/\/\S+$/i.test(url);
-    preview.hidden = !valid;
-    if (valid && preview.href !== url) {
-      preview.href = url;
-      preview.querySelector('img').src = url;
+    pop.innerHTML = `
+      ${sourceEditable ? `<label class="admin-field"><span>Zdroj (pořadatel)</span>
+        <select class="admin-select" name="source">
+          ${option('auto', `automaticky (${sourceName(auto)})`)}
+          ${auto !== own ? option(own, `${sourceName(own)} (bez přesunu)`) : ''}
+          ${Object.keys(sourcesById).filter(officialSource).map((id) => option(id, sourcesById[id].name)).join('')}
+        </select>
+        <small>Akci, kterou pořádá např. obec, ale nezveřejnila ji, lze přesunout pod její zdroj (ikona, název, filtr i kalendář jako u akcí obce). V Google kalendáři jde zadat i do popisu: „#source: obec“.</small>
+      </label>` : ''}
+      ${placeEditable ? `<label class="admin-field"><span>Podnik (místo „Nezařazené“)</span>
+        <select class="admin-select" name="place">
+          ${option('auto', `automaticky (${placeName(basePlace(e))})`)}
+          ${option('', 'žádný – zůstane „Nezařazené“')}
+          ${Object.values(placesById).map((p) => option(p.id, p.name)).join('')}
+        </select>
+        <small>Akce v podniku (Šenk, Vechtrovna, U Volejníků) se u akce ukáže s jeho názvem a ikonou. Automaticky podle místa nebo názvu akce; „žádný“ = zůstane „Nezařazené“. V Google kalendáři i „#place: senk“, „#place: zadny“.</small>
+      </label>` : ''}
+      ${popFooter('')}`;
+    for (const key of ['source', 'place']) {
+      const select = pop.querySelector(`[name="${key}"]`);
+      if (!select) continue;
+      select.value = draft[key];
+      select.addEventListener('change', () => { draft[key] = select.value; refresh(); });
     }
-    restoreImage.hidden = url === baseImage(e);
-  };
-  preview.querySelector('img').addEventListener('error', () => { preview.hidden = true; });
-  imageInput.value = eff.image;
-  imageInput.addEventListener('input', syncImage);
-  restoreImage.addEventListener('click', () => { imageInput.value = baseImage(e); syncImage(); });
-  // nahrání vlastního obrázku: zmenší se v prohlížeči, server vrátí adresu a ta se doplní do pole
-  const uploadButton = form.querySelector('[data-action="image-upload"]');
-  const fileInput = form.elements.imageFile;
-  uploadButton.addEventListener('click', () => fileInput.click());
-  fileInput.addEventListener('change', async () => {
-    const file = fileInput.files[0];
-    fileInput.value = '';
-    if (!file) return;
-    uploadButton.disabled = true;
-    uploadButton.textContent = 'Nahrávám…';
-    try {
-      const { url } = await api('/images', { method: 'POST', body: await prepareUpload(file) });
-      imageInput.value = url;
-      syncImage();
-      setMessage($('admin-message'), 'Obrázek nahraný – nezapomeňte akci uložit.', 'ok');
-    } catch (err) {
-      setMessage($('admin-message'), `Obrázek se nepodařilo nahrát: ${err.message}`, 'error');
-    } finally {
-      uploadButton.disabled = false;
-      uploadButton.textContent = 'Nahrát…';
+  }
+
+  function popCategories() {
+    pop.innerHTML = `
+      <label class="admin-check"><input type="checkbox" name="auto"> Automaticky podle pravidel</label>
+      <div class="admin-editor__tags">${categories.map((c) => `<label class="admin-editor__tag">
+        <input type="checkbox" value="${escapeHtml(c.id)}">
+        <span class="tag" style="--chip-color:${escapeHtml(c.color)}">${categoryIcon(c)}${escapeHtml(c.label)}</span>
+      </label>`).join('')}</div>
+      <p class="admin-status is-error" data-pop="error"></p>
+      ${popFooter('Bez „Automaticky“ platí jen vybrané kategorie (aspoň jedna).')}`;
+    const autoBox = pop.querySelector('[name="auto"]');
+    const boxes = [...pop.querySelectorAll('.admin-editor__tags input')];
+    const error = pop.querySelector('[data-pop="error"]');
+    const sync = () => {
+      autoBox.checked = !draft.customCategories;
+      const shown = draft.customCategories ? draft.categories : e.categories;
+      boxes.forEach((b) => { b.checked = shown.includes(b.value); b.disabled = !draft.customCategories; });
+      setMessage(error, draft.customCategories && !draft.categories.length ? 'Vyberte aspoň jednu kategorii, nebo zapněte „Automaticky“.' : '', 'error');
+    };
+    autoBox.addEventListener('change', () => {
+      draft.customCategories = !autoBox.checked;
+      if (draft.customCategories) draft.categories = [...(draft.categories.length ? draft.categories : e.categories)];
+      sync();
+      refresh();
+    });
+    boxes.forEach((b) => b.addEventListener('change', () => {
+      draft.categories = boxes.filter((x) => x.checked).map((x) => x.value);
+      sync();
+      refresh();
+    }));
+    active.validate = () => !draft.customCategories || draft.categories.length > 0;
+    sync();
+  }
+
+  function popWhen() {
+    const series = count > 1 && draft.scope === 'series';
+    pop.innerHTML = `
+      <div class="admin-field admin-when">
+        <span>Datum a čas</span>
+        <div class="admin-when__row">
+          <label>Od <input name="startDate"></label>
+          <label><input type="text" name="startTime" class="hours-form__time" placeholder="17:00" inputmode="numeric" aria-label="Čas začátku"></label>
+          <label>do <input name="endDate"></label>
+          <label><input type="text" name="endTime" class="hours-form__time" placeholder="19:00" inputmode="numeric" aria-label="Čas konce"></label>
+        </div>
+      </div>
+      ${series ? `<p class="admin-help">Datum a čas lze měnit jen pro jeden termín.
+        <button type="button" class="link-button" data-pop="event-scope">Upravit jen tento termín</button></p>` : ''}
+      <p class="admin-status is-error" data-pop="error"></p>
+      ${popFooter(`Bez času = celodenní akce. Datum konce vyplňte jen u vícedenní akce. Ze zdroje: ${escapeHtml(formatWhen(baseWhen(e)))}`)}`;
+    const els = Object.fromEntries(['startDate', 'startTime', 'endDate', 'endTime'].map((n) => [n, pop.querySelector(`[name="${n}"]`)]));
+    const startDate = DatePicker.attach(els.startDate);
+    const endDate = DatePicker.attach(els.endDate);
+    const { when } = draft;
+    if (when.allDay) {
+      startDate.setIso(when.start);
+      endDate.setIso(when.end && when.end !== when.start ? when.end : '');
+    } else {
+      const from = toPragueParts(when.start);
+      const to = toPragueParts(when.end || when.start);
+      startDate.setIso(from.date);
+      els.startTime.value = DatePicker.formatTime(from.time);
+      endDate.setIso(to.date !== from.date ? to.date : '');
+      els.endTime.value = when.end && when.end !== when.start ? DatePicker.formatTime(to.time) : '';
+    }
+    // kalendář konce se otevře na měsíci začátku
+    const syncEndDefault = () => { endDate.dataset.defaultIso = startDate.getIso() || ''; };
+    syncEndDefault();
+    const error = pop.querySelector('[data-pop="error"]');
+    const apply = () => {
+      if (series) return true;
+      try {
+        const next = readWhen(els);
+        setMessage(error, '');
+        if (WHEN_FIELDS.some((f) => !sameValue(next[f], draft.when[f]))) {
+          draft.when = next;
+          refresh();
+        }
+        return true;
+      } catch (err) {
+        setMessage(error, err.message, 'error');
+        return false;
+      }
+    };
+    for (const input of Object.values(els)) {
+      input.disabled = series;
+      input.addEventListener('change', apply);
+      input.addEventListener('blur', () => {
+        if (input === els.startTime || input === els.endTime) {
+          const t = DatePicker.parseTime(input.value);
+          if (t) input.value = DatePicker.formatTime(t);
+        }
+        if (input === startDate) syncEndDefault();
+        apply();
+      });
+    }
+    pop.querySelectorAll('.date-picker__button').forEach((b) => { b.disabled = series; });
+    pop.querySelector('[data-pop="event-scope"]')?.addEventListener('click', () => {
+      draft.scope = 'event';
+      syncSettings();
+      popWhen();
+      placePop(anchorFor('when'));
+    });
+    active.validate = apply;
+  }
+
+  // ---- ovládání ----
+
+  cardBox.addEventListener('click', (ev) => {
+    const target = ev.target.closest('[data-edit]');
+    if (!target || active?.el?.contains(ev.target)) return;
+    ev.preventDefault(); // i odkazy v poznámce a podrobnostech: klik upravuje
+    openField(target.dataset.edit);
+  });
+  cardBox.addEventListener('keydown', (ev) => {
+    const target = ev.target.closest('[data-edit]');
+    if (!target || target !== ev.target || target.tagName === 'BUTTON') return;
+    if (ev.key === 'Enter' || ev.key === ' ') {
+      ev.preventDefault();
+      openField(target.dataset.edit);
     }
   });
-  syncImage();
-  const originalImage = form.querySelector('.admin-original-image');
-  if (baseImage(e)) {
-    originalImage.innerHTML = `Ze zdroje: <a href="${escapeHtml(baseImage(e))}" target="_blank" rel="noopener">${escapeHtml(baseImage(e))}</a>`;
-  } else {
-    originalImage.textContent = 'Zdroj obrázek nemá. Ve vlastním Google kalendáři ho lze zadat i do popisu akce jako „#img: https://…“.';
-  }
-
-  // odkaz na akci: vlastní adresa, nebo zpět ten ze zdroje
-  const urlInput = form.elements.url;
-  const restoreUrl = form.querySelector('[data-action="url-restore"]');
-  const syncUrl = () => { restoreUrl.hidden = urlInput.value.trim() === baseUrl(e); };
-  urlInput.value = eff.url;
-  urlInput.addEventListener('input', syncUrl);
-  restoreUrl.addEventListener('click', () => { urlInput.value = baseUrl(e); syncUrl(); });
-  syncUrl();
-  const originalUrl = form.querySelector('.admin-original-url');
-  if (baseUrl(e)) {
-    originalUrl.innerHTML = `Ze zdroje: <a href="${escapeHtml(baseUrl(e))}" target="_blank" rel="noopener">${escapeHtml(baseUrl(e))}</a>`;
-  } else {
-    originalUrl.textContent = 'Zdroj odkaz nemá. Ve vlastním Google kalendáři ho lze zadat i do popisu akce jako samostatný řádek „#link: https://…“.';
-  }
-
-  const catBox = form.querySelector('.admin-categories');
-  catBox.innerHTML = categories.map((c) => `<label class="admin-check"><input type="checkbox" name="cat" value="${escapeHtml(c.id)}"${eff.categories.includes(c.id) ? ' checked' : ''}> ${escapeHtml(c.label)}</label>`).join('');
-  form.elements.customCategories.checked = Boolean(eff.changes.categories);
-  const syncCats = () => {
-    const on = form.elements.customCategories.checked;
-    catBox.setAttribute('aria-disabled', String(!on));
-    catBox.querySelectorAll('input').forEach((i) => { i.disabled = !on; });
-  };
-  form.elements.customCategories.addEventListener('change', syncCats);
-  syncCats();
-
-  form.elements.hidden.checked = eff.hidden;
-  form.elements.upcomingHidden.checked = eff.upcomingHidden;
-  if (baseUpcomingHidden(e)) form.querySelector('.admin-original-upcoming').textContent = 'Ze zdroje: vyřazeno (#bezuvodu v popisu).';
-  form.elements.display.value = displayOf(eff.long);
-  form.querySelector('.admin-original-display').textContent = baseLong(e) === true
-    ? 'Ze zdroje: tenká čára (#long v popisu).'
-    : 'Tenká čára = dlouhodobá akce (výstava, uzavírka…): v měsíci čára u čísel dnů, v seznamu zvlášť.';
-  form.elements.note.value = eff.note;
-
-  // datum a čas (prázdný čas = celodenní akce)
-  const { when } = eff;
-  // datum d. m. rrrr s kalendářem od pondělí, čas jako text ve 24h formátu (nativní pole se řídí jazykem prohlížeče)
-  const startDate = DatePicker.attach(form.elements.startDate);
-  const endDate = DatePicker.attach(form.elements.endDate);
-  if (when.allDay) {
-    startDate.setIso(when.start);
-    endDate.setIso(when.end && when.end !== when.start ? when.end : '');
-  } else {
-    const from = toPragueParts(when.start);
-    const to = toPragueParts(when.end || when.start);
-    startDate.setIso(from.date);
-    form.elements.startTime.value = DatePicker.formatTime(from.time);
-    endDate.setIso(to.date !== from.date ? to.date : '');
-    form.elements.endTime.value = when.end && when.end !== when.start ? DatePicker.formatTime(to.time) : '';
-  }
-  // kalendář konce se otevře na měsíci začátku
-  const syncEndDefault = () => { endDate.dataset.defaultIso = startDate.getIso() || ''; };
-  startDate.addEventListener('change', syncEndDefault);
-  startDate.addEventListener('blur', syncEndDefault);
-  syncEndDefault();
-  for (const input of [form.elements.startTime, form.elements.endTime]) {
-    input.addEventListener('blur', () => { const t = DatePicker.parseTime(input.value); if (t) input.value = DatePicker.formatTime(t); });
-  }
-  form.querySelector('.admin-original-when').textContent = `Ze zdroje: ${formatWhen(baseWhen(e))}`;
-
-  const whenInputs = form.querySelectorAll('.admin-when input, .admin-when button');
-  const syncScope = () => {
-    const series = count > 1 && form.elements.scope.value === 'series';
-    whenInputs.forEach((i) => { i.disabled = series; });
-    form.querySelector('.admin-when-series').hidden = !series;
-  };
-
-  if (count > 1) {
-    form.querySelector('.admin-scope').hidden = false;
-    form.querySelector('.admin-scope-series').textContent = `všechny termíny „${baseTitle(e)}“ (${count}, i budoucí)`;
-    form.elements.scope.value = ownChanges ? 'event' : 'series';
-    form.querySelectorAll('input[name="scope"]').forEach((r) => r.addEventListener('change', syncScope));
-  }
-  syncScope();
-
-  form.addEventListener('submit', async (ev) => {
+  pop.addEventListener('click', (ev) => {
+    if (ev.target.closest('[data-pop="done"]')) closeField();
+  });
+  // Esc: bublina zpět do stavu před otevřením (otevřený kalendář data zavře jen ten)
+  pop.addEventListener('keydown', (ev) => {
+    if (ev.key !== 'Escape' || pop.querySelector('.date-picker__popup:not([hidden])')) return;
     ev.preventDefault();
+    cancelField();
+  }, true);
+  // klik mimo otevřenou část ji zavře (klik na jinou část karty otevře tu)
+  const onPointerDown = (ev) => {
+    if (!root.isConnected) {
+      document.removeEventListener('pointerdown', onPointerDown, true);
+      return;
+    }
+    if (!active) return;
+    const t = ev.target;
+    if (pop.contains(t) || active.el?.contains(t) || (cardBox.contains(t) && t.closest('[data-edit]'))) return;
+    closeField();
+  };
+  document.addEventListener('pointerdown', onPointerDown, true);
+
+  // nastavení pod kartou
+  const syncSettings = () => {
+    settings.querySelectorAll('input[name="scope"]').forEach((r) => { r.checked = r.value === draft.scope; });
+  };
+  settings.querySelectorAll('input[name="scope"]').forEach((r) => r.addEventListener('change', () => {
+    draft.scope = r.value;
+    if (active?.name === 'when') { popWhen(); placePop(anchorFor('when')); }
+  }));
+  const display = settings.querySelector('[name="display"]');
+  display.value = draft.display;
+  display.addEventListener('change', () => { draft.display = display.value; });
+  for (const name of ['upcomingHidden', 'hidden']) {
+    const box = settings.querySelector(`[name="${name}"]`);
+    box.checked = draft[name];
+    box.addEventListener('change', () => {
+      draft[name] = box.checked;
+      if (name === 'hidden') cardBox.classList.toggle('is-hidden', draft.hidden);
+    });
+  }
+  syncSettings();
+
+  // ---- uložení ----
+
+  root.querySelector('[data-action="save"]').addEventListener('click', async () => {
+    if (!closeField()) return;
+    const fail = (text) => setMessage($('admin-message'), text, 'error');
     const changes = {};
-    const title = form.elements.title.value.trim();
+    const title = draft.title.trim();
     if (title && title !== baseTitle(e)) changes.title = title;
-    const location = form.elements.location.value.trim();
+    const location = draft.location.trim();
     if (location !== baseLocation(e)) changes.location = location;
-    const details = form.elements.description.value.trim();
+    const details = draft.description.trim();
     if (details !== baseDescription(e)) changes.description = details;
-    const image = form.elements.image.value.trim();
-    if (image && !/^https?:\/\/\S+$/i.test(image)) {
-      setMessage($('admin-message'), 'Adresa obrázku musí začínat https:// (nebo pole nechte prázdné = bez obrázku).', 'error');
-      return;
-    }
+    const image = draft.image.trim();
+    if (image && !URL_PATTERN.test(image)) return fail('Adresa obrázku musí začínat https:// (nebo pole nechte prázdné = bez obrázku).');
     if (image !== baseImage(e)) changes.image = image;
-    const url = form.elements.url.value.trim();
-    if (url && !/^https?:\/\/\S+$/i.test(url)) {
-      setMessage($('admin-message'), 'Odkaz musí začínat https:// (nebo pole nechte prázdné = bez odkazu).', 'error');
-      return;
-    }
+    const url = draft.url.trim();
+    if (url && !URL_PATTERN.test(url)) return fail('Odkaz musí začínat https:// (nebo pole nechte prázdné = bez odkazu).');
     if (url !== baseUrl(e)) changes.url = url;
     // podnik: „automaticky“ = bez úpravy; jinak id podniku nebo '' (žádný)
-    if (sourcesById[e.source]?.unofficial && form.elements.place.value !== 'auto') changes.place = form.elements.place.value;
+    if (placeEditable && draft.place !== 'auto') changes.place = draft.place;
     // zdroj: „automaticky“ = bez úpravy (platí #source: z popisu), jinak id zdroje
-    if (sourcesById[baseSource(e)]?.unofficial && form.elements.source.value !== 'auto') changes.source = form.elements.source.value;
-    if (form.elements.customCategories.checked) {
-      const picked = [...form.querySelectorAll('input[name="cat"]:checked')].map((i) => i.value);
-      if (!picked.length) {
-        setMessage($('admin-message'), 'Vyberte aspoň jednu kategorii, nebo vypněte „Vlastní kategorie“.', 'error');
-        return;
-      }
-      changes.categories = picked;
+    if (sourceEditable && draft.source !== 'auto') changes.source = draft.source;
+    if (draft.customCategories) {
+      if (!draft.categories.length) return fail('Vyberte aspoň jednu kategorii, nebo u kategorií zapněte „Automaticky“.');
+      changes.categories = [...draft.categories];
     }
-    if (form.elements.hidden.checked) changes.hidden = true;
-    if (form.elements.upcomingHidden.checked !== baseUpcomingHidden(e)) changes.upcomingHidden = form.elements.upcomingHidden.checked;
-    const long = DISPLAY_VALUES[form.elements.display.value];
+    if (draft.hidden) changes.hidden = true;
+    if (draft.upcomingHidden !== baseUpcomingHidden(e)) changes.upcomingHidden = draft.upcomingHidden;
+    const long = DISPLAY_VALUES[draft.display];
     if (long !== baseLong(e)) changes.long = long ?? null;
-    const note = form.elements.note.value.trim();
+    const note = draft.note.trim();
     if (note !== baseNote(e)) changes.note = note;
 
-    const scope = count > 1 ? form.elements.scope.value : 'event';
-
+    const scope = count > 1 ? draft.scope : 'event';
     // datum a čas — jen u jednoho termínu
     if (scope === 'event') {
-      let newWhen;
-      try {
-        newWhen = readWhen(form);
-      } catch (err) {
-        setMessage($('admin-message'), err.message, 'error');
-        return;
-      }
       const base = baseWhen(e);
-      if (WHEN_FIELDS.some((f) => newWhen[f] !== base[f])) Object.assign(changes, newWhen);
+      if (WHEN_FIELDS.some((f) => !sameValue(draft.when[f], base[f]))) Object.assign(changes, draft.when);
     }
 
     const next = { series: { ...overrides.series }, events: { ...overrides.events } };
@@ -677,36 +1046,37 @@ function mountEditForm(slot, e) {
     } else {
       next.events[e.id] = changes;
     }
-    await commit(next, e, `Admin: ${changes.title || baseTitle(e)}`, scope);
+    return commit(next, e, `Admin: ${changes.title || baseTitle(e)}`, scope);
   });
 
-  form.querySelector('[data-action="cancel"]').addEventListener('click', () => {
+  root.querySelector('[data-action="cancel"]').addEventListener('click', () => {
     editingId = null;
     renderList();
   });
 
-  form.querySelector('[data-action="reset"]').addEventListener('click', async () => {
+  root.querySelector('[data-action="reset"]').addEventListener('click', async () => {
     const next = { series: { ...overrides.series }, events: { ...overrides.events } };
     delete next.series[seriesKey(e)];
     delete next.events[e.id];
     await commit(next, e, `Admin: vrácení úprav „${baseTitle(e)}“`, 'series');
   });
 
-  slot.replaceWith(form);
-  form.elements.title.focus();
+  slot.replaceWith(root);
+  renderCard();
+  root.scrollIntoView({ block: 'nearest' });
 }
 
-/** Datum a čas z formuláře → { start, end, allDay } ve formátu events.json */
-function readWhen(form) {
-  const startDate = form.elements.startDate.getIso();
-  const startTime = DatePicker.parseTime(form.elements.startTime.value) || '';
-  const endDate = form.elements.endDate.getIso() || startDate;
-  const endTime = DatePicker.parseTime(form.elements.endTime.value) || '';
+/** Datum a čas z polí (startDate, startTime, endDate, endTime) → { start, end, allDay } ve formátu events.json */
+function readWhen(els) {
+  const startDate = els.startDate.getIso();
+  const startTime = DatePicker.parseTime(els.startTime.value) || '';
+  const endDate = els.endDate.getIso() || startDate;
+  const endTime = DatePicker.parseTime(els.endTime.value) || '';
   if (startDate === null) throw new Error('Neplatné datum začátku – zadejte ho jako d. m. rrrr (např. 17. 11. 2026).');
-  if (form.elements.endDate.getIso() === null) throw new Error('Neplatné datum konce – zadejte ho jako d. m. rrrr (např. 17. 11. 2026).');
+  if (els.endDate.getIso() === null) throw new Error('Neplatné datum konce – zadejte ho jako d. m. rrrr (např. 17. 11. 2026).');
   if (!startDate) throw new Error('Vyplňte datum začátku.');
   for (const [name, label] of [['startTime', 'začátku'], ['endTime', 'konce']]) {
-    if (form.elements[name].value.trim() && !DatePicker.parseTime(form.elements[name].value)) {
+    if (els[name].value.trim() && !DatePicker.parseTime(els[name].value)) {
       throw new Error(`Neplatný čas ${label} – zadejte ho jako 17:00 (24hodinový formát).`);
     }
   }
@@ -955,6 +1325,7 @@ async function reloadEvents({ render = true } = {}) {
   sourcesById = Object.fromEntries(data.sources.map((s) => [s.id, s]));
   placesById = Object.fromEntries((data.places || []).map((p) => [p.id, p]));
   categories = data.categories;
+  categoriesById = Object.fromEntries(categories.map((c) => [c.id, c]));
   $('last-update').textContent = new Date(data.generatedAt).toLocaleString('cs-CZ', {
     timeZone: TIME_ZONE, day: 'numeric', month: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit',
   });

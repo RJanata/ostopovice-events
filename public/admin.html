@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="css/admin.css?v=dev">
   <script src="js/theme.js?v=dev"></script>
   <script src="js/date-picker.js?v=dev" defer></script>
+  <script src="js/event-card.js?v=dev" defer></script>
   <script src="js/admin.js?v=dev" defer></script>
 </head>
 <body>
@@ -78,100 +79,5 @@
     </section>
   </main>
 
-  <template id="edit-form">
-    <form class="admin-edit">
-      <label class="admin-field">
-        <span>Název</span>
-        <input type="text" name="title">
-        <small class="admin-original"></small>
-      </label>
-      <fieldset class="admin-field admin-when">
-        <legend>Datum a čas</legend>
-        <div class="admin-when__row">
-          <label>Od <input type="date" name="startDate"></label>
-          <label><input type="text" name="startTime" class="hours-form__time" placeholder="17:00" inputmode="numeric" aria-label="Čas začátku"></label>
-          <label>do <input type="date" name="endDate"></label>
-          <label><input type="text" name="endTime" class="hours-form__time" placeholder="19:00" inputmode="numeric" aria-label="Čas konce"></label>
-        </div>
-        <small>Bez času = celodenní akce. Datum konce vyplňte jen u vícedenní akce. <span class="admin-original-when"></span></small>
-        <small class="admin-when-series" hidden>Datum a čas lze měnit jen pro jeden termín – přepněte níže na „jen tento termín“.</small>
-      </fieldset>
-      <fieldset class="admin-field">
-        <legend>Odkaz na akci (adresa)</legend>
-        <div class="admin-image">
-          <input type="text" name="url" inputmode="url" placeholder="https://… (prázdné = bez odkazu)">
-          <button type="button" class="button button--small button--ghost" data-action="url-restore">Vrátit ze zdroje</button>
-        </div>
-        <small>Na webu se z něj stane odkaz v názvu akce (např. stránka akce, Facebook, vstupenky). <span class="admin-original-url"></span></small>
-      </fieldset>
-      <fieldset class="admin-field">
-        <legend>Obrázek / plakát (adresa)</legend>
-        <div class="admin-image">
-          <input type="text" name="image" inputmode="url" placeholder="https://… (prázdné = bez obrázku)">
-          <button type="button" class="button button--small" data-action="image-upload">Nahrát…</button>
-          <input type="file" name="imageFile" accept="image/jpeg,image/png,image/webp,image/heic,image/*" hidden>
-          <button type="button" class="button button--small button--ghost" data-action="image-restore">Vrátit ze zdroje</button>
-          <a class="admin-image__preview" target="_blank" rel="noopener" title="Otevřít obrázek" hidden><img alt="" referrerpolicy="no-referrer"></a>
-        </div>
-        <small>Nahraný obrázek se zmenší (nejvýš 2000 px) a uloží na server správy; adresa se doplní sama.</small>
-        <small class="admin-original-image"></small>
-      </fieldset>
-      <label class="admin-field admin-source-field" hidden>
-        <span>Zdroj (pořadatel)</span>
-        <select class="admin-select" name="source"></select>
-        <small>Akci, kterou pořádá např. obec, ale nezveřejnila ji, lze přesunout pod její zdroj (ikona, název, filtr i kalendář jako u akcí obce). V Google kalendáři jde zadat i do popisu: „#source: obec“.</small>
-      </label>
-      <label class="admin-field admin-place" hidden>
-        <span>Podnik (místo „Nezařazené“)</span>
-        <select class="admin-select" name="place"></select>
-        <small>Akce v podniku (Šenk, Vechtrovna, U Volejníků) se u akce ukáže s jeho názvem a ikonou. Automaticky podle místa nebo názvu akce; „žádný“ = zůstane „Nezařazené“ (např. akci jen pořádá někdo jiný). V Google kalendáři jde zadat i do popisu: „#place: senk“, „#place: zadny“.</small>
-      </label>
-      <label class="admin-field">
-        <span>Místo / adresa</span>
-        <input type="text" name="location">
-        <small class="admin-original-location"></small>
-      </label>
-      <fieldset class="admin-field">
-        <legend><label class="admin-check"><input type="checkbox" name="customCategories"> Vlastní kategorie</label></legend>
-        <div class="admin-categories"></div>
-        <small>Bez zaškrtnutí se kategorie určují automaticky podle pravidel.</small>
-      </fieldset>
-      <label class="admin-field">
-        <span>Poznámka</span>
-        <textarea name="note" rows="2" placeholder="např. Změna místa – koná se v sokolovně"></textarea>
-        <small>Jen důležité věci (změna místa, času…). Zobrazí se na webu vždy u akce, pod zdrojem, typem a adresou. V Google kalendáři jde zadat i do popisu: „#note: Koná se v sokolovně“ (do konce řádku).</small>
-      </label>
-      <div class="admin-field">
-        <label for="admin-description"><span>Podrobnosti</span></label>
-        <textarea id="admin-description" name="description" rows="5" placeholder="Popis akce – program, vstupné, pro koho je…"></textarea>
-        <small>Zobrazí se na webu po rozkliknutí „Podrobnosti“. Předvyplněno textem ze zdroje; prázdné = bez podrobností. Odkaz: [text](https://…).
-          <button type="button" class="link-button" data-action="restore-description" hidden>Vrátit text ze zdroje</button></small>
-      </div>
-      <label class="admin-field">
-        <span>Zobrazení akce</span>
-        <select class="admin-select" name="display">
-          <option value="auto">Automaticky (od 8 dní tenká čára)</option>
-          <option value="long">Tenká čára – dlouhodobá akce</option>
-          <option value="bar">Normálně (pruh v kalendáři)</option>
-        </select>
-        <small class="admin-original-display"></small>
-      </label>
-      <div class="admin-field">
-        <label class="admin-check"><input type="checkbox" name="upcomingHidden"> Nezobrazovat v nejbližších akcích na úvodu webu obce (v kalendáři zůstane)</label>
-        <small>V Google kalendáři jde zadat i do popisu: „#bezuvodu“. <span class="admin-original-upcoming"></span></small>
-      </div>
-      <label class="admin-check"><input type="checkbox" name="hidden"> Skrýt akci (na webu ani v kalendářích se nezobrazí)</label>
-      <fieldset class="admin-field admin-scope" hidden>
-        <legend>Platí pro</legend>
-        <label class="admin-check"><input type="radio" name="scope" value="series"> <span class="admin-scope-series"></span></label>
-        <label class="admin-check"><input type="radio" name="scope" value="event"> jen tento termín</label>
-      </fieldset>
-      <div class="admin-actions">
-        <button type="submit" class="button">Uložit</button>
-        <button type="button" class="button button--ghost" data-action="cancel">Zrušit</button>
-        <button type="button" class="link-button admin-reset" data-action="reset">Vrátit původní stav</button>
-      </div>
-    </form>
-  </template>
 </body>
 </html>

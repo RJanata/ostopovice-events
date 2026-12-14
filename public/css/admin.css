@@ -149,3 +149,65 @@
 .hours-preview__table td.is-changed .hours-preview__after { color: var(--exception); }
 /* výjimka, která už ten den platí: vidět v náhledu (fialově, ať se odliší od zadávané) */
 .hours-preview__before.is-exception { color: var(--holiday); font-weight: 600; }
+
+/* ---------- editor akce ve tvaru karty (js/admin.js → mountEditor) ---------- */
+.admin-editor { position: relative; }
+.admin-editor__help { margin: 0; }
+.admin-editor__card .event { margin: 0; }
+.admin-editor__card.is-hidden .event { opacity: 0.45; }
+.admin-editor__card.is-hidden::before {
+  content: "Skrytá akce – na webu ani v kalendářích se nezobrazí"; display: block; margin-bottom: 4px;
+  font-size: 0.8rem; font-weight: 600; color: #b3261e;
+}
+/* upravitelné části karty: čárkovaný rámeček po najetí myší (na dotykovém displeji pořád) */
+.event--edit [data-edit] {
+  cursor: pointer; border-radius: 3px; outline: 1px dashed transparent; outline-offset: 2px;
+  transition: outline-color 0.1s, background-color 0.1s;
+}
+.event--edit [data-edit]:hover, .event--edit [data-edit]:focus-visible {
+  outline-color: var(--accent); background-color: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+@media (hover: none) {
+  .event--edit [data-edit] { outline-color: color-mix(in srgb, var(--accent) 40%, transparent); }
+}
+.event--edit [data-edit].is-active { outline: none; background: none; cursor: auto; }
+.event--edit .is-edited { color: var(--edited); }
+.event--edit .event__tags.is-edited .tag,
+.event--edit .event__image.is-edited { box-shadow: 0 0 0 2px var(--edited); }
+.event__edit-link { margin-left: 2px; padding: 0 2px; border: 0; background: none; color: inherit; cursor: pointer; }
+.event__edit-link.is-edited .link-icon { color: var(--edited); }
+.event__edit-empty { font-weight: 400; font-style: italic; color: var(--muted); }
+.event__edit-add { display: flex; flex-wrap: wrap; gap: 4px 8px; margin-top: 8px; }
+.event--edit .event__edit-add button {
+  padding: 1px 8px; border: 1px dashed var(--border); border-radius: 4px; background: none;
+  font: inherit; font-size: 0.8rem; color: var(--muted); outline: 0;
+}
+.event--edit .event__edit-add button:hover, .event--edit .event__edit-add button:focus-visible { color: var(--accent); border-color: var(--accent); }
+.event--edit .event__edit-add button.is-edited { color: var(--edited); border-color: var(--edited); }
+.event__image.is-broken { box-shadow: 0 0 0 2px #b3261e; }
+/* pole přímo v kartě (název, místo, poznámka, podrobnosti) */
+.admin-editor__inline {
+  box-sizing: border-box; width: 100%; padding: 2px 6px; border: 1px solid var(--accent); border-radius: 4px;
+  background: var(--surface); color: inherit; font: inherit;
+}
+textarea.admin-editor__inline { display: block; resize: vertical; }
+.event__title [data-edit="title"].is-active { display: block; }
+.event__location.is-active { display: flex; flex: 1 1 100%; align-items: center; gap: 4px; }
+/* bublina pod částí karty (čas, odkaz, obrázek, zdroj, kategorie) */
+.admin-editor__pop {
+  position: absolute; z-index: 20; display: grid; gap: 8px; box-sizing: border-box; width: min(460px, 100%);
+  padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface);
+  box-shadow: 0 6px 24px rgb(0 0 0 / 0.18); font-size: 0.9rem;
+}
+.admin-editor__pop[hidden] { display: none; }
+.admin-editor__pop .admin-status, .admin-editor__pop .admin-help { margin: 0; }
+.admin-editor__pop-help { color: var(--muted); font-size: 0.82rem; }
+.admin-editor__pop-help a { color: inherit; overflow-wrap: anywhere; }
+.admin-editor__pop-actions { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: flex-end; }
+.admin-editor__tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.admin-editor__tag { position: relative; display: inline-flex; cursor: pointer; }
+.admin-editor__tag input { position: absolute; opacity: 0; pointer-events: none; }
+.admin-editor__tag input:not(:checked) + .tag { opacity: 0.35; filter: grayscale(1); }
+.admin-editor__tag input:disabled + .tag { cursor: default; }
+.admin-editor__tag input:focus-visible + .tag { outline: 2px solid var(--accent); outline-offset: 1px; }
+.admin-editor__settings { display: grid; gap: 10px; padding-top: 10px; border-top: 1px solid var(--border); }
