@@ -8,16 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:nezarazene-1yes2rf@ostopovice-events
-DTSTAMP:20261012T101029Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-SUMMARY:Svoz komunálního odpadu
-DESCRIPTION:Zdroj: Nezařazené
-URL:https://www.ostopovice.cz/odpadove-hospodarstvi
-CATEGORIES:Obec
-END:VEVENT
-BEGIN:VEVENT
 UID:obec-9vrr4f@ostopovice-events
 DTSTAMP:20261012T204902Z
 DTSTART;VALUE=DATE:20261019
@@ -240,6 +230,16 @@ DTEND;VALUE=DATE:20261224
 SUMMARY:Svoz komunálního odpadu
 DESCRIPTION:Zdroj: Nezařazené
 URL:https://www.ostopovice.cz/odpadove-hospodarstvi
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
+UID:obec-9a1jy1@ostopovice-events
+DTSTAMP:20261214T205620Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270115
+SUMMARY:Tříkrálová sbírka v roce 2027
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/trikralova-sbirka-v-roce-2027
 CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT

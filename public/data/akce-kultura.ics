@@ -8,22 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:knihovna-t70nxm@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20261014T170000Z
-DTEND:20261014T180000Z
-SUMMARY:Kniha dělá scény #2: Katka už nebude divná
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Autentický příběh o dospívání\, hledání vlastní ident
- ity a cestě k sebepřijetí. Divadelní adaptaci románu Petry Soukupové
-  pro scénické čtení režíruje Jiří Honzírek\, umělecký šéf Div
- adla Feste. Hrají Sabina Šlachtová a Ivana Milbachová.\n\nZdroj: Kniho
- vna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
- niha-dela-sceny-2-katka-uz-nebude-divna
-CATEGORIES:Kultura/Umění
-END:VEVENT
-BEGIN:VEVENT
 UID:nezarazene-jcyx06@ostopovice-events
 DTSTAMP:20261016T074107Z
 DTSTART:20261018T140000Z

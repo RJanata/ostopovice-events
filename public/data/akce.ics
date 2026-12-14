@@ -8,56 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:nezarazene-1yes2rf@ostopovice-events
-DTSTAMP:20261012T101029Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-SUMMARY:Svoz komunálního odpadu
-DESCRIPTION:Zdroj: Nezařazené
-URL:https://www.ostopovice.cz/odpadove-hospodarstvi
-CATEGORIES:Obec
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-1bkdh1i@ostopovice-events
-DTSTAMP:20261010T200456Z
-DTSTART:20261014T160000Z
-DTEND:20261014T170000Z
-SUMMARY:Mše svatá
-LOCATION:Kaple Ostopovice
-DESCRIPTION:Sv. Kalista I.\, papeže · a mučedníka\nÚmysl: za Boženu D
- ohnalovu\, zemřelou rodinu · a duše v očistci\n\nZdroj: Nezařazené
-URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
-CATEGORIES:Církev
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-1mncwcw@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20261014T163000Z
-DTEND:20261014T173000Z
-SUMMARY:Cvičení ženy
-LOCATION:Sokolovna
-DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
- roj: Nezařazené
-URL:https://www.ostopovice.cz/spolky-a-kluby
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-t70nxm@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20261014T170000Z
-DTEND:20261014T180000Z
-SUMMARY:Kniha dělá scény #2: Katka už nebude divná
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Autentický příběh o dospívání\, hledání vlastní ident
- ity a cestě k sebepřijetí. Divadelní adaptaci románu Petry Soukupové
-  pro scénické čtení režíruje Jiří Honzírek\, umělecký šéf Div
- adla Feste. Hrají Sabina Šlachtová a Ivana Milbachová.\n\nZdroj: Kniho
- vna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
- niha-dela-sceny-2-katka-uz-nebude-divna
-CATEGORIES:Kultura/Umění
-END:VEVENT
-BEGIN:VEVENT
 UID:knihovna-r4oeo8@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20261015T130000Z
@@ -1859,6 +1809,16 @@ DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
  roj: Nezařazené
 URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:obec-9a1jy1@ostopovice-events
+DTSTAMP:20261214T205620Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270115
+SUMMARY:Tříkrálová sbírka v roce 2027
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/trikralova-sbirka-v-roce-2027
+CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT
 UID:obec-1lr80v5@ostopovice-events
