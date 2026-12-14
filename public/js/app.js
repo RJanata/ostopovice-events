@@ -9,7 +9,6 @@ const SHOW_ALL_BELOW = 30; // když za seznamem zbývá míň akcí, „Zobrazit
 const RECENT_DAYS = 7; // „Nedávno přidané“ = akce přidané za posledních N dní…
 const RECENT_SINCE = Date.parse('2026-10-08T12:00:00+02:00'); // …ale ne dřív (do té doby se plnily zdroje)
 const MONTH_PILLS = 4; // počet řádků s akcemi v buňce měsíce (při víc akcích 3 + „+ N další“)
-const MULTI_DAY_LIST_LIMIT = 7; // delší akce se v seznamu neopakují u každého dne
 const LONG_EVENT_DAYS = 8; // od této délky je akce „dlouhodobá“ (výstavy): v měsíci tenká čára, ve výpisu zvlášť
 
 const state = {
@@ -463,9 +462,9 @@ function eventCard(e, day, { withDate = false, calendarLink = false } = {}) {
     .map((c) => `<span class="tag" style="--chip-color:${escapeHtml(c.color)}">${categoryIcon(c)}${escapeHtml(c.label)}</span>`)
     .join('');
   // calendarLink: bez webu u zdroje vede název do kalendáře, jinak (i na úvodu obce) na web pořadatele;
-  // na úvodu obce bez ikony odkazu (odkazy jsou tam podtržené)
+  // ve vložených verzích (kalendář i úvod obce) bez ikony odkazu
   const title = e.url
-    ? `<a href="${escapeHtml(e.url)}" target="_blank" rel="noopener">${escapeHtml(e.title)}${calendarLink ? '' : `\u2060${ICON_LINK}`}</a>`
+    ? `<a href="${escapeHtml(e.url)}" target="_blank" rel="noopener">${escapeHtml(e.title)}${calendarLink || isEmbed ? '' : `\u2060${ICON_LINK}`}</a>`
     : calendarLink
       ? `<a href="./#d=${escapeHtml(day)}" title="Zobrazit v kalendáři akcí">${escapeHtml(e.title)}</a>`
       : escapeHtml(e.title);
@@ -529,7 +528,7 @@ function dropThumb(img) {
   img.parentElement.remove();
 }
 
-// size: zmenšenina náhledu (Wix); ve vložené verzi je náhled 150 px široký a vysoký jako řádek → větší
+// size: zmenšenina náhledu (Wix); ve vložené verzi je náhled 200 px široký a vysoký jako řádek → větší
 function imageThumb(e, size = 200) {
   if (!e.image) return '';
   return `<button type="button" class="event__image" data-image="${escapeHtml(imageUrl(e.image, 1600))}" data-image-title="${escapeHtml(e.title)}" title="Zobrazit obrázek" aria-label="Zobrazit obrázek k akci">`
@@ -669,14 +668,9 @@ function groupByDay(events, from, to, holidays, { holidayDays = true } = {}) {
       if (e._first > from) addTo(e._first, e);
       continue;
     }
+    // vícedenní akce jen jednou: u prvního dne, probíhající u prvního zobrazeného (dnešek)
     const days = eventDays(e).filter((d) => d >= from && d <= to);
-    if (days.length <= MULTI_DAY_LIST_LIMIT) {
-      // vícedenní akce (např. volby v pátek a sobotu) se ukáže u každého dne
-      days.forEach((d) => addTo(d, e));
-    } else {
-      // dlouhé akce (výstavy apod.) jen u prvního zobrazeného dne
-      addTo(days[0], e);
-    }
+    if (days.length) addTo(days[0], e);
   }
 
   if (holidayDays) {
