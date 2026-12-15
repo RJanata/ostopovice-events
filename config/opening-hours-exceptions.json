@@ -201,6 +201,21 @@
       "editedAt": "2026-12-15T10:28:42.554Z"
     },
     {
+      "id": "xmxok6v2u10s",
+      "places": [
+        "posta"
+      ],
+      "from": "2026-12-30",
+      "to": "2026-12-30",
+      "hours": [
+        "08:00-11:00",
+        "14:00-16:00"
+      ],
+      "note": "",
+      "editedBy": "Radek",
+      "editedAt": "2026-12-15T10:28:48.292Z"
+    },
+    {
       "id": "xmxexoav1ndi",
       "places": [
         "posta"
