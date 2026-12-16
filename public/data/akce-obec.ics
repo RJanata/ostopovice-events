@@ -213,27 +213,6 @@ URL:https://www.ostopovice.cz/kalendar-akci/betlemske-svetlo-v-ostopovicich
 CATEGORIES:Pro děti,Obec
 END:VEVENT
 BEGIN:VEVENT
-UID:obec-zi75h0@ostopovice-events
-DTSTAMP:20261216T002437Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20270107
-SUMMARY:Změna provozní doby obecního úřadu
-DESCRIPTION:Zdroj: Obec
-URL:https://www.ostopovice.cz/kalendar-akci/zmena-provozni-doby-obecniho-ur
- adu
-CATEGORIES:Obec
-END:VEVENT
-BEGIN:VEVENT
-UID:obec-1x2x11k@ostopovice-events
-DTSTAMP:20261216T002437Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Vánoční otevírací doba pošty
-DESCRIPTION:Zdroj: Obec
-URL:https://www.ostopovice.cz/kalendar-akci/vanocni-oteviraci-doba-posty
-CATEGORIES:Obec
-END:VEVENT
-BEGIN:VEVENT
 UID:nezarazene-1pqulka@ostopovice-events
 DTSTAMP:20261012T101029Z
 DTSTART;VALUE=DATE:20261222
