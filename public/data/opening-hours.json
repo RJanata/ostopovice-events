@@ -21,12 +21,6 @@
  ],
  "important": [
   {
-   "day": "2026-12-08",
-   "time": "",
-   "title": "Svoz pytlového odpadu",
-   "icon": "moneybag"
-  },
-  {
    "day": "2026-12-09",
    "time": "",
    "title": "Svoz komunálního odpadu",
@@ -162,11 +156,6 @@
     },
     {
      "day": "2027-01-06",
-     "time": "8:30",
-     "title": "Lit jóga"
-    },
-    {
-     "day": "2027-01-06",
      "time": "18:00",
      "title": "Výborová schůze"
     },
@@ -177,7 +166,7 @@
     },
     {
      "day": "2027-01-13",
-     "time": "8:30",
+     "time": "8:45",
      "title": "Lit jóga"
     },
     {
@@ -187,7 +176,7 @@
     },
     {
      "day": "2027-01-20",
-     "time": "8:30",
+     "time": "8:45",
      "title": "Lit jóga"
     },
     {
@@ -197,7 +186,12 @@
     },
     {
      "day": "2027-01-27",
-     "time": "8:30",
+     "time": "8:45",
+     "title": "Lit jóga"
+    },
+    {
+     "day": "2027-02-03",
+     "time": "8:45",
      "title": "Lit jóga"
     },
     {
@@ -206,9 +200,39 @@
      "title": "Výborová schůze"
     },
     {
+     "day": "2027-02-10",
+     "time": "8:45",
+     "title": "Lit jóga"
+    },
+    {
+     "day": "2027-02-17",
+     "time": "8:45",
+     "title": "Lit jóga"
+    },
+    {
+     "day": "2027-02-24",
+     "time": "8:45",
+     "title": "Lit jóga"
+    },
+    {
+     "day": "2027-03-03",
+     "time": "8:45",
+     "title": "Lit jóga"
+    },
+    {
      "day": "2027-03-04",
      "time": "18:00",
      "title": "Tajemství brněnského podzemí: Jakubské náměstí a Kostnice u sv. Jakuba III."
+    },
+    {
+     "day": "2027-03-10",
+     "time": "8:45",
+     "title": "Lit jóga"
+    },
+    {
+     "day": "2027-03-17",
+     "time": "8:45",
+     "title": "Lit jóga"
     },
     {
      "day": "2027-03-19",
@@ -216,9 +240,29 @@
      "title": "Výborová schůze"
     },
     {
+     "day": "2027-03-24",
+     "time": "8:45",
+     "title": "Lit jóga"
+    },
+    {
+     "day": "2027-03-31",
+     "time": "8:45",
+     "title": "Lit jóga"
+    },
+    {
+     "day": "2027-04-07",
+     "time": "8:45",
+     "title": "Lit jóga"
+    },
+    {
      "day": "2027-04-07",
      "time": "19:00",
      "title": "Výborová schůze"
+    },
+    {
+     "day": "2027-04-14",
+     "time": "8:45",
+     "title": "Lit jóga"
     }
    ]
   },

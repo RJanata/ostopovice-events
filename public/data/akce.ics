@@ -8,20 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:knihovna-136fyqt@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20261016T063000Z
-DTEND:20261016T074000Z
-SUMMARY:Lit jóga
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Základy hatha a fyzio jógy\, principy zdravého pohybu s Adé
- lou Rujzl. Děti jako doprovod vítány. Vstupné 100 Kč (dítě zdarma).
- \n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
- it-joga-2026-10-16-08-30
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
 UID:sokol-4gkhvx@ostopovice-events
 DTSTAMP:20261007T224336Z
 DTSTART:20261017T100000Z
@@ -1629,6 +1615,27 @@ URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:obec-zi75h0@ostopovice-events
+DTSTAMP:20261216T002437Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270107
+SUMMARY:Změna provozní doby obecního úřadu
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/zmena-provozni-doby-obecniho-ur
+ adu
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
+UID:obec-1x2x11k@ostopovice-events
+DTSTAMP:20261216T002437Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Vánoční otevírací doba pošty
+DESCRIPTION:Zdroj: Obec
+URL:https://www.ostopovice.cz/kalendar-akci/vanocni-oteviraci-doba-posty
+CATEGORIES:Obec
+END:VEVENT
+BEGIN:VEVENT
 UID:skola-1xqjplu@ostopovice-events
 DTSTAMP:20261202T080024Z
 DTSTART:20261221T160000Z
@@ -1858,20 +1865,6 @@ URL:https://www.ostopovice.cz/odpadove-hospodarstvi
 CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT
-UID:knihovna-z4wk20@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20270106T073000Z
-DTEND:20270106T084000Z
-SUMMARY:Lit jóga
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Základy hatha a fyzio jógy\, principy zdravého pohybu s Adé
- lou Rujzl. Děti jako doprovod vítány. Vstupné 100 Kč (dítě zdarma).
- \n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
- it-joga-2027-01-06-08-30
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
 UID:seniori-16gptxx@ostopovice-events
 DTSTAMP:20261104T231522Z
 DTSTART:20270106T170000Z
@@ -1944,17 +1937,16 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/e
 CATEGORIES:Vzdělávání,Pro děti
 END:VEVENT
 BEGIN:VEVENT
-UID:knihovna-1sj379a@ostopovice-events
+UID:knihovna-1c8nq0u@ostopovice-events
 DTSTAMP:20261008T021418Z
-DTSTART:20270113T073000Z
-DTEND:20270113T084000Z
+DTSTART:20270113T074500Z
+DTEND:20270113T090000Z
 SUMMARY:Lit jóga
 LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Základy hatha a fyzio jógy\, principy zdravého pohybu s Adé
- lou Rujzl. Děti jako doprovod vítány. Vstupné 100 Kč (dítě zdarma).
- \n\nZdroj: Knihovna
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
- it-joga-2027-01-13-08-30
+ it-joga-2027-01-13-08-45
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
@@ -2039,17 +2031,16 @@ URL:https://www.ostopovice.cz/odpadove-hospodarstvi
 CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT
-UID:knihovna-8n0zo0@ostopovice-events
+UID:knihovna-r6um1g@ostopovice-events
 DTSTAMP:20261008T021418Z
-DTSTART:20270120T073000Z
-DTEND:20270120T084000Z
+DTSTART:20270120T074500Z
+DTEND:20270120T090000Z
 SUMMARY:Lit jóga
 LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Základy hatha a fyzio jógy\, principy zdravého pohybu s Adé
- lou Rujzl. Děti jako doprovod vítány. Vstupné 100 Kč (dítě zdarma).
- \n\nZdroj: Knihovna
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
- it-joga-2027-01-20-08-30
+ it-joga-2027-01-20-08-45
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
@@ -2115,17 +2106,16 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/j
 CATEGORIES:Kultura/Umění,Vzdělávání
 END:VEVENT
 BEGIN:VEVENT
-UID:knihovna-6ivxg9@ostopovice-events
+UID:knihovna-mtbeop@ostopovice-events
 DTSTAMP:20261008T021418Z
-DTSTART:20270127T073000Z
-DTEND:20270127T084000Z
+DTSTART:20270127T074500Z
+DTEND:20270127T090000Z
 SUMMARY:Lit jóga
 LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Základy hatha a fyzio jógy\, principy zdravého pohybu s Adé
- lou Rujzl. Děti jako doprovod vítány. Vstupné 100 Kč (dítě zdarma).
- \n\nZdroj: Knihovna
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
- it-joga-2027-01-27-08-30
+ it-joga-2027-01-27-08-45
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
@@ -2164,6 +2154,19 @@ URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-1abunq4@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270203T074500Z
+DTEND:20270203T090000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-02-03-08-45
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:seniori-1j75oo5@ostopovice-events
 DTSTAMP:20261104T231522Z
 DTSTART:20270203T170000Z
@@ -2185,6 +2188,32 @@ DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Kultura/Umění,Zábava
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-dbt5v0@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270210T074500Z
+DTEND:20270210T090000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-02-10-08-45
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-os9jzl@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270217T074500Z
+DTEND:20270217T090000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-02-17-08-45
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:seniori-bqtjo2@ostopovice-events
 DTSTAMP:20261104T231522Z
 DTSTART;VALUE=DATE:20270218
@@ -2194,6 +2223,32 @@ DESCRIPTION:komentovaná prohlídka\, židovské památky a synagoga\, tech
  nické památky\, vily atd.\n\nZdroj: Klub seniorů
 URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři,Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-1lbfrzz@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270224T074500Z
+DTEND:20270224T090000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-02-24-08-45
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-1vi0lft@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270303T074500Z
+DTEND:20270303T090000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-03-03-08-45
+CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-1vjgdu5@ostopovice-events
@@ -2233,6 +2288,32 @@ DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-1ebetq1@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270310T074500Z
+DTEND:20270310T090000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-03-10-08-45
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-cfpn5g@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270317T074500Z
+DTEND:20270317T090000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-03-17-08-45
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:seniori-17mco9b@ostopovice-events
 DTSTAMP:20261104T231522Z
 DTSTART:20270319T150000Z
@@ -2262,6 +2343,45 @@ DTEND;VALUE=DATE:20270324
 SUMMARY:Velikonoční dílna + sousedská hostina
 DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Tvoření
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-t1t7bm@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270324T074500Z
+DTEND:20270324T090000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-03-24-08-45
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-1u3puz5@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270331T064500Z
+DTEND:20270331T080000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-03-31-08-45
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-6huga3@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270407T064500Z
+DTEND:20270407T080000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-04-07-08-45
+CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
 UID:seniori-1qf2qen@ostopovice-events
@@ -2370,6 +2490,32 @@ URL:https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-zbshb@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270414T064500Z
+DTEND:20270414T080000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-04-14-08-45
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-r0kzfr@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270421T064500Z
+DTEND:20270421T080000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-04-21-08-45
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:sokol-4ddw29@ostopovice-events
 DTSTAMP:20261007T224336Z
 DTSTART:20270425T083000Z
@@ -2379,6 +2525,19 @@ SUMMARY:Národní házená: 1. liga muži · Sokol Ostopovice – Sokol Kr
 LOCATION:TJ Sokol Ostopovice\, Osvobození 17/4\, Ostopovice
 DESCRIPTION:Zdroj: TJ Sokol
 URL:https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-u3niqk@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270428T064500Z
+DTEND:20270428T080000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-04-28-08-45
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
@@ -2421,6 +2580,19 @@ DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Ostatní
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-xuycts@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270505T064500Z
+DTEND:20270505T080000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-05-05-08-45
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:seniori-g6tg2g@ostopovice-events
 DTSTAMP:20261104T231522Z
 DTSTART:20270505T170000Z
@@ -2430,6 +2602,19 @@ LOCATION:Knihovna Ostopovice
 DESCRIPTION:Zdroj: Klub seniorů
 URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-r1wa6w@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270512T064500Z
+DTEND:20270512T080000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-05-12-08-45
+CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-1ye5f12@ostopovice-events
@@ -2453,6 +2638,19 @@ URL:https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-1mtlbzt@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270519T064500Z
+DTEND:20270519T080000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-05-19-08-45
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:seniori-1fcxmvf@ostopovice-events
 DTSTAMP:20261106T172551Z
 DTSTART;VALUE=DATE:20270520
@@ -2463,6 +2661,19 @@ DESCRIPTION:poznávací zájezd s turistikou\nLázně Lipová: Schrothovy l
  Zdroj: Klub seniorů
 URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři,Kultura/Umění,Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-1bp47k7@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270526T064500Z
+DTEND:20270526T080000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-05-26-08-45
+CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-1oa262h@ostopovice-events
@@ -2508,6 +2719,19 @@ DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-1md4w6u@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270602T064500Z
+DTEND:20270602T080000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-06-02-08-45
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:seniori-cwa9ta@ostopovice-events
 DTSTAMP:20261104T231522Z
 DTSTART:20270602T170000Z
@@ -2526,6 +2750,19 @@ DTEND;VALUE=DATE:20270607
 SUMMARY:Ostoběh
 LOCATION:U Hitlerova mostu
 DESCRIPTION:Zdroj: Připravované akce
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-1snkdgj@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270609T064500Z
+DTEND:20270609T080000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-06-09-08-45
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
@@ -2550,6 +2787,19 @@ URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-o5ej4v@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270616T064500Z
+DTEND:20270616T080000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-06-16-08-45
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:pripravovane-tkl77e@ostopovice-events
 DTSTAMP:20261008T143306Z
 DTSTART;VALUE=DATE:20270619
@@ -2558,6 +2808,19 @@ SUMMARY:Mladé hody
 LOCATION:Sokolovna
 DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Kultura/Umění,Zábava
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-i1oppv@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270623T064500Z
+DTEND:20270623T080000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-06-23-08-45
+CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
 UID:seniori-hxt7lz@ostopovice-events
@@ -2578,6 +2841,19 @@ SUMMARY:Krákor
 LOCATION:U Hitlerova mostu
 DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-rqpr0f@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270630T064500Z
+DTEND:20270630T080000Z
+SUMMARY:Lit jóga
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
+ ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
+ it-joga-2027-06-30-08-45
+CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
 UID:seniori-1qudqt8@ostopovice-events

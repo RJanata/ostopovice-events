@@ -247,41 +247,6 @@
    "added": "2026-10-07T22:43:36.000Z"
   },
   {
-   "id": "knihovna-ayvvr1",
-   "source": "knihovna",
-   "title": "English Time for Little Ones / angličtina pro nejmenší s rodiči",
-   "start": "2025-11-10T09:00:00.000Z",
-   "end": "2025-11-10T10:00:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/english-time-for-little-ones-anglictina-pro-nejmensi-s-rodici-2025-11-10-10-00",
-   "description": "Hravý kurz angličtiny určený pro děti od 1 do 4 let v doprovodu rodičů. Společně se ponoříme do světa anglického příběhu, který si nejen přečteme, ale i prožijeme skrze pohybové hry, písničky a jednoduché tvoření.",
-   "image": "https://static.wixstatic.com/media/6e4a73_e86924b6dccb43059ccace9f1c216536~mv2.jpg",
-   "recurring": true,
-   "categories": [
-    "vzdelavani",
-    "deti"
-   ],
-   "added": "2026-10-08T02:14:18.000Z"
-  },
-  {
-   "id": "knihovna-1x27n92",
-   "source": "knihovna",
-   "title": "Pilates & zdravá záda",
-   "start": "2025-11-10T18:30:00.000Z",
-   "end": "2025-11-10T19:30:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/pilates-zdrava-zada-2025-11-10-19-30",
-   "description": "Pravidelné pondělní lekce pilates pro zdravá záda s lektorkou Marií Pražákovou. Cena za lekci je 100,-, prosíme o platbu v hotovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezená, prosíme nejlépe o rezervaci místa předem vyplněním formuláře zde.\n\nKontakt na lektorku: 723 370 423",
-   "image": "https://static.wixstatic.com/media/6e4a73_acb7384564b8458aa26d817ed39d2dfc~mv2.jpg",
-   "recurring": true,
-   "categories": [
-    "sport"
-   ],
-   "added": "2026-10-08T02:14:18.000Z"
-  },
-  {
    "id": "seniori-le9v0z",
    "source": "seniori",
    "title": "Martinská zábava U Volejníků",
@@ -2927,8 +2892,8 @@
    "categories": [
     "deti"
    ],
-   "added": "2026-10-12T20:49:02.880Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-12T20:49:02.880Z"
   },
   {
    "id": "knihovna-s3etba",
@@ -3012,8 +2977,8 @@
    "categories": [
     "deti"
    ],
-   "added": "2026-10-12T20:49:02.880Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-12T20:49:02.880Z"
   },
   {
    "id": "skola-7r5spe",
@@ -3029,8 +2994,8 @@
    "categories": [
     "deti"
    ],
-   "added": "2026-10-12T20:49:02.880Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-12T20:49:02.880Z"
   },
   {
    "id": "knihovna-1hielbe",
@@ -3097,8 +3062,8 @@
    "categories": [
     "vzdelavani"
    ],
-   "added": "2026-10-07T22:43:36.000Z",
-   "originalImage": "https://static.wixstatic.com/media/6e4a73_844158cb120744f1adca110551034ed7~mv2.jpg"
+   "originalImage": "https://static.wixstatic.com/media/6e4a73_844158cb120744f1adca110551034ed7~mv2.jpg",
+   "added": "2026-10-07T22:43:36.000Z"
   },
   {
    "id": "knihovna-57htld",
@@ -3328,8 +3293,8 @@
    "categories": [
     "deti"
    ],
-   "added": "2026-10-12T20:49:02.880Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-12T20:49:02.880Z"
   },
   {
    "id": "skola-18rk5l9",
@@ -3345,8 +3310,8 @@
    "categories": [
     "deti"
    ],
-   "added": "2026-10-12T20:49:02.880Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-12T20:49:02.880Z"
   },
   {
    "id": "knihovna-99mghm",
@@ -3817,9 +3782,26 @@
    "categories": [
     "cirkev"
    ],
-   "added": "2026-10-08T08:57:48.000Z",
    "feed": "farnost-troubsko",
-   "feedTag": true
+   "feedTag": true,
+   "added": "2026-10-08T08:57:48.000Z"
+  },
+  {
+   "id": "nezarazene-qi21ye",
+   "source": "nezarazene",
+   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
+   "start": "2026-10-07T16:30:00.000Z",
+   "end": "2026-10-07T16:30:00.000Z",
+   "allDay": false,
+   "location": "Restaurace U Volejníků",
+   "url": "https://www.facebook.com/events/1454231353296252",
+   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
+   "image": "",
+   "categories": [
+    "ostatni"
+   ],
+   "added": "2026-10-08T02:28:26.000Z",
+   "place": "u-volejniku"
   },
   {
    "id": "nezarazene-62g964",
@@ -3841,23 +3823,6 @@
     "sport"
    ],
    "added": "2026-10-08T02:14:18.000Z"
-  },
-  {
-   "id": "nezarazene-qi21ye",
-   "source": "nezarazene",
-   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
-   "start": "2026-10-07T16:30:00.000Z",
-   "end": "2026-10-07T16:30:00.000Z",
-   "allDay": false,
-   "location": "Restaurace U Volejníků",
-   "url": "https://www.facebook.com/events/1454231353296252",
-   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
-   "image": "",
-   "categories": [
-    "ostatni"
-   ],
-   "added": "2026-10-08T02:28:26.000Z",
-   "place": "u-volejniku"
   },
   {
    "id": "knihovna-nmnfay",
@@ -4683,9 +4648,9 @@
    "categories": [
     "cirkev"
    ],
-   "added": "2026-10-08T08:57:48.000Z",
    "feed": "farnost-troubsko",
-   "feedTag": true
+   "feedTag": true,
+   "added": "2026-10-08T08:57:48.000Z"
   },
   {
    "id": "nezarazene-17arpiu",
@@ -4950,9 +4915,9 @@
     "kultura",
     "cirkev"
    ],
-   "added": "2026-10-23T15:06:27.836Z",
    "note": "12:30 mše svatá v kapli | 14:00 přednáška",
-   "originalImage": "https://static.wixstatic.com/media/6e4a73_a5eda40abaa548c8aa6be24a10838267~mv2.png"
+   "originalImage": "https://static.wixstatic.com/media/6e4a73_a5eda40abaa548c8aa6be24a10838267~mv2.png",
+   "added": "2026-10-23T15:06:27.836Z"
   },
   {
    "id": "nezarazene-1twvpnd",
@@ -5099,8 +5064,8 @@
     "seniori",
     "obec"
    ],
-   "added": "2026-10-08T14:26:43.000Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-08T14:26:43.000Z"
   },
   {
    "id": "seniori-6n99bx",
@@ -5385,12 +5350,12 @@
    "categories": [
     "deti"
    ],
-   "added": "2026-10-28T09:38:45.482Z",
    "note": "Srdečně Vás zveme na charitativní polévku ve stodole! Naši druháčci pro Vás uvaří lahodnou krémovou zeleninovou polévku. Přineste si s sebou prosím vlastní oblíbený hrnek a lžičku — ušetříte nám práci a z Všeho vlastního hrníčku Vám bude chutnat lépe.",
    "originalLocation": "",
    "originalStart": "2026-11-16",
    "originalEnd": "2026-11-16",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-10-28T09:38:45.482Z"
   },
   {
    "id": "obec-o1n869",
@@ -5467,12 +5432,12 @@
     "kultura",
     "obec"
    ],
-   "added": "2026-11-06T11:01:38.483Z",
    "hidden": true,
    "note": "17:00 lampionový průvod (Kaple) | 17:30 pietní shromáždění (Pomník padlých) | 18:00 sousedské setkání (Knihovna) | 19:00 projekce dokumentu (Knihovna) | 4.-20.11. výstava (Stodola školy)",
    "originalStart": "2026-11-17",
    "originalEnd": "2026-11-17",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-11-06T11:01:38.483Z"
   },
   {
    "id": "knihovna-xruv7p",
@@ -5484,7 +5449,7 @@
    "location": "",
    "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/charta-77-souhlasim-s-prohlasenim-mesic-pribehu-bezpravi",
    "description": "Film Karla Strachoty přibližuje občanskou iniciativu Charta 77, zasazuje ji do dobového kontextu, a připomíná klíčové milníky její existence, důležité aspekty a souvislosti. Příběhem Charty 77 diváky provází Václav Havel, filmem se prolínají jeho autentické vzpomínky a komentáře.",
-   "image": "https://static.wixstatic.com/media/6e4a73_de1892421f874c979153ce7692b13877~mv2.png",
+   "image": "https://static.wixstatic.com/media/6e4a73_71617d6e86c64a6d915fbdf29a8c5665~mv2.jpg",
    "categories": [
     "kultura",
     "vzdelavani"
@@ -5548,8 +5513,8 @@
     "tvoreni",
     "deti"
    ],
-   "added": "2026-10-27T20:43:48.297Z",
-   "originalEnd": "2026-11-19T17:00:00.000Z"
+   "originalEnd": "2026-11-19T17:00:00.000Z",
+   "added": "2026-10-27T20:43:48.297Z"
   },
   {
    "id": "knihovna-5a999r",
@@ -5565,8 +5530,8 @@
    "categories": [
     "kultura"
    ],
-   "added": "2026-10-14T20:12:52.748Z",
-   "originalImage": "https://static.wixstatic.com/media/6e4a73_4404004834cc4a61a711880180e3220a~mv2.jpg"
+   "originalImage": "https://static.wixstatic.com/media/6e4a73_4404004834cc4a61a711880180e3220a~mv2.jpg",
+   "added": "2026-10-14T20:12:52.748Z"
   },
   {
    "id": "sokol-5tjic",
@@ -5875,8 +5840,8 @@
     "vzdelavani",
     "seniori"
    ],
-   "added": "2026-10-25T14:23:35.477Z",
-   "originalImage": "https://static.wixstatic.com/media/6e4a73_b3fc27055c64446d93ad30fb0b3dbf60~mv2.jpg"
+   "originalImage": "https://static.wixstatic.com/media/6e4a73_b3fc27055c64446d93ad30fb0b3dbf60~mv2.jpg",
+   "added": "2026-10-25T14:23:35.477Z"
   },
   {
    "id": "seniori-s7skij",
@@ -5892,8 +5857,8 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "knihovna-86zh07",
@@ -5909,8 +5874,8 @@
    "categories": [
     "kultura"
    ],
-   "added": "2026-10-30T20:49:18.688Z",
-   "originalImage": "https://static.wixstatic.com/media/6e4a73_15a6e8c51c834d71990f69e38ca5890a~mv2.png"
+   "originalImage": "https://static.wixstatic.com/media/6e4a73_15a6e8c51c834d71990f69e38ca5890a~mv2.png",
+   "added": "2026-10-30T20:49:18.688Z"
   },
   {
    "id": "nezarazene-18htyay",
@@ -5957,6 +5922,27 @@
    "originalAllDay": true
   },
   {
+   "id": "nezarazene-1uclek6",
+   "source": "nezarazene",
+   "title": "Adventní dílna s Monikou Stoklasovou",
+   "start": "2026-11-25T17:00:00.000Z",
+   "end": "2026-11-25T17:00:00.000Z",
+   "allDay": false,
+   "location": "Knihovna Ostopovice",
+   "url": "https://www.facebook.com/Ostopovice/posts/pfbid02RBuQw1em38ib1Vj1rxDqaenoPeRPcJpAgeiJTSRFPKAh2qTjWeESYzKiZhwtfxq8l",
+   "description": "Výroba adventních věnců a vánočních dekorací. Nutná rezervace. Více informací na odkaze.",
+   "image": "",
+   "icon": "christmas-tree",
+   "tagCategories": [
+    "tvoreni"
+   ],
+   "categories": [
+    "tvoreni"
+   ],
+   "hidden": true,
+   "added": "2026-11-06T10:48:43.168Z"
+  },
+  {
    "id": "nezarazene-4suete",
    "source": "nezarazene",
    "title": "Mše svatá",
@@ -5975,27 +5961,6 @@
    ],
    "feed": "farnost-troubsko",
    "added": "2026-11-22T21:47:43.160Z"
-  },
-  {
-   "id": "nezarazene-1uclek6",
-   "source": "nezarazene",
-   "title": "Adventní dílna s Monikou Stoklasovou",
-   "start": "2026-11-25T17:00:00.000Z",
-   "end": "2026-11-25T17:00:00.000Z",
-   "allDay": false,
-   "location": "Knihovna Ostopovice",
-   "url": "https://www.facebook.com/Ostopovice/posts/pfbid02RBuQw1em38ib1Vj1rxDqaenoPeRPcJpAgeiJTSRFPKAh2qTjWeESYzKiZhwtfxq8l",
-   "description": "Výroba adventních věnců a vánočních dekorací. Nutná rezervace. Více informací na odkaze.",
-   "image": "",
-   "icon": "christmas-tree",
-   "tagCategories": [
-    "tvoreni"
-   ],
-   "categories": [
-    "tvoreni"
-   ],
-   "added": "2026-11-06T10:48:43.168Z",
-   "hidden": true
   },
   {
    "id": "nezarazene-1p8xtg0",
@@ -6084,8 +6049,8 @@
     "tvoreni",
     "deti"
    ],
-   "added": "2026-10-25T14:23:35.477Z",
-   "originalImage": "https://static.wixstatic.com/media/6e4a73_99e2858206eb428390f67247c185e960~mv2.jpg"
+   "originalImage": "https://static.wixstatic.com/media/6e4a73_99e2858206eb428390f67247c185e960~mv2.jpg",
+   "added": "2026-10-25T14:23:35.477Z"
   },
   {
    "id": "pripravovane-7nr8c",
@@ -6107,8 +6072,8 @@
     "kultura",
     "deti"
    ],
-   "added": "2026-10-08T00:13:17.000Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-08T00:13:17.000Z"
   },
   {
    "id": "obec-ja1cre",
@@ -6148,12 +6113,12 @@
     "deti",
     "kultura"
    ],
-   "added": "2026-10-28T09:38:45.482Z",
    "originalTitle": "Adventní jarmark",
    "originalLocation": "",
    "originalStart": "2026-11-29",
    "originalEnd": "2026-11-29",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-10-28T09:38:45.482Z"
   },
   {
    "id": "nezarazene-1ytvbob",
@@ -6252,9 +6217,9 @@
    "categories": [
     "deti"
    ],
-   "added": "2026-10-08T02:44:23.000Z",
    "originalImage": "",
-   "originalSource": "pripravovane"
+   "originalSource": "pripravovane",
+   "added": "2026-10-08T02:44:23.000Z"
   },
   {
    "id": "nezarazene-1wrxij5",
@@ -6710,8 +6675,8 @@
    "categories": [
     "kultura"
    ],
-   "added": "2026-10-08T14:26:43.000Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-08T14:26:43.000Z"
   },
   {
    "id": "obec-rp57wb",
@@ -6775,8 +6740,8 @@
     "kultura",
     "deti"
    ],
-   "added": "2026-10-15T20:22:35.004Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-15T20:22:35.004Z"
   },
   {
    "id": "obec-1fjtm9h",
@@ -6874,8 +6839,8 @@
     "kultura",
     "vzdelavani"
    ],
-   "added": "2026-11-07T11:05:25.278Z",
-   "originalImage": "https://static.wixstatic.com/media/6e4a73_4be36d9a65cf4a7e8e907f14358955d6~mv2.png"
+   "originalImage": "https://static.wixstatic.com/media/6e4a73_4be36d9a65cf4a7e8e907f14358955d6~mv2.png",
+   "added": "2026-11-07T11:05:25.278Z"
   },
   {
    "id": "nezarazene-1lkdjgr",
@@ -6912,12 +6877,12 @@
    "categories": [
     "obec"
    ],
-   "added": "2026-11-30T15:30:18.443Z",
    "originalTitle": "Zasedání zastupitelstva obce",
    "originalUrl": "",
    "originalStart": "2026-12-16T15:30:00.000Z",
    "originalEnd": "2026-12-16T15:30:00.000Z",
-   "originalSource": "nezarazene"
+   "originalSource": "nezarazene",
+   "added": "2026-11-30T15:30:18.443Z"
   },
   {
    "id": "nezarazene-plcdr",
@@ -7010,11 +6975,11 @@
     "deti",
     "obec"
    ],
-   "added": "2026-12-07T15:26:43.159Z",
    "originalLocation": "",
    "originalStart": "2026-12-19",
    "originalEnd": "2026-12-19",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-12-07T15:26:43.159Z"
   },
   {
    "id": "knihovna-fb3yam",
@@ -7053,8 +7018,8 @@
     "sport",
     "deti"
    ],
-   "added": "2026-12-08T22:37:45.097Z",
-   "originalSource": "nezarazene"
+   "originalSource": "nezarazene",
+   "added": "2026-12-08T22:37:45.097Z"
   },
   {
    "id": "nezarazene-73ui2g",
@@ -7099,6 +7064,38 @@
    "added": "2026-10-08T02:14:18.000Z"
   },
   {
+   "id": "obec-zi75h0",
+   "source": "obec",
+   "title": "Změna provozní doby obecního úřadu",
+   "start": "2026-12-21",
+   "end": "2027-01-06",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.ostopovice.cz/kalendar-akci/zmena-provozni-doby-obecniho-uradu",
+   "description": "",
+   "image": "https://www.ostopovice.cz/image.php?nid=18899&oid=14186183&width=993&height=713",
+   "categories": [
+    "obec"
+   ],
+   "added": "2026-12-16T00:24:37.995Z"
+  },
+  {
+   "id": "obec-1x2x11k",
+   "source": "obec",
+   "title": "Vánoční otevírací doba pošty",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.ostopovice.cz/kalendar-akci/vanocni-oteviraci-doba-posty",
+   "description": "",
+   "image": "https://www.ostopovice.cz/image.php?nid=18899&oid=14186160&width=977&height=745",
+   "categories": [
+    "obec"
+   ],
+   "added": "2026-12-16T00:24:37.995Z"
+  },
+  {
    "id": "skola-1xqjplu",
    "source": "skola",
    "title": "O dvanácti měsíčkách",
@@ -7130,11 +7127,11 @@
     "deti",
     "kultura"
    ],
-   "added": "2026-12-02T08:00:24.353Z",
    "hidden": true,
    "originalStart": "2026-12-21",
    "originalEnd": "2026-12-21",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-12-02T08:00:24.353Z"
   },
   {
    "id": "knihovna-l0efdh",
@@ -7190,10 +7187,10 @@
     "kultura",
     "deti"
    ],
-   "added": "2026-11-30T15:30:18.443Z",
    "originalStart": "2026-12-22",
    "originalEnd": "2026-12-22",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-11-30T15:30:18.443Z"
   },
   {
    "id": "nezarazene-mxxab3",
@@ -7236,9 +7233,9 @@
    "categories": [
     "cirkev"
    ],
-   "added": "2026-10-08T08:57:48.000Z",
    "feed": "farnost-troubsko",
-   "feedTag": true
+   "feedTag": true,
+   "added": "2026-10-08T08:57:48.000Z"
   },
   {
    "id": "nezarazene-1k4cikh",
@@ -7295,12 +7292,12 @@
     "cirkev",
     "deti"
    ],
-   "added": "2026-10-08T14:26:43.000Z",
    "originalImage": "",
    "originalStart": "2026-12-24",
    "originalEnd": "2026-12-24",
    "originalAllDay": true,
-   "originalSource": "pripravovane"
+   "originalSource": "pripravovane",
+   "added": "2026-10-08T14:26:43.000Z"
   },
   {
    "id": "svatky-1seqtp3",
@@ -7351,12 +7348,12 @@
     "cirkev",
     "kultura"
    ],
-   "added": "2026-11-16T03:00:36.548Z",
    "originalImage": "",
    "originalStart": "2026-12-26",
    "originalEnd": "2026-12-26",
    "originalAllDay": true,
-   "originalSource": "pripravovane"
+   "originalSource": "pripravovane",
+   "added": "2026-11-16T03:00:36.548Z"
   },
   {
    "id": "nezarazene-uhkgn9",
@@ -7436,9 +7433,9 @@
    "categories": [
     "cirkev"
    ],
-   "added": "2026-10-08T08:57:48.000Z",
    "feed": "farnost-troubsko",
-   "feedTag": true
+   "feedTag": true,
+   "added": "2026-10-08T08:57:48.000Z"
   },
   {
    "id": "nezarazene-6aq36l",
@@ -7519,11 +7516,11 @@
    "categories": [
     "sport"
    ],
-   "added": "2026-12-09T16:07:14.797Z",
    "note": "sraz u Sokolovny",
    "originalStart": "2027-01-01",
    "originalEnd": "2027-01-01",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-12-09T16:07:14.797Z"
   },
   {
    "id": "pripravovane-1w5yr9q",
@@ -7542,12 +7539,12 @@
    "categories": [
     "sport"
    ],
-   "added": "2026-11-16T02:53:16.979Z",
    "hidden": true,
    "note": "sraz u Sokolovny",
    "originalStart": "2027-01-01",
    "originalEnd": "2027-01-01",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-11-16T02:53:16.979Z"
   },
   {
    "id": "nezarazene-1dqs92g",
@@ -7636,23 +7633,6 @@
    "added": "2026-10-12T10:10:29.283Z"
   },
   {
-   "id": "knihovna-z4wk20",
-   "source": "knihovna",
-   "title": "Lit jóga",
-   "start": "2027-01-06T07:30:00.000Z",
-   "end": "2027-01-06T08:40:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-01-06-08-30",
-   "description": "Základy hatha a fyzio jógy, principy zdravého pohybu s Adélou Rujzl. Děti jako doprovod vítány. Vstupné 100 Kč (dítě zdarma).",
-   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
-   "recurring": true,
-   "categories": [
-    "sport"
-   ],
-   "added": "2026-10-08T02:14:18.000Z"
-  },
-  {
    "id": "seniori-16gptxx",
    "source": "seniori",
    "title": "Výborová schůze",
@@ -7666,9 +7646,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "nezarazene-1rj80xj",
@@ -7710,8 +7690,8 @@
     "deti",
     "cirkev"
    ],
-   "added": "2026-11-12T19:38:07.486Z",
-   "originalImage": "https://craz.cz/cal/tri_kralove_2027.jpg"
+   "originalImage": "https://craz.cz/cal/tri_kralove_2027.jpg",
+   "added": "2026-11-12T19:38:07.486Z"
   },
   {
    "id": "nezarazene-xchtjs",
@@ -7774,15 +7754,15 @@
    "added": "2026-10-08T02:14:18.000Z"
   },
   {
-   "id": "knihovna-1sj379a",
+   "id": "knihovna-1c8nq0u",
    "source": "knihovna",
    "title": "Lit jóga",
-   "start": "2027-01-13T07:30:00.000Z",
-   "end": "2027-01-13T08:40:00.000Z",
+   "start": "2027-01-13T07:45:00.000Z",
+   "end": "2027-01-13T09:00:00.000Z",
    "allDay": false,
    "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-01-13-08-30",
-   "description": "Základy hatha a fyzio jógy, principy zdravého pohybu s Adélou Rujzl. Děti jako doprovod vítány. Vstupné 100 Kč (dítě zdarma).",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-01-13-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
    "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
    "recurring": true,
    "categories": [
@@ -7828,8 +7808,8 @@
    "categories": [
     "zabava"
    ],
-   "added": "2026-10-07T22:43:36.000Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-07T22:43:36.000Z"
   },
   {
    "id": "knihovna-qt54mf",
@@ -7845,8 +7825,8 @@
    "categories": [
     "kultura"
    ],
-   "added": "2026-11-17T00:15:28.587Z",
-   "note": "Předprodej v síti [GoOut](https://goout.net/cs/pisu-kreslim-zaznamy-kazdodennosti/szjltpy/)."
+   "note": "Předprodej v síti [GoOut](https://goout.net/cs/pisu-kreslim-zaznamy-kazdodennosti/szjltpy/).",
+   "added": "2026-11-17T00:15:28.587Z"
   },
   {
    "id": "obec-n99b49",
@@ -7862,12 +7842,12 @@
    "categories": [
     "zabava"
    ],
-   "added": "2026-12-09T16:07:14.797Z",
    "note": "Předprodej vstupenek od 5.1. ve Sport Šenku.",
    "originalLocation": "",
    "originalStart": "2027-01-16",
    "originalEnd": "2027-01-16",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-12-09T16:07:14.797Z"
   },
   {
    "id": "nezarazene-89bg6d",
@@ -7956,15 +7936,15 @@
    "added": "2026-10-12T10:10:29.283Z"
   },
   {
-   "id": "knihovna-8n0zo0",
+   "id": "knihovna-r6um1g",
    "source": "knihovna",
    "title": "Lit jóga",
-   "start": "2027-01-20T07:30:00.000Z",
-   "end": "2027-01-20T08:40:00.000Z",
+   "start": "2027-01-20T07:45:00.000Z",
+   "end": "2027-01-20T09:00:00.000Z",
    "allDay": false,
    "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-01-20-08-30",
-   "description": "Základy hatha a fyzio jógy, principy zdravého pohybu s Adélou Rujzl. Děti jako doprovod vítány. Vstupné 100 Kč (dítě zdarma).",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-01-20-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
    "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
    "recurring": true,
    "categories": [
@@ -8065,7 +8045,7 @@
    "location": "",
    "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/josef-koudelka-v-denicich-prednaska",
    "description": "Tomáš Pospěch, kurátor Uměleckoprůmyslového musea v Praze, který se stará o sbírku Josefa Koudelky, a editor knihy Josef Koudelka: Deníky bude vyprávět o okolnostech vzniku knih, o spolupráci s Josefem Koudelkou na dalších projektech i o společném cestování Josefa Koudelky s Jaroslavem Pulicarem.",
-   "image": "https://static.wixstatic.com/media/6e4a73_87fac23fb3a2439bb34340e7bde6f2d1~mv2.png",
+   "image": "https://static.wixstatic.com/media/6e4a73_7541946c908e44d8b3de04c2409297f9~mv2.jpg",
    "categories": [
     "kultura",
     "vzdelavani"
@@ -8073,15 +8053,15 @@
    "added": "2026-12-03T12:38:17.342Z"
   },
   {
-   "id": "knihovna-6ivxg9",
+   "id": "knihovna-mtbeop",
    "source": "knihovna",
    "title": "Lit jóga",
-   "start": "2027-01-27T07:30:00.000Z",
-   "end": "2027-01-27T08:40:00.000Z",
+   "start": "2027-01-27T07:45:00.000Z",
+   "end": "2027-01-27T09:00:00.000Z",
    "allDay": false,
    "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-01-27-08-30",
-   "description": "Základy hatha a fyzio jógy, principy zdravého pohybu s Adélou Rujzl. Děti jako doprovod vítány. Vstupné 100 Kč (dítě zdarma).",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-01-27-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
    "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
    "recurring": true,
    "categories": [
@@ -8153,6 +8133,23 @@
    "added": "2026-10-08T02:14:18.000Z"
   },
   {
+   "id": "knihovna-1abunq4",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-02-03T07:45:00.000Z",
+   "end": "2027-02-03T09:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-02-03-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
    "id": "seniori-1j75oo5",
    "source": "seniori",
    "title": "Výborová schůze",
@@ -8166,9 +8163,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-151pfly",
@@ -8192,6 +8189,40 @@
    "added": "2026-10-08T14:26:43.000Z"
   },
   {
+   "id": "knihovna-dbt5v0",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-02-10T07:45:00.000Z",
+   "end": "2027-02-10T09:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-02-10-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "knihovna-os9jzl",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-02-17T07:45:00.000Z",
+   "end": "2027-02-17T09:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-02-17-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
    "id": "seniori-bqtjo2",
    "source": "seniori",
    "title": "Poznávací vycházka Brnem",
@@ -8207,6 +8238,40 @@
     "kultura"
    ],
    "added": "2026-11-04T23:15:22.171Z"
+  },
+  {
+   "id": "knihovna-1lbfrzz",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-02-24T07:45:00.000Z",
+   "end": "2027-02-24T09:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-02-24-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "knihovna-1vi0lft",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-03-03T07:45:00.000Z",
+   "end": "2027-03-03T09:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-03-03-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
   },
   {
    "id": "knihovna-1vjgdu5",
@@ -8263,6 +8328,40 @@
    "added": "2026-11-16T02:53:16.979Z"
   },
   {
+   "id": "knihovna-1ebetq1",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-03-10T07:45:00.000Z",
+   "end": "2027-03-10T09:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-03-10-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "knihovna-cfpn5g",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-03-17T07:45:00.000Z",
+   "end": "2027-03-17T09:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-03-17-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
    "id": "seniori-17mco9b",
    "source": "seniori",
    "title": "Oslava jara",
@@ -8293,9 +8392,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-qixv86",
@@ -8315,6 +8414,23 @@
     "tvoreni"
    ],
    "added": "2026-11-16T09:10:45.404Z"
+  },
+  {
+   "id": "knihovna-t1t7bm",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-03-24T07:45:00.000Z",
+   "end": "2027-03-24T09:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-03-24-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
   },
   {
    "id": "svatky-anz2ks",
@@ -8345,6 +8461,40 @@
    "added": "2026-10-07T22:43:36.000Z"
   },
   {
+   "id": "knihovna-1u3puz5",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-03-31T06:45:00.000Z",
+   "end": "2027-03-31T08:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-03-31-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "knihovna-6huga3",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-04-07T06:45:00.000Z",
+   "end": "2027-04-07T08:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-04-07-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
    "id": "seniori-1qf2qen",
    "source": "seniori",
    "title": "Výborová schůze",
@@ -8358,9 +8508,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "seniori-1vg2pxf",
@@ -8540,6 +8690,40 @@
    "added": "2026-10-07T22:43:36.000Z"
   },
   {
+   "id": "knihovna-zbshb",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-04-14T06:45:00.000Z",
+   "end": "2027-04-14T08:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-04-14-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "knihovna-r0kzfr",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-04-21T06:45:00.000Z",
+   "end": "2027-04-21T08:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-04-21-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
    "id": "sokol-4ddw29",
    "source": "sokol",
    "title": "Národní házená: 1. liga muži · Sokol Ostopovice – Sokol Krčín",
@@ -8560,6 +8744,23 @@
     "sport"
    ],
    "added": "2026-10-07T22:43:36.000Z"
+  },
+  {
+   "id": "knihovna-u3niqk",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-04-28T06:45:00.000Z",
+   "end": "2027-04-28T08:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-04-28-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
   },
   {
    "id": "seniori-1nfpmfk",
@@ -8646,6 +8847,23 @@
    "added": "2026-11-16T02:53:16.979Z"
   },
   {
+   "id": "knihovna-xuycts",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-05-05T06:45:00.000Z",
+   "end": "2027-05-05T08:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-05-05-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
    "id": "seniori-g6tg2g",
    "source": "seniori",
    "title": "Výborová schůze",
@@ -8659,9 +8877,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "svatky-1jy7eop",
@@ -8676,6 +8894,23 @@
    "image": "",
    "categories": [],
    "added": "2026-10-07T22:43:36.000Z"
+  },
+  {
+   "id": "knihovna-r1wa6w",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-05-12T06:45:00.000Z",
+   "end": "2027-05-12T08:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-05-12-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
   },
   {
    "id": "pripravovane-1ye5f12",
@@ -8716,6 +8951,23 @@
    "added": "2026-10-07T22:43:36.000Z"
   },
   {
+   "id": "knihovna-1mtlbzt",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-05-19T06:45:00.000Z",
+   "end": "2027-05-19T08:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-05-19-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
    "id": "seniori-1fcxmvf",
    "source": "seniori",
    "title": "Jednodenní zájezd – Jesenicko",
@@ -8732,6 +8984,23 @@
     "sport"
    ],
    "added": "2026-11-06T17:25:51.053Z"
+  },
+  {
+   "id": "knihovna-1bp47k7",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-05-26T06:45:00.000Z",
+   "end": "2027-05-26T08:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-05-26-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
   },
   {
    "id": "pripravovane-1oa262h",
@@ -8820,6 +9089,23 @@
    "added": "2026-11-16T02:53:16.979Z"
   },
   {
+   "id": "knihovna-1md4w6u",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-06-02T06:45:00.000Z",
+   "end": "2027-06-02T08:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-06-02-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
    "id": "seniori-cwa9ta",
    "source": "seniori",
    "title": "Výborová schůze",
@@ -8833,9 +9119,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-1beoxjv",
@@ -8855,6 +9141,23 @@
     "sport"
    ],
    "added": "2026-11-16T02:53:16.979Z"
+  },
+  {
+   "id": "knihovna-1snkdgj",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-06-09T06:45:00.000Z",
+   "end": "2027-06-09T08:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-06-09-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
   },
   {
    "id": "pripravovane-1xl367q",
@@ -8892,6 +9195,23 @@
    "added": "2026-11-04T23:15:22.171Z"
   },
   {
+   "id": "knihovna-o5ej4v",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-06-16T06:45:00.000Z",
+   "end": "2027-06-16T08:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-06-16-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
    "id": "pripravovane-tkl77e",
    "source": "pripravovane",
    "title": "Mladé hody",
@@ -8911,6 +9231,23 @@
     "zabava"
    ],
    "added": "2026-10-08T14:33:06.000Z"
+  },
+  {
+   "id": "knihovna-i1oppv",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-06-23T06:45:00.000Z",
+   "end": "2027-06-23T08:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-06-23-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
   },
   {
    "id": "seniori-hxt7lz",
@@ -8946,6 +9283,23 @@
     "kultura"
    ],
    "added": "2026-11-16T02:53:16.979Z"
+  },
+  {
+   "id": "knihovna-rqpr0f",
+   "source": "knihovna",
+   "title": "Lit jóga",
+   "start": "2027-06-30T06:45:00.000Z",
+   "end": "2027-06-30T08:00:00.000Z",
+   "allDay": false,
+   "location": "",
+   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/lit-joga-2027-06-30-08-45",
+   "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
+   "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
   },
   {
    "id": "svatky-wxpdhy",
@@ -8989,9 +9343,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-1dkhbnn",
@@ -9026,9 +9380,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-9e8v1n",
@@ -9096,9 +9450,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-1qgbc5a",
@@ -9166,9 +9520,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-8mppx6",
@@ -9261,9 +9615,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "seniori-13wrk4h",
@@ -9396,8 +9750,8 @@
    "categories": [
     "deti"
    ],
-   "added": "2026-11-16T03:00:36.548Z",
-   "originalImage": ""
+   "originalImage": "",
+   "added": "2026-11-16T03:00:36.548Z"
   },
   {
    "id": "seniori-1394qxk",
@@ -9413,9 +9767,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-505sqn",
@@ -9434,8 +9788,8 @@
    "categories": [
     "deti"
    ],
-   "added": "2026-11-16T03:00:36.548Z",
-   "originalLocation": "park na Osvobození"
+   "originalLocation": "park na Osvobození",
+   "added": "2026-11-16T03:00:36.548Z"
   },
   {
    "id": "seniori-ucaasa",
@@ -9489,8 +9843,8 @@
     "deti",
     "cirkev"
    ],
-   "added": "2026-11-19T13:12:30.445Z",
-   "originalSource": "pripravovane"
+   "originalSource": "pripravovane",
+   "added": "2026-11-19T13:12:30.445Z"
   },
   {
    "id": "svatky-1307yow",
