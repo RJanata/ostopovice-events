@@ -247,39 +247,6 @@
    "added": "2026-10-07T22:43:36.000Z"
   },
   {
-   "id": "seniori-le9v0z",
-   "source": "seniori",
-   "title": "Martinská zábava U Volejníků",
-   "start": "2025-11-11",
-   "end": "2025-11-11",
-   "allDay": true,
-   "location": "Restaurace U Volejníků",
-   "url": "https://www.klub-senioru-ostopovice.cz/clanky/program.html",
-   "description": "",
-   "image": "",
-   "categories": [
-    "seniori",
-    "zabava"
-   ],
-   "added": "2026-10-08T01:46:05.000Z"
-  },
-  {
-   "id": "knihovna-f2tcha",
-   "source": "knihovna",
-   "title": "Mikro-teatro & bazmek entertaiment: Co je v bytí, nelze odejmouti / divadlo + debata",
-   "start": "2025-11-11T17:30:00.000Z",
-   "end": "2025-11-11T19:30:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/mikro-teatro-bazmek-entertaiment-co-je-v-byti-nelze-odejmouti-divadlo-debata",
-   "description": "Řada členů katolické církve dospěla během komunistické totality k přesvědčení, že církev musí mít kromě své oficiální linie, ať už její části perzekvované, trpěné, nebo té kolaborující s režimem, také skrytou část, která bude působit ve vnitřní svobodě.",
-   "image": "https://static.wixstatic.com/media/6e4a73_28068b1748e54cb7a11e506f7936ec96~mv2.jpg",
-   "categories": [
-    "kultura"
-   ],
-   "added": "2026-10-07T22:43:36.000Z"
-  },
-  {
    "id": "knihovna-1akozhz",
    "source": "knihovna",
    "title": "Hravý klub pro školčátka (3-6)",
@@ -3787,23 +3754,6 @@
    "added": "2026-10-08T08:57:48.000Z"
   },
   {
-   "id": "nezarazene-qi21ye",
-   "source": "nezarazene",
-   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
-   "start": "2026-10-07T16:30:00.000Z",
-   "end": "2026-10-07T16:30:00.000Z",
-   "allDay": false,
-   "location": "Restaurace U Volejníků",
-   "url": "https://www.facebook.com/events/1454231353296252",
-   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
-   "image": "",
-   "categories": [
-    "ostatni"
-   ],
-   "added": "2026-10-08T02:28:26.000Z",
-   "place": "u-volejniku"
-  },
-  {
    "id": "nezarazene-62g964",
    "source": "nezarazene",
    "title": "Cvičení ženy",
@@ -3823,6 +3773,23 @@
     "sport"
    ],
    "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-qi21ye",
+   "source": "nezarazene",
+   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
+   "start": "2026-10-07T16:30:00.000Z",
+   "end": "2026-10-07T16:30:00.000Z",
+   "allDay": false,
+   "location": "Restaurace U Volejníků",
+   "url": "https://www.facebook.com/events/1454231353296252",
+   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
+   "image": "",
+   "categories": [
+    "ostatni"
+   ],
+   "added": "2026-10-08T02:28:26.000Z",
+   "place": "u-volejniku"
   },
   {
    "id": "knihovna-nmnfay",
@@ -5922,26 +5889,6 @@
    "originalAllDay": true
   },
   {
-   "id": "nezarazene-4suete",
-   "source": "nezarazene",
-   "title": "Mše svatá",
-   "start": "2026-11-25T17:00:00.000Z",
-   "end": "2026-11-25T18:00:00.000Z",
-   "allDay": false,
-   "location": "Kaple Ostopovice",
-   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
-   "description": "Sv. Kateřiny Alexandrijské, panny a mučednice\nÚmysl: za Josefa a Františku Pernických, děti, rodiče Burianovy, syna Zdeňka a vnuka",
-   "image": "",
-   "tagCategories": [
-    "cirkev"
-   ],
-   "categories": [
-    "cirkev"
-   ],
-   "feed": "farnost-troubsko",
-   "added": "2026-11-22T21:47:43.160Z"
-  },
-  {
    "id": "nezarazene-1uclek6",
    "source": "nezarazene",
    "title": "Adventní dílna s Monikou Stoklasovou",
@@ -5961,6 +5908,26 @@
    ],
    "hidden": true,
    "added": "2026-11-06T10:48:43.168Z"
+  },
+  {
+   "id": "nezarazene-4suete",
+   "source": "nezarazene",
+   "title": "Mše svatá",
+   "start": "2026-11-25T17:00:00.000Z",
+   "end": "2026-11-25T18:00:00.000Z",
+   "allDay": false,
+   "location": "Kaple Ostopovice",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
+   "description": "Sv. Kateřiny Alexandrijské, panny a mučednice\nÚmysl: za Josefa a Františku Pernických, děti, rodiče Burianovy, syna Zdeňka a vnuka",
+   "image": "",
+   "tagCategories": [
+    "cirkev"
+   ],
+   "categories": [
+    "cirkev"
+   ],
+   "feed": "farnost-troubsko",
+   "added": "2026-11-22T21:47:43.160Z"
   },
   {
    "id": "nezarazene-1p8xtg0",
