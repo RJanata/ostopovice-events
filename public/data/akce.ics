@@ -1614,23 +1614,14 @@ URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
-UID:obec-ox82l6@ostopovice-events
-DTSTAMP:20261217T203511Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:Betlémské světlo před kapličkou
-DESCRIPTION:Zdroj: Obec
-URL:https://www.ostopovice.cz/kalendar-akci/betlemske-svetlo-pred-kaplickou
-CATEGORIES:Obec
-END:VEVENT
-BEGIN:VEVENT
 UID:pripravovane-vdnv5i@ostopovice-events
 DTSTAMP:20261008T142643Z
 DTSTART:20261224T090000Z
 DTEND:20261224T103000Z
-SUMMARY:Betlémské světlo
+SUMMARY:Betlémské světlo před kapličkou
 LOCATION:Kaple sv. Jana Křtitele
-DESCRIPTION:Zdroj: Obec
+DESCRIPTION:Přineste si své lucerničky a odneste si domů Betlémské sv
+ ětlo.\n\nZdroj: Obec
 CATEGORIES:Církev,Pro děti
 END:VEVENT
 BEGIN:VEVENT

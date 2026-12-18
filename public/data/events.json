@@ -7241,7 +7241,8 @@
    "categories": [
     "obec"
    ],
-   "added": "2026-12-17T20:35:11.493Z"
+   "added": "2026-12-17T20:35:11.493Z",
+   "hidden": true
   },
   {
    "id": "svatky-1e99sf9",
@@ -7260,13 +7261,13 @@
   {
    "id": "pripravovane-vdnv5i",
    "source": "obec",
-   "title": "Betlémské světlo",
+   "title": "Betlémské světlo před kapličkou",
    "start": "2026-12-24T09:00:00.000Z",
    "end": "2026-12-24T10:30:00.000Z",
    "allDay": false,
    "location": "Kaple sv. Jana Křtitele",
    "url": "",
-   "description": "",
+   "description": "Přineste si své lucerničky a odneste si domů Betlémské světlo.",
    "image": "https://api.craz.cz/ostopovice-events/images/53bfed6e99cab4630a0c.webp",
    "icon": "candle",
    "tagCategories": [
@@ -7278,6 +7279,8 @@
     "deti"
    ],
    "added": "2026-10-08T14:26:43.000Z",
+   "originalTitle": "Betlémské světlo",
+   "originalDescription": "",
    "originalImage": "",
    "originalStart": "2026-12-24",
    "originalEnd": "2026-12-24",
