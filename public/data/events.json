@@ -2859,8 +2859,8 @@
    "categories": [
     "deti"
    ],
-   "added": "2026-10-12T20:49:02.880Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-12T20:49:02.880Z"
   },
   {
    "id": "knihovna-s3etba",
@@ -2944,8 +2944,8 @@
    "categories": [
     "deti"
    ],
-   "added": "2026-10-12T20:49:02.880Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-12T20:49:02.880Z"
   },
   {
    "id": "skola-7r5spe",
@@ -2961,8 +2961,8 @@
    "categories": [
     "deti"
    ],
-   "added": "2026-10-12T20:49:02.880Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-12T20:49:02.880Z"
   },
   {
    "id": "knihovna-1hielbe",
@@ -3029,8 +3029,8 @@
    "categories": [
     "vzdelavani"
    ],
-   "added": "2026-10-07T22:43:36.000Z",
-   "originalImage": "https://static.wixstatic.com/media/6e4a73_844158cb120744f1adca110551034ed7~mv2.jpg"
+   "originalImage": "https://static.wixstatic.com/media/6e4a73_844158cb120744f1adca110551034ed7~mv2.jpg",
+   "added": "2026-10-07T22:43:36.000Z"
   },
   {
    "id": "knihovna-57htld",
@@ -3260,8 +3260,8 @@
    "categories": [
     "deti"
    ],
-   "added": "2026-10-12T20:49:02.880Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-12T20:49:02.880Z"
   },
   {
    "id": "skola-18rk5l9",
@@ -3277,8 +3277,8 @@
    "categories": [
     "deti"
    ],
-   "added": "2026-10-12T20:49:02.880Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-12T20:49:02.880Z"
   },
   {
    "id": "knihovna-99mghm",
@@ -3749,9 +3749,26 @@
    "categories": [
     "cirkev"
    ],
-   "added": "2026-10-08T08:57:48.000Z",
    "feed": "farnost-troubsko",
-   "feedTag": true
+   "feedTag": true,
+   "added": "2026-10-08T08:57:48.000Z"
+  },
+  {
+   "id": "nezarazene-qi21ye",
+   "source": "nezarazene",
+   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
+   "start": "2026-10-07T16:30:00.000Z",
+   "end": "2026-10-07T16:30:00.000Z",
+   "allDay": false,
+   "location": "Restaurace U Volejníků",
+   "url": "https://www.facebook.com/events/1454231353296252",
+   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
+   "image": "",
+   "categories": [
+    "ostatni"
+   ],
+   "added": "2026-10-08T02:28:26.000Z",
+   "place": "u-volejniku"
   },
   {
    "id": "nezarazene-62g964",
@@ -3773,23 +3790,6 @@
     "sport"
    ],
    "added": "2026-10-08T02:14:18.000Z"
-  },
-  {
-   "id": "nezarazene-qi21ye",
-   "source": "nezarazene",
-   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
-   "start": "2026-10-07T16:30:00.000Z",
-   "end": "2026-10-07T16:30:00.000Z",
-   "allDay": false,
-   "location": "Restaurace U Volejníků",
-   "url": "https://www.facebook.com/events/1454231353296252",
-   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
-   "image": "",
-   "categories": [
-    "ostatni"
-   ],
-   "added": "2026-10-08T02:28:26.000Z",
-   "place": "u-volejniku"
   },
   {
    "id": "knihovna-nmnfay",
@@ -4615,9 +4615,9 @@
    "categories": [
     "cirkev"
    ],
-   "added": "2026-10-08T08:57:48.000Z",
    "feed": "farnost-troubsko",
-   "feedTag": true
+   "feedTag": true,
+   "added": "2026-10-08T08:57:48.000Z"
   },
   {
    "id": "nezarazene-17arpiu",
@@ -4882,9 +4882,9 @@
     "kultura",
     "cirkev"
    ],
-   "added": "2026-10-23T15:06:27.836Z",
    "note": "12:30 mše svatá v kapli | 14:00 přednáška",
-   "originalImage": "https://static.wixstatic.com/media/6e4a73_a5eda40abaa548c8aa6be24a10838267~mv2.png"
+   "originalImage": "https://static.wixstatic.com/media/6e4a73_a5eda40abaa548c8aa6be24a10838267~mv2.png",
+   "added": "2026-10-23T15:06:27.836Z"
   },
   {
    "id": "nezarazene-1twvpnd",
@@ -5031,8 +5031,8 @@
     "seniori",
     "obec"
    ],
-   "added": "2026-10-08T14:26:43.000Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-08T14:26:43.000Z"
   },
   {
    "id": "seniori-6n99bx",
@@ -5317,12 +5317,12 @@
    "categories": [
     "deti"
    ],
-   "added": "2026-10-28T09:38:45.482Z",
    "note": "Srdečně Vás zveme na charitativní polévku ve stodole! Naši druháčci pro Vás uvaří lahodnou krémovou zeleninovou polévku. Přineste si s sebou prosím vlastní oblíbený hrnek a lžičku — ušetříte nám práci a z Všeho vlastního hrníčku Vám bude chutnat lépe.",
    "originalLocation": "",
    "originalStart": "2026-11-16",
    "originalEnd": "2026-11-16",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-10-28T09:38:45.482Z"
   },
   {
    "id": "obec-o1n869",
@@ -5399,12 +5399,12 @@
     "kultura",
     "obec"
    ],
-   "added": "2026-11-06T11:01:38.483Z",
    "hidden": true,
    "note": "17:00 lampionový průvod (Kaple) | 17:30 pietní shromáždění (Pomník padlých) | 18:00 sousedské setkání (Knihovna) | 19:00 projekce dokumentu (Knihovna) | 4.-20.11. výstava (Stodola školy)",
    "originalStart": "2026-11-17",
    "originalEnd": "2026-11-17",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-11-06T11:01:38.483Z"
   },
   {
    "id": "knihovna-xruv7p",
@@ -5480,8 +5480,8 @@
     "tvoreni",
     "deti"
    ],
-   "added": "2026-10-27T20:43:48.297Z",
-   "originalEnd": "2026-11-19T17:00:00.000Z"
+   "originalEnd": "2026-11-19T17:00:00.000Z",
+   "added": "2026-10-27T20:43:48.297Z"
   },
   {
    "id": "knihovna-5a999r",
@@ -5497,8 +5497,8 @@
    "categories": [
     "kultura"
    ],
-   "added": "2026-10-14T20:12:52.748Z",
-   "originalImage": "https://static.wixstatic.com/media/6e4a73_4404004834cc4a61a711880180e3220a~mv2.jpg"
+   "originalImage": "https://static.wixstatic.com/media/6e4a73_4404004834cc4a61a711880180e3220a~mv2.jpg",
+   "added": "2026-10-14T20:12:52.748Z"
   },
   {
    "id": "sokol-5tjic",
@@ -5807,8 +5807,8 @@
     "vzdelavani",
     "seniori"
    ],
-   "added": "2026-10-25T14:23:35.477Z",
-   "originalImage": "https://static.wixstatic.com/media/6e4a73_b3fc27055c64446d93ad30fb0b3dbf60~mv2.jpg"
+   "originalImage": "https://static.wixstatic.com/media/6e4a73_b3fc27055c64446d93ad30fb0b3dbf60~mv2.jpg",
+   "added": "2026-10-25T14:23:35.477Z"
   },
   {
    "id": "seniori-s7skij",
@@ -5824,8 +5824,8 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "knihovna-86zh07",
@@ -5841,8 +5841,8 @@
    "categories": [
     "kultura"
    ],
-   "added": "2026-10-30T20:49:18.688Z",
-   "originalImage": "https://static.wixstatic.com/media/6e4a73_15a6e8c51c834d71990f69e38ca5890a~mv2.png"
+   "originalImage": "https://static.wixstatic.com/media/6e4a73_15a6e8c51c834d71990f69e38ca5890a~mv2.png",
+   "added": "2026-10-30T20:49:18.688Z"
   },
   {
    "id": "nezarazene-18htyay",
@@ -5889,6 +5889,27 @@
    "originalAllDay": true
   },
   {
+   "id": "nezarazene-1uclek6",
+   "source": "nezarazene",
+   "title": "Adventní dílna s Monikou Stoklasovou",
+   "start": "2026-11-25T17:00:00.000Z",
+   "end": "2026-11-25T17:00:00.000Z",
+   "allDay": false,
+   "location": "Knihovna Ostopovice",
+   "url": "https://www.facebook.com/Ostopovice/posts/pfbid02RBuQw1em38ib1Vj1rxDqaenoPeRPcJpAgeiJTSRFPKAh2qTjWeESYzKiZhwtfxq8l",
+   "description": "Výroba adventních věnců a vánočních dekorací. Nutná rezervace. Více informací na odkaze.",
+   "image": "",
+   "icon": "christmas-tree",
+   "tagCategories": [
+    "tvoreni"
+   ],
+   "categories": [
+    "tvoreni"
+   ],
+   "hidden": true,
+   "added": "2026-11-06T10:48:43.168Z"
+  },
+  {
    "id": "nezarazene-4suete",
    "source": "nezarazene",
    "title": "Mše svatá",
@@ -5907,27 +5928,6 @@
    ],
    "feed": "farnost-troubsko",
    "added": "2026-11-22T21:47:43.160Z"
-  },
-  {
-   "id": "nezarazene-1uclek6",
-   "source": "nezarazene",
-   "title": "Adventní dílna s Monikou Stoklasovou",
-   "start": "2026-11-25T17:00:00.000Z",
-   "end": "2026-11-25T17:00:00.000Z",
-   "allDay": false,
-   "location": "Knihovna Ostopovice",
-   "url": "https://www.facebook.com/Ostopovice/posts/pfbid02RBuQw1em38ib1Vj1rxDqaenoPeRPcJpAgeiJTSRFPKAh2qTjWeESYzKiZhwtfxq8l",
-   "description": "Výroba adventních věnců a vánočních dekorací. Nutná rezervace. Více informací na odkaze.",
-   "image": "",
-   "icon": "christmas-tree",
-   "tagCategories": [
-    "tvoreni"
-   ],
-   "categories": [
-    "tvoreni"
-   ],
-   "added": "2026-11-06T10:48:43.168Z",
-   "hidden": true
   },
   {
    "id": "nezarazene-1p8xtg0",
@@ -6016,8 +6016,8 @@
     "tvoreni",
     "deti"
    ],
-   "added": "2026-10-25T14:23:35.477Z",
-   "originalImage": "https://static.wixstatic.com/media/6e4a73_99e2858206eb428390f67247c185e960~mv2.jpg"
+   "originalImage": "https://static.wixstatic.com/media/6e4a73_99e2858206eb428390f67247c185e960~mv2.jpg",
+   "added": "2026-10-25T14:23:35.477Z"
   },
   {
    "id": "pripravovane-7nr8c",
@@ -6039,8 +6039,8 @@
     "kultura",
     "deti"
    ],
-   "added": "2026-10-08T00:13:17.000Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-08T00:13:17.000Z"
   },
   {
    "id": "obec-ja1cre",
@@ -6080,12 +6080,12 @@
     "deti",
     "kultura"
    ],
-   "added": "2026-10-28T09:38:45.482Z",
    "originalTitle": "Adventní jarmark",
    "originalLocation": "",
    "originalStart": "2026-11-29",
    "originalEnd": "2026-11-29",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-10-28T09:38:45.482Z"
   },
   {
    "id": "nezarazene-1ytvbob",
@@ -6184,9 +6184,9 @@
    "categories": [
     "deti"
    ],
-   "added": "2026-10-08T02:44:23.000Z",
    "originalImage": "",
-   "originalSource": "pripravovane"
+   "originalSource": "pripravovane",
+   "added": "2026-10-08T02:44:23.000Z"
   },
   {
    "id": "nezarazene-1wrxij5",
@@ -6642,8 +6642,8 @@
    "categories": [
     "kultura"
    ],
-   "added": "2026-10-08T14:26:43.000Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-08T14:26:43.000Z"
   },
   {
    "id": "obec-rp57wb",
@@ -6707,8 +6707,8 @@
     "kultura",
     "deti"
    ],
-   "added": "2026-10-15T20:22:35.004Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-15T20:22:35.004Z"
   },
   {
    "id": "obec-1fjtm9h",
@@ -6806,8 +6806,8 @@
     "kultura",
     "vzdelavani"
    ],
-   "added": "2026-11-07T11:05:25.278Z",
-   "originalImage": "https://static.wixstatic.com/media/6e4a73_4be36d9a65cf4a7e8e907f14358955d6~mv2.png"
+   "originalImage": "https://static.wixstatic.com/media/6e4a73_4be36d9a65cf4a7e8e907f14358955d6~mv2.png",
+   "added": "2026-11-07T11:05:25.278Z"
   },
   {
    "id": "nezarazene-1lkdjgr",
@@ -6844,12 +6844,12 @@
    "categories": [
     "obec"
    ],
-   "added": "2026-11-30T15:30:18.443Z",
    "originalTitle": "Zasedání zastupitelstva obce",
    "originalUrl": "",
    "originalStart": "2026-12-16T15:30:00.000Z",
    "originalEnd": "2026-12-16T15:30:00.000Z",
-   "originalSource": "nezarazene"
+   "originalSource": "nezarazene",
+   "added": "2026-11-30T15:30:18.443Z"
   },
   {
    "id": "nezarazene-plcdr",
@@ -6942,11 +6942,11 @@
     "deti",
     "obec"
    ],
-   "added": "2026-12-07T15:26:43.159Z",
    "originalLocation": "",
    "originalStart": "2026-12-19",
    "originalEnd": "2026-12-19",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-12-07T15:26:43.159Z"
   },
   {
    "id": "knihovna-fb3yam",
@@ -6985,8 +6985,8 @@
     "sport",
     "deti"
    ],
-   "added": "2026-12-08T22:37:45.097Z",
-   "originalSource": "nezarazene"
+   "originalSource": "nezarazene",
+   "added": "2026-12-08T22:37:45.097Z"
   },
   {
    "id": "nezarazene-73ui2g",
@@ -7044,8 +7044,8 @@
    "categories": [
     "obec"
    ],
-   "added": "2026-12-16T00:24:37.995Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-12-16T00:24:37.995Z"
   },
   {
    "id": "obec-1x2x11k",
@@ -7061,8 +7061,8 @@
    "categories": [
     "obec"
    ],
-   "added": "2026-12-16T00:24:37.995Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-12-16T00:24:37.995Z"
   },
   {
    "id": "skola-1xqjplu",
@@ -7096,11 +7096,11 @@
     "deti",
     "kultura"
    ],
-   "added": "2026-12-02T08:00:24.353Z",
    "hidden": true,
    "originalStart": "2026-12-21",
    "originalEnd": "2026-12-21",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-12-02T08:00:24.353Z"
   },
   {
    "id": "knihovna-l0efdh",
@@ -7156,10 +7156,10 @@
     "kultura",
     "deti"
    ],
-   "added": "2026-11-30T15:30:18.443Z",
    "originalStart": "2026-12-22",
    "originalEnd": "2026-12-22",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-11-30T15:30:18.443Z"
   },
   {
    "id": "nezarazene-mxxab3",
@@ -7202,9 +7202,9 @@
    "categories": [
     "cirkev"
    ],
-   "added": "2026-10-08T08:57:48.000Z",
    "feed": "farnost-troubsko",
-   "feedTag": true
+   "feedTag": true,
+   "added": "2026-10-08T08:57:48.000Z"
   },
   {
    "id": "nezarazene-1k4cikh",
@@ -7241,8 +7241,8 @@
    "categories": [
     "obec"
    ],
-   "added": "2026-12-17T20:35:11.493Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-12-17T20:35:11.493Z"
   },
   {
    "id": "svatky-1e99sf9",
@@ -7278,14 +7278,14 @@
     "cirkev",
     "deti"
    ],
-   "added": "2026-10-08T14:26:43.000Z",
    "originalTitle": "Betlémské světlo",
    "originalDescription": "",
    "originalImage": "",
    "originalStart": "2026-12-24",
    "originalEnd": "2026-12-24",
    "originalAllDay": true,
-   "originalSource": "pripravovane"
+   "originalSource": "pripravovane",
+   "added": "2026-10-08T14:26:43.000Z"
   },
   {
    "id": "svatky-1seqtp3",
@@ -7336,12 +7336,12 @@
     "cirkev",
     "kultura"
    ],
-   "added": "2026-11-16T03:00:36.548Z",
    "originalImage": "",
    "originalStart": "2026-12-26",
    "originalEnd": "2026-12-26",
    "originalAllDay": true,
-   "originalSource": "pripravovane"
+   "originalSource": "pripravovane",
+   "added": "2026-11-16T03:00:36.548Z"
   },
   {
    "id": "nezarazene-uhkgn9",
@@ -7421,9 +7421,9 @@
    "categories": [
     "cirkev"
    ],
-   "added": "2026-10-08T08:57:48.000Z",
    "feed": "farnost-troubsko",
-   "feedTag": true
+   "feedTag": true,
+   "added": "2026-10-08T08:57:48.000Z"
   },
   {
    "id": "nezarazene-6aq36l",
@@ -7504,11 +7504,11 @@
    "categories": [
     "sport"
    ],
-   "added": "2026-12-09T16:07:14.797Z",
    "note": "sraz u Sokolovny",
    "originalStart": "2027-01-01",
    "originalEnd": "2027-01-01",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-12-09T16:07:14.797Z"
   },
   {
    "id": "pripravovane-1w5yr9q",
@@ -7527,12 +7527,12 @@
    "categories": [
     "sport"
    ],
-   "added": "2026-11-16T02:53:16.979Z",
    "hidden": true,
    "note": "sraz u Sokolovny",
    "originalStart": "2027-01-01",
    "originalEnd": "2027-01-01",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-11-16T02:53:16.979Z"
   },
   {
    "id": "nezarazene-1dqs92g",
@@ -7634,9 +7634,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "nezarazene-1rj80xj",
@@ -7678,10 +7678,10 @@
     "deti",
     "cirkev"
    ],
-   "added": "2026-11-12T19:38:07.486Z",
    "originalTitle": "Tříkrálová sbírka",
    "originalImage": "https://craz.cz/cal/tri_kralove_2027.jpg",
-   "originalSource": "pripravovane"
+   "originalSource": "pripravovane",
+   "added": "2026-11-12T19:38:07.486Z"
   },
   {
    "id": "nezarazene-xchtjs",
@@ -7798,8 +7798,8 @@
    "categories": [
     "zabava"
    ],
-   "added": "2026-10-07T22:43:36.000Z",
-   "hidden": true
+   "hidden": true,
+   "added": "2026-10-07T22:43:36.000Z"
   },
   {
    "id": "knihovna-qt54mf",
@@ -7815,8 +7815,8 @@
    "categories": [
     "kultura"
    ],
-   "added": "2026-11-17T00:15:28.587Z",
-   "note": "Předprodej v síti [GoOut](https://goout.net/cs/pisu-kreslim-zaznamy-kazdodennosti/szjltpy/)."
+   "note": "Předprodej v síti [GoOut](https://goout.net/cs/pisu-kreslim-zaznamy-kazdodennosti/szjltpy/).",
+   "added": "2026-11-17T00:15:28.587Z"
   },
   {
    "id": "obec-n99b49",
@@ -7832,12 +7832,12 @@
    "categories": [
     "zabava"
    ],
-   "added": "2026-12-09T16:07:14.797Z",
    "note": "Předprodej vstupenek od 5.1. ve Sport Šenku.",
    "originalLocation": "",
    "originalStart": "2027-01-16",
    "originalEnd": "2027-01-16",
-   "originalAllDay": true
+   "originalAllDay": true,
+   "added": "2026-12-09T16:07:14.797Z"
   },
   {
    "id": "nezarazene-89bg6d",
@@ -8153,9 +8153,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-151pfly",
@@ -8382,9 +8382,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-qixv86",
@@ -8498,9 +8498,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "seniori-1vg2pxf",
@@ -8867,9 +8867,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "svatky-1jy7eop",
@@ -9109,9 +9109,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-1beoxjv",
@@ -9333,9 +9333,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-1dkhbnn",
@@ -9370,9 +9370,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-9e8v1n",
@@ -9440,9 +9440,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-1qgbc5a",
@@ -9510,9 +9510,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-8mppx6",
@@ -9605,9 +9605,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "seniori-13wrk4h",
@@ -9740,8 +9740,8 @@
    "categories": [
     "deti"
    ],
-   "added": "2026-11-16T03:00:36.548Z",
-   "originalImage": ""
+   "originalImage": "",
+   "added": "2026-11-16T03:00:36.548Z"
   },
   {
    "id": "seniori-1394qxk",
@@ -9757,9 +9757,9 @@
    "categories": [
     "seniori"
    ],
-   "added": "2026-11-04T23:15:22.171Z",
    "upcomingHidden": true,
-   "originalUpcomingHidden": null
+   "originalUpcomingHidden": null,
+   "added": "2026-11-04T23:15:22.171Z"
   },
   {
    "id": "pripravovane-505sqn",
@@ -9778,8 +9778,8 @@
    "categories": [
     "deti"
    ],
-   "added": "2026-11-16T03:00:36.548Z",
-   "originalLocation": "park na Osvobození"
+   "originalLocation": "park na Osvobození",
+   "added": "2026-11-16T03:00:36.548Z"
   },
   {
    "id": "seniori-ucaasa",
@@ -9833,8 +9833,8 @@
     "deti",
     "cirkev"
    ],
-   "added": "2026-11-19T13:12:30.445Z",
-   "originalSource": "pripravovane"
+   "originalSource": "pripravovane",
+   "added": "2026-11-19T13:12:30.445Z"
   },
   {
    "id": "svatky-1307yow",
