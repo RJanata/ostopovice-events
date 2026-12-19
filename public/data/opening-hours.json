@@ -570,18 +570,6 @@
  ],
  "exceptions": [
   {
-   "id": "xmxao17gp6cx",
-   "places": [
-    "u-volejniku"
-   ],
-   "from": "2026-12-04",
-   "to": "2026-12-04",
-   "hours": [
-    "11:00-14:00"
-   ],
-   "note": "odpoledne uzavřená společnost"
-  },
-  {
    "id": "xmxao1kjciph",
    "places": [
     "u-volejniku"
