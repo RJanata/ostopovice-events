@@ -19,38 +19,6 @@ URL:https://www.ostopovice.cz/kalendar-akci/oznameni-o-zmene-oteviraci-doby
 CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT
-UID:knihovna-zvngm@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20261022T130000Z
-DTEND:20261022T150000Z
-SUMMARY:Knihovna dětem
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
- ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
- jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
- knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
- st.\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
- nihovna-detem-2026-10-22-15-00
-CATEGORIES:Pro děti
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovna-1dbi5jj@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20261022T160000Z
-DTEND:20261022T173000Z
-SUMMARY:Jak s bobrem po dobrém (i po zlém)
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Bobři poskytují v naší poničené zemědělské krajině v
- ýznamné ekologické služby. S ohledem na potřeby člověka ovšem hled
- áme rovnováhu pro to\, kde je činnost bobra přijatelná a kde nikoliv.
-  Přednáší znalec v oboru ochrany přírody Vlastimil Kostkan.\n\nZdroj
- : Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/j
- ak-s-bobrem-po-dobrem-i-po-zlem
-CATEGORIES:Vzdělávání
-END:VEVENT
-BEGIN:VEVENT
 UID:knihovna-178aiil@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20261023T063000Z
@@ -1534,13 +1502,14 @@ URL:https://www.ostopovice.cz/odpadove-hospodarstvi
 CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT
-UID:nezarazene-18rc5up@ostopovice-events
-DTSTAMP:20261008T085748Z
+UID:nezarazene-vghnh3@ostopovice-events
+DTSTAMP:20261221T230242Z
 DTSTART:20261223T170000Z
 DTEND:20261223T180000Z
 SUMMARY:Mše svatá
-LOCATION:Kaple sv. Jana Křtitele
-DESCRIPTION:Zdroj: Nezařazené
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Sv. Jana Kentského\, kněze\nÚmysl: za Jana a Anežku Kratoch
+ vílovy a duše v očistci\n\nZdroj: Nezařazené
 URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
 CATEGORIES:Církev
 END:VEVENT
@@ -1791,10 +1760,10 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/e
 CATEGORIES:Vzdělávání,Pro děti
 END:VEVENT
 BEGIN:VEVENT
-UID:knihovna-zx6lkx@ostopovice-events
+UID:knihovna-fotkl0@ostopovice-events
 DTSTAMP:20261008T021418Z
-DTSTART:20270111T180000Z
-DTEND:20270111T190000Z
+DTSTART:20270111T190000Z
+DTEND:20270111T200000Z
 SUMMARY:Pilates & zdravá záda
 LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
 DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
@@ -1803,7 +1772,7 @@ DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
  á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
  zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
- ilates-zdrava-zada-2027-01-11-19-00
+ ilates-zdrava-zada-2027-01-11-20-00
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT

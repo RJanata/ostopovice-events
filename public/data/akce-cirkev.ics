@@ -195,13 +195,14 @@ URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
 CATEGORIES:Církev
 END:VEVENT
 BEGIN:VEVENT
-UID:nezarazene-18rc5up@ostopovice-events
-DTSTAMP:20261008T085748Z
+UID:nezarazene-vghnh3@ostopovice-events
+DTSTAMP:20261221T230242Z
 DTSTART:20261223T170000Z
 DTEND:20261223T180000Z
 SUMMARY:Mše svatá
-LOCATION:Kaple sv. Jana Křtitele
-DESCRIPTION:Zdroj: Nezařazené
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Sv. Jana Kentského\, kněze\nÚmysl: za Jana a Anežku Kratoch
+ vílovy a duše v očistci\n\nZdroj: Nezařazené
 URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
 CATEGORIES:Církev
 END:VEVENT

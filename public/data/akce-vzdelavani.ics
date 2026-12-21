@@ -8,22 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:knihovna-1dbi5jj@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20261022T160000Z
-DTEND:20261022T173000Z
-SUMMARY:Jak s bobrem po dobrém (i po zlém)
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Bobři poskytují v naší poničené zemědělské krajině v
- ýznamné ekologické služby. S ohledem na potřeby člověka ovšem hled
- áme rovnováhu pro to\, kde je činnost bobra přijatelná a kde nikoliv.
-  Přednáší znalec v oboru ochrany přírody Vlastimil Kostkan.\n\nZdroj
- : Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/j
- ak-s-bobrem-po-dobrem-i-po-zlem
-CATEGORIES:Vzdělávání
-END:VEVENT
-BEGIN:VEVENT
 UID:knihovna-12f8nmf@ostopovice-events
 DTSTAMP:20261007T224336Z
 DTSTART:20261103T170000Z
