@@ -196,15 +196,18 @@
    * Důležitá akce (#dulezite — svoz odpadu) jako žlutý pruh na stránce Otevírací doby (Dnes/Zítra):
    * ikona a název od začátku řádku, bez sloupce s časem, zdroje, kategorií a ikonky odkazu.
    */
-  function importantCard(e, day) {
+  function importantCard(e, day, { marks = false, footer = '', actions = '' } = {}) {
     const time = timeLabel(e, day);
-    const text = `${time ? `<span class="event-strip__time">${time}</span>` : ''}${escapeHtml(e.title)}`;
+    const name = marks ? `<span data-edit="title">${escapeHtml(e.title)}</span>` : escapeHtml(e.title);
+    const text = `${time ? `<span class="event-strip__time"${marks ? ' data-edit="when"' : ''}>${time}</span>` : ''}${name}`;
     const title = e.url ? `<a href="${escapeHtml(e.url)}" target="_blank" rel="noopener">${text}</a>` : `<span>${text}</span>`;
     const classes = ['event-strip', e.cancelled && 'event--cancelled', e._last < ctx.today && 'event--past'].filter(Boolean).join(' ');
     return `
-      <article class="${classes}">
+      <article class="${classes}${marks ? ' event--marks' : ''}">
+        ${actions ? `<div class="event__aside">${actions}</div>` : ''}
         <h3 class="event-strip__title">${eventIcon(e)}${title}</h3>
-        ${e.note ? `<p class="event__note">${linkify(e.note)}</p>` : ''}
+        ${e.note ? `<p class="event__note"${marks ? ' data-edit="note"' : ''}>${linkify(e.note)}</p>` : ''}
+        ${footer}
       </article>`;
   }
 
@@ -218,9 +221,13 @@
    * edit: karta v editoru správy akcí (js/admin.js) — části mají data-edit="pole", název není odkaz
    * (odkaz má vlastní tlačítko), podrobnosti jsou rozbalené a chybějící části nabídne řádek „+ …“.
    */
-  function eventCard(e, day, { withDate = false, calendarLink = false, edit = false } = {}) {
-    if (e.important && !withDate && !edit) return importantCard(e, day);
-    const field = (name) => (edit ? ` data-edit="${name}"` : '');
+  // marks: části karty označené jako v editoru (data-edit), ale bez úprav — seznam ve správě je obarví
+  // (ručně změněné oranžově); footer: HTML na konec textu karty (štítky a tlačítko Upravit ve správě)
+  // actions: tlačítka vpravo nahoře v kartě (správa akcí: Upravit, v editoru Uložit/Zrušit/Vrátit)
+  function eventCard(e, day, { withDate = false, calendarLink = false, edit = false, marks = false, footer = '', actions = '' } = {}) {
+    if (e.important && !withDate && !edit) return importantCard(e, day, { marks, footer, actions });
+    const field = (name) => (edit || marks ? ` data-edit="${name}"` : '');
+    const titleText = marks ? `<span${field('title')}>${escapeHtml(e.title)}</span>` : escapeHtml(e.title);
     const source = eventSource(e, { name: e.source, color: '#888', icon: 'test.svg' });
     const tags = e.categories
       .map((id) => ctx.categoriesById[id])
@@ -232,10 +239,10 @@
     const title = edit
       ? `<span${field('title')}>${escapeHtml(e.title)}</span>${e.url ? `<button type="button" class="event__edit-link"${field('url')} title="Odkaz: ${escapeHtml(e.url)}" aria-label="Upravit odkaz">${ICON_LINK}</button>` : ''}`
       : e.url
-        ? `<a href="${escapeHtml(e.url)}" target="_blank" rel="noopener">${escapeHtml(e.title)}${calendarLink || ctx.isEmbed ? '' : `⁠${ICON_LINK}`}</a>`
+        ? `<a href="${escapeHtml(e.url)}" target="_blank" rel="noopener">${titleText}${calendarLink || ctx.isEmbed ? '' : `⁠${ICON_LINK}`}</a>`
         : calendarLink
-          ? `<a href="./#d=${escapeHtml(day)}" title="Zobrazit v kalendáři akcí">${escapeHtml(e.title)}</a>`
-          : escapeHtml(e.title);
+          ? `<a href="./#d=${escapeHtml(day)}" title="Zobrazit v kalendáři akcí">${titleText}</a>`
+          : titleText;
     // akce z oficiálního zdroje: „(i Nezařazené / Připravované)“ nepsat, neoficiální akci nahradila
     const alsoIn = (e.alsoIn || [])
       .filter((id) => isUnofficial(source) || !isUnofficial(ctx.sourcesById[id]))
@@ -244,7 +251,7 @@
     const hasDescription = e.description && (edit || normalize(e.description) !== normalize(e.title));
     const description = hasDescription
       ? `<details class="event__details"${edit ? ' open' : ''}><summary>Podrobnosti</summary><p${field('description')}>${linkify(e.description)}</p></details>` : '';
-    const classes = ['event', e.important && 'event--important', e.cancelled && 'event--cancelled', e._last < ctx.today && 'event--past', withDate && 'event--dated', e.image && 'event--image', edit && 'event--edit'].filter(Boolean).join(' ');
+    const classes = ['event', e.important && 'event--important', e.cancelled && 'event--cancelled', e._last < ctx.today && 'event--past', withDate && 'event--dated', e.image && 'event--image', edit && 'event--edit', marks && 'event--marks'].filter(Boolean).join(' ');
     // editor: celodenní jednodenní akce čas nemá → aspoň popisek, ať je na co kliknout
     const time = timeLabel(e, day) || (edit ? '<span class="when"><span class="when__from event__edit-empty">celý den</span></span>' : '');
     const missing = edit ? [
@@ -259,10 +266,10 @@
       <article class="${classes}" style="--icon-color:${escapeHtml(source.color)}">
         <div class="event__time"${field('when')}>${withDate ? dateBadge(e) : ''}${time}</div>
         <div class="event__body">
-          ${ctx.icsLinks && !edit ? `<div class="event__aside">
-            <button type="button" class="event__ics" data-ics-event="${escapeHtml(e.id)}" title="Stáhnout akci do kalendáře" aria-label="Stáhnout akci do kalendáře">
+          ${(ctx.icsLinks && !edit) || actions ? `<div class="event__aside">${actions}
+            ${ctx.icsLinks && !edit ? `<button type="button" class="event__ics" data-ics-event="${escapeHtml(e.id)}" title="Stáhnout akci do kalendáře" aria-label="Stáhnout akci do kalendáře">
               <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M12 12.5v5M9.5 15l2.5 2.5 2.5-2.5"/></svg>
-            </button>
+            </button>` : ''}
           </div>` : ''}
           <h3 class="event__title">${eventIcon(e)}${title}</h3>
           ${edit ? `<div class="event__when"${field('when')}>${time}</div>` : mobileWhen(e, day)}
@@ -274,6 +281,7 @@
           ${e.note ? `<p class="event__note"${field('note')}>${linkify(e.note)}</p>` : ''}
           ${description}
           ${missing.length ? `<div class="event__edit-add">${missing.map(([name, label]) => `<button type="button"${field(name)}>+ ${label}</button>`).join('')}</div>` : ''}
+          ${footer}
         </div>
         ${imageThumb(e, ctx.isEmbed ? 400 : 200, edit)}
       </article>`;
@@ -310,13 +318,15 @@
 
   // size: zmenšenina náhledu (Wix); ve vložené verzi je náhled 200 px široký a vysoký jako řádek → větší
   // edit: v editoru správy klik na náhled obrázek upravuje (data-edit), neotevírá
+  // imageOffset (admin): náhled ukazuje plakát od tohoto místa (% výšky obrázku), jinak od horního okraje
   function imageThumb(e, size = 200, edit = false) {
     if (!e.image) return '';
+    const offset = Number(e.imageOffset) > 0 ? ` style="--img-offset:${Math.min(Number(e.imageOffset), 100)}"` : '';
     if (edit) {
-      return `<button type="button" class="event__image" data-edit="image" title="Upravit obrázek" aria-label="Upravit obrázek">`
-        + `<img src="${escapeHtml(imageUrl(e.image, size))}" alt="" decoding="async" referrerpolicy="no-referrer"></button>`;
+      return `<button type="button" class="event__image" data-edit="image"${offset} title="Upravit obrázek (tažením myší posunete výřez)" aria-label="Upravit obrázek">`
+        + `<img src="${escapeHtml(imageUrl(e.image, size))}" alt="" draggable="false" decoding="async" referrerpolicy="no-referrer"></button>`;
     }
-    return `<button type="button" class="event__image" data-image="${escapeHtml(imageUrl(e.image, 1600))}" data-image-title="${escapeHtml(e.title)}" title="Zobrazit obrázek" aria-label="Zobrazit obrázek k akci">`
+    return `<button type="button" class="event__image"${offset} data-image="${escapeHtml(imageUrl(e.image, 1600))}" data-image-title="${escapeHtml(e.title)}" title="Zobrazit obrázek" aria-label="Zobrazit obrázek k akci">`
       + `<img src="${escapeHtml(imageUrl(e.image, size))}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></button>`;
   }
 
@@ -324,6 +334,86 @@
   // ikona místa: klasický „pin“ (obrácená kapka) místo emoji 📍
   const ICON_PIN = '<svg class="pin-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21.5s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
   const ICON_LINK = '<svg class="link-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg>';
+
+  // ---------- Den ve výpisu akcí (seznam pod kalendářem, úvod obce, správa akcí) ----------
+
+  function compareEvents(a, b) {
+    if (a.allDay !== b.allDay) return a.allDay ? -1 : 1;
+    return String(a.start).localeCompare(String(b.start)) || a.title.localeCompare(b.title, 'cs');
+  }
+
+  /** Nadpis dne: Dnes/Zítra/Včera, datum, svátek, prodejny nad 200 m² a upozornění (Silvestr). */
+  function dayHeading(day, holidays) {
+    const today = ctx.today;
+    let relative = '';
+    if (day === today) relative = 'Dnes';
+    else if (day === addDays(today, 1)) relative = 'Zítra';
+    else if (day === addDays(today, -1)) relative = 'Včera';
+    const sameYear = day.slice(0, 4) === today.slice(0, 4);
+    const label = formatDay(day, { weekday: 'long', day: 'numeric', month: 'long', ...(sameYear ? {} : { year: 'numeric' }) });
+    const holiday = holidays.get(day);
+    const weekend = keyToDate(day).getUTCDay() % 6 === 0;
+    return `<h2 class="day__heading${weekend || holiday ? ' day__heading--off' : ''}">
+        ${relative ? `<span class="day__relative">${relative}</span>` : ''}
+        <span>${escapeHtml(label.charAt(0).toUpperCase() + label.slice(1))}</span>
+        ${holiday ? `<span class="day__holiday">${escapeHtml(holiday.join(' · '))}</span>` : ''}
+        ${shopsBadge(day, holiday)}${noticeBadge(day)}
+      </h2>`;
+  }
+
+  /** U státního svátku: mají prodejny nad 200 m² otevřeno, nebo zavřeno (opening-hours-core.js). */
+  function shopsBadge(day, holiday) {
+    const shops = window.OpeningHours?.bigShops(day, holiday);
+    if (!shops) return '';
+    return `<span class="day__shops${shops.closed ? ' day__shops--closed' : ''}${shops.notice ? ' day__shops--notice' : ''}" title="Zákon o prodejní době: obchody s prodejní plochou nad 200 m²">${escapeHtml(shops.text)}</span>`;
+  }
+
+  /** Žluté upozornění ke dni, který není svátek (Silvestr: prodejny mají zkrácenou otevírací dobu). */
+  function noticeBadge(day) {
+    const notice = window.OpeningHours?.dayNotice(day);
+    if (!notice) return '';
+    return `<span class="day__holiday">${escapeHtml(notice.label)}</span><span class="day__shops day__shops--notice">${escapeHtml(notice.text)}</span>`;
+  }
+
+  /** Štítek sbalené skupiny akcí (Pravidelné, Dlouhodobé); počet jen když jich je víc než jedna. */
+  function groupLabel(name, count) {
+    return `<span class="day__group-label">${name}${count > 1 ? `<span class="day__group-count">${count}</span>` : ''}</span>`;
+  }
+
+  /**
+   * Karty akcí jednoho dne. Pravidelné akce (cvičení, kurzy…) jsou sbalené do jednoho řádku na konci
+   * dne. open: skupina rozbalená (hledání na webu, správa akcí); card: vlastní vykreslení karty
+   * (správa akcí přidává tlačítko Upravit), jinak eventCard.
+   */
+  function dayEvents(list, day, cardOptions = {}, { open = false, card = eventCard } = {}) {
+    const sorted = [...list].sort(compareEvents);
+    // důležité akce (#dulezite — svoz odpadu) první a zvýrazněné, i pravidelné (ve skupině by zapadly)
+    const important = sorted.filter((e) => e.important);
+    const single = sorted.filter((e) => !e.recurring && !e.important);
+    const regular = sorted.filter((e) => e.recurring && !e.important);
+    let html = [...important, ...single].map((e) => card(e, day, cardOptions)).join('');
+    if (regular.length) {
+      const names = [...new Set(regular.map((e) => e.title))].join(', ');
+      html += `<details class="day__regular"${open ? ' open' : ''}>
+          <summary>${groupLabel('Pravidelné', regular.length)}<span class="day__group-names">${escapeHtml(names)}</span></summary>
+          ${regular.map((e) => card(e, day, cardOptions)).join('')}
+        </details>`;
+    }
+    return html;
+  }
+
+  /**
+   * Sbalený řádek s dlouhodobými akcemi (výstavy…), které probíhají už na začátku seznamu
+   * (běžně dnes). Ty, které začnou později, jsou v seznamu u dne, kdy začínají.
+   */
+  function longEventsBlock(events, from, { open = false, card = eventCard } = {}) {
+    const list = events.filter((e) => e._long && e._first <= from && e._last >= from).sort(compareEvents);
+    if (!list.length) return '';
+    return `<details class="day__regular day__long"${open ? ' open' : ''}>
+        <summary>${groupLabel('Dlouhodobé', list.length)}<span class="day__group-names">${escapeHtml(list.map((e) => e.title).join(', '))}</span></summary>
+        ${list.map((e) => card(e, from)).join('')}
+      </details>`;
+  }
 
   window.EventCard = {
     configure,
@@ -353,6 +443,11 @@
     fitThumb,
     dropThumb,
     imageThumb,
+    compareEvents,
+    dayHeading,
+    groupLabel,
+    dayEvents,
+    longEventsBlock,
     ICON_PIN,
     ICON_LINK,
     LONG_EVENT_DAYS,

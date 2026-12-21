@@ -328,6 +328,7 @@ function effective(e) {
     location: 'location' in changes ? changes.location : baseLocation(e),
     description: 'description' in changes ? changes.description : baseDescription(e),
     image: 'image' in changes ? changes.image : baseImage(e),
+    imageOffset: Number(changes.imageOffset) || 0,
     url: 'url' in changes ? changes.url : baseUrl(e),
     place: 'place' in changes ? changes.place : basePlace(e),
     source: 'source' in changes ? changes.source : autoSource(e),
@@ -346,6 +347,7 @@ function isUnpublished(e, eff = effective(e)) {
     || !same(eff.location, e.location)
     || !same(eff.description, e.description)
     || !same(eff.image, e.image)
+    || eff.imageOffset !== (Number(e.imageOffset) || 0)
     || !same(eff.url, e.url)
     || !same(eff.place, e.place)
     || (sourcesById[baseSource(e)]?.unofficial && eff.source !== e.source)
@@ -364,10 +366,6 @@ function seriesCount(e) {
 
 // ---------- Seznam ----------
 
-/** Ručně změněná část akce: oranžově, v bublině původní hodnota ze zdroje. */
-const edited = (changed, original) => (changed
-  ? ` class="is-edited" title="${escapeHtml(original ? `Upraveno ručně, původně: ${original}` : 'Upraveno ručně')}"`
-  : '');
 const LONG_LABELS = { true: 'tenká čára', false: 'plný pruh', null: 'zobrazení automaticky' };
 
 function renderList() {
@@ -392,59 +390,134 @@ function renderList() {
     return;
   }
 
-  $('admin-list').innerHTML = rows.map((e) => {
+  // výpis stejně jako pod kalendářem (js/event-card.js): po dnech s nadpisy, dlouhodobé probíhající na
+  // začátku zvlášť, pravidelné ve skupině na konci dne — skupiny tu jsou rozbalené
+  const events = rows.map((e) => effectiveEvent(e));
+  const from = upcomingOnly ? today : events.reduce((min, ev) => (ev._first < min ? ev._first : min), today);
+  const byDay = new Map();
+  for (const ev of events) {
+    if (ev._last < from) continue;
+    // dlouhodobá probíhající na začátku je v bloku Dlouhodobé; vícedenní jen jednou (první zobrazený den)
+    if (ev._long && ev._first <= from) continue;
+    const day = ev._first < from ? from : ev._first;
+    if (!byDay.has(day)) byDay.set(day, []);
+    byDay.get(day).push(ev);
+  }
+  const holidays = holidayLabels();
+  const options = { open: true, card: adminCard };
+  $('admin-list').innerHTML = EventCard.longEventsBlock(events, from, options)
+    + [...byDay.keys()].sort().map((day) => `<section class="day">${EventCard.dayHeading(day, holidays)}`
+      + `${EventCard.dayEvents(byDay.get(day), day, {}, options)}</section>`).join('');
+
+  // ručně změněné části oranžově (původní hodnota v bublině), náhledy plakátů jako na webu
+  $('admin-list').querySelectorAll('.admin-row:not(.admin-row--editing)').forEach((row) => {
+    const e = data.events.find((x) => x.id === row.dataset.id);
     const eff = effective(e);
-    const src = sourcesById[eff.source] || sourcesById[e.source] || { name: e.source };
-    const sourceMoved = eff.source !== baseSource(e);
-    const tags = eff.categories
-      .map((id) => categories.find((c) => c.id === id))
-      .filter(Boolean)
-      .map((c) => `<span class="tag" style="--chip-color:${escapeHtml(c.color)}">${categoryIcon(c)}${escapeHtml(c.label)}</span>`)
-      .join('');
-    const badges = [
-      eff.changed && `<span class="admin-badge admin-badge--changed">upraveno${lastEdit(e) ? `: ${escapeHtml(lastEdit(e))}` : ''}</span>`,
-      eff.hidden && '<span class="admin-badge admin-badge--hidden">skryto</span>',
-      isUnpublished(e, eff) && '<span class="admin-badge admin-badge--pending">čeká na přegenerování webu</span>',
-    ].filter(Boolean).join(' ');
-    const ch = eff.changes;
-    const renamed = eff.title !== baseTitle(e) ? `<span>původně: ${escapeHtml(baseTitle(e))}</span>` : '';
-    const placeEdited = 'location' in ch && ch.location !== baseLocation(e);
-    const placeText = eff.location || (placeEdited ? 'místo odebráno' : '');
-    const place = placeText
-      ? `<span${edited(placeEdited, baseLocation(e) || 'bez místa')}>${ICON_PIN}${escapeHtml(placeText)}</span>`
-      : '';
-    const imageEdited = 'image' in ch && ch.image !== baseImage(e);
-    const image = imageEdited
-      ? `<span${edited(true, baseImage(e) || 'bez obrázku')}>${eff.image ? 'vlastní obrázek' : 'obrázek odebrán'}</span>`
-      : '';
-    const display = 'long' in ch ? `<span${edited(true)}>${LONG_LABELS[ch.long]}</span>` : '';
-    const details = 'description' in ch && ch.description !== baseDescription(e)
-      ? `<span${edited(true, baseDescription(e) || 'bez podrobností')}>${eff.description ? 'vlastní podrobnosti' : 'podrobnosti odebrány'}</span>`
-      : '';
-    const placeName = (id) => (id ? placesById[id]?.name || id : 'bez podniku');
-    const venue = 'place' in ch && ch.place !== basePlace(e)
-      ? `<span${edited(true, placeName(basePlace(e)))}>${escapeHtml(placeName(ch.place))}</span>` : '';
-    const urlEdited = 'url' in ch && ch.url !== baseUrl(e);
-    const link = urlEdited
-      ? `<span${edited(true, baseUrl(e) || 'bez odkazu')}>${eff.url ? `<a href="${escapeHtml(eff.url)}" target="_blank" rel="noopener">vlastní odkaz ↗</a>` : 'odkaz odebrán'}</span>`
-      : baseUrl(e) ? `<a href="${escapeHtml(baseUrl(e))}" target="_blank" rel="noopener">původní akce ↗</a>` : '';
-    const moved = formatWhen(eff.when) !== formatWhen(baseWhen(e)) ? `<span>původně: ${escapeHtml(formatWhen(baseWhen(e)))}</span>` : '';
-    return `<div class="admin-row${eff.hidden ? ' admin-row--hidden' : ''}" data-id="${escapeHtml(e.id)}">
-        <div class="admin-row__date"><span${edited(moved, formatWhen(baseWhen(e)))}>${escapeHtml(formatWhen(eff.when))}</span></div>
-        <div>
-          <div class="admin-row__title"><span${edited(renamed, baseTitle(e))}>${escapeHtml(eff.title)}</span></div>
-          <div class="admin-row__meta">
-            <span${edited(sourceMoved, sourcesById[baseSource(e)]?.name)}>${escapeHtml(src.name)}</span>${place}<span class="event__tags${ch.categories ? ' is-edited' : ''}"${ch.categories ? ' title="Kategorie upravené ručně"' : ''}>${tags}</span>${venue}${image}${details}${display}${renamed}${moved}${link}${badges}
-          </div>
-          ${eff.note ? `<div class="admin-row__note"><span${edited(eff.note !== baseNote(e), baseNote(e))}>${escapeHtml(eff.note)}</span></div>` : ''}
-        </div>
-        <button type="button" class="button button--small button--ghost" data-action="edit"${editor ? '' : ' disabled title="Nejdřív se přihlaste"'}>Upravit</button>
-        ${editingId === e.id ? '<div class="admin-edit-slot"></div>' : ''}
-      </div>`;
-  }).join('');
+    markEdited(row.firstElementChild, e, {
+      ...eff,
+      customCategories: Boolean(eff.changes.categories),
+    });
+    const img = row.querySelector('.event__image img');
+    if (img) {
+      img.addEventListener('load', () => EventCard.fitThumb(img));
+      img.addEventListener('error', () => EventCard.dropThumb(img));
+    }
+  });
 
   const slot = document.querySelector('.admin-edit-slot');
   if (slot) mountEditor(slot, data.events.find((e) => e.id === editingId));
+}
+
+/** Karta akce v seznamu: jako na webu, vpravo nahoře Upravit, dole štítky (upraveno, skryto…). */
+function adminCard(ev, day) {
+  if (editingId === ev.id) {
+    // upravovaná akce: editor (náhled akce s poli + nastavení)
+    return `<div class="admin-row admin-row--editing" data-id="${escapeHtml(ev.id)}"><div class="admin-edit-slot"></div></div>`;
+  }
+  const e = data.events.find((x) => x.id === ev.id);
+  const eff = effective(e);
+  const badges = [
+    eff.changed && `<span class="admin-badge admin-badge--changed">upraveno${lastEdit(e) ? `: ${escapeHtml(lastEdit(e))}` : ''}</span>`,
+    eff.hidden && '<span class="admin-badge admin-badge--hidden">skryto</span>',
+    'long' in eff.changes && `<span class="admin-badge">${LONG_LABELS[eff.changes.long]}</span>`,
+    eff.upcomingHidden && '<span class="admin-badge">mimo úvod obce</span>',
+    isUnpublished(e, eff) && '<span class="admin-badge admin-badge--pending">čeká na přegenerování webu</span>',
+  ].filter(Boolean).join(' ');
+  const footer = badges ? `<div class="admin-card__badges">${badges}</div>` : '';
+  const actions = `<span class="admin-card__actions"><button type="button" class="button button--small button--ghost" data-action="edit"${editor ? '' : ' disabled title="Nejdřív se přihlaste"'}>Upravit</button></span>`;
+  return `<div class="admin-row${eff.hidden ? ' admin-row--hidden' : ''}" data-id="${escapeHtml(ev.id)}">
+      ${EventCard.eventCard(ev, day, { marks: true, footer, actions })}
+    </div>`;
+}
+
+/** Popisky dní ze zdrojů typu dayLabel (státní svátky) pro nadpisy dnů — jako v kalendáři. */
+function holidayLabels() {
+  const map = new Map();
+  for (const e of data.events) {
+    if (sourcesById[e.source]?.display !== 'dayLabel') continue;
+    for (const d of EventCard.eventDays(EventCard.prepareEvent({ ...e }))) {
+      if (!map.has(d)) map.set(d, []);
+      if (!map.get(d).includes(e.title)) map.get(d).push(e.title);
+    }
+  }
+  return map;
+}
+
+/** Akce s ručními úpravami tak, jak bude na webu (pro kartu v seznamu). */
+function effectiveEvent(e, eff = effective(e)) {
+  const ev = {
+    ...e,
+    title: eff.title,
+    url: eff.url,
+    image: eff.image,
+    imageOffset: eff.imageOffset,
+    location: eff.location,
+    note: eff.note,
+    description: eff.description,
+    source: eff.source,
+    place: eff.place,
+    categories: eff.categories,
+    start: eff.when.start,
+    end: eff.when.end,
+    allDay: eff.when.allDay,
+    long: eff.long,
+    hidden: false,
+  };
+  if (ev.source !== e.source) delete ev.feed;
+  return EventCard.prepareEvent(ev);
+}
+
+/**
+ * Ručně změněné části karty oranžově, v bublině (title) původní hodnota ze zdroje.
+ * v = hodnoty akce (koncept v editoru, nebo uložené úpravy v seznamu): title, location, note,
+ * description, image, imageOffset, url, when, source, place, customCategories.
+ */
+function markEdited(card, e, v) {
+  const mark = (name, changed, original) => {
+    if (!changed) return;
+    const text = `Upraveno ručně, původně: ${original}`;
+    const selector = name === 'image' ? '.event__image, [data-edit="image"]' : `[data-edit="${name}"]`;
+    card.querySelectorAll(selector).forEach((el) => {
+      el.classList.add('is-edited');
+      el.title = el.title ? `${el.title}\n${text}` : text;
+    });
+  };
+  const changed = (name, base) => (v[name] || '').trim() !== base;
+  mark('title', (v.title || '').trim() && changed('title', baseTitle(e)), baseTitle(e));
+  mark('location', changed('location', baseLocation(e)), baseLocation(e) || 'bez místa');
+  mark('note', changed('note', baseNote(e)), baseNote(e) || 'bez poznámky');
+  mark('description', changed('description', baseDescription(e)), baseDescription(e) ? 'text ze zdroje (lze vrátit)' : 'bez podrobností');
+  mark('image', changed('image', baseImage(e)), baseImage(e) || 'bez obrázku');
+  mark('image', (v.image || '').trim() && v.imageOffset > 0, 'výřez od horního okraje');
+  mark('url', changed('url', baseUrl(e)), baseUrl(e) || 'bez odkazu');
+  const base = baseWhen(e);
+  mark('when', WHEN_FIELDS.some((f) => !sameValue(v.when[f], base[f])), formatWhen(base));
+  const sourceName = (id) => sourcesById[id]?.name || id;
+  const placeName = (id) => (id ? placesById[id]?.name || id : 'žádný');
+  mark('source', v.source !== baseSource(e) || v.place !== basePlace(e),
+    `${sourceName(baseSource(e))}${basePlace(e) ? ` (${placeName(basePlace(e))})` : ''}`);
+  const autoNames = e.categories.map((id) => categories.find((c) => c.id === id)?.label || id).join(', ');
+  mark('categories', v.customCategories, `automaticky: ${autoNames || 'žádné'}`);
 }
 
 // ---------- Úprava: editor ve tvaru karty ----------
@@ -457,6 +530,11 @@ function renderList() {
  */
 
 const URL_PATTERN = /^https?:\/\/\S+$/i;
+const EDITOR_ACTIONS = `<span class="admin-card__actions">
+    <button type="button" class="button button--small" data-action="save">Uložit</button>
+    <button type="button" class="button button--small button--ghost" data-action="cancel">Zrušit</button>
+    <button type="button" class="link-button admin-reset" data-action="reset" title="Zahodit všechny ruční úpravy akce">Vrátit původní stav</button>
+  </span>`;
 const INLINE_FIELDS = ['title', 'location', 'note', 'description'];
 const INLINE_PLACEHOLDERS = {
   title: 'Název akce',
@@ -479,6 +557,7 @@ function mountEditor(slot, e) {
     title: eff.title,
     url: eff.url,
     image: eff.image,
+    imageOffset: eff.imageOffset,
     location: eff.location,
     note: eff.note,
     description: eff.description,
@@ -500,8 +579,8 @@ function mountEditor(slot, e) {
   const root = document.createElement('div');
   root.className = 'admin-edit admin-editor';
   root.innerHTML = `
-    <p class="admin-help admin-editor__help">Klikněte na část akce, kterou chcete změnit. Oranžově = upraveno ručně (původní hodnota v bublině po najetí myší).</p>
     <div class="admin-editor__card"></div>
+    <p class="admin-help admin-editor__help">Klikněte na část akce, kterou chcete změnit. Oranžově = upraveno ručně (původní hodnota v bublině po najetí myší).</p>
     <div class="admin-editor__pop" role="dialog" hidden></div>
     <div class="admin-editor__settings">
       ${count > 1 ? `<fieldset class="admin-field admin-scope">
@@ -524,11 +603,7 @@ function mountEditor(slot, e) {
       </div>
       <label class="admin-check"><input type="checkbox" name="hidden"> Skrýt akci (na webu ani v kalendářích se nezobrazí)</label>
     </div>
-    <div class="admin-actions">
-      <button type="button" class="button" data-action="save">Uložit</button>
-      <button type="button" class="button button--ghost" data-action="cancel">Zrušit</button>
-      <button type="button" class="link-button admin-reset" data-action="reset">Vrátit původní stav</button>
-    </div>`;
+`;
   const cardBox = root.querySelector('.admin-editor__card');
   const pop = root.querySelector('.admin-editor__pop');
   const settings = root.querySelector('.admin-editor__settings');
@@ -542,6 +617,7 @@ function mountEditor(slot, e) {
       title: draft.title.trim() || baseTitle(e),
       url: draft.url.trim(),
       image: draft.image.trim(),
+      imageOffset: draft.imageOffset,
       location: draft.location.trim(),
       note: draft.note.trim(),
       description: draft.description.trim(),
@@ -560,34 +636,10 @@ function mountEditor(slot, e) {
     return EventCard.prepareEvent(ev);
   }
 
-  /** Ručně změněné části oranžově, v bublině (title) původní hodnota ze zdroje. */
-  function markEdited(card) {
-    const mark = (name, changed, original) => {
-      if (!changed) return;
-      const text = `Upraveno ručně, původně: ${original}`;
-      card.querySelectorAll(`[data-edit="${name}"]`).forEach((el) => {
-        el.classList.add('is-edited');
-        el.title = el.title ? `${el.title}\n${text}` : text;
-      });
-    };
-    const changed = (name, base) => draft[name].trim() !== base;
-    mark('title', draft.title.trim() && changed('title', baseTitle(e)), baseTitle(e));
-    mark('location', changed('location', baseLocation(e)), baseLocation(e) || 'bez místa');
-    mark('note', changed('note', baseNote(e)), baseNote(e) || 'bez poznámky');
-    mark('description', changed('description', baseDescription(e)), baseDescription(e) ? 'text ze zdroje (lze vrátit)' : 'bez podrobností');
-    mark('image', changed('image', baseImage(e)), baseImage(e) || 'bez obrázku');
-    mark('url', changed('url', baseUrl(e)), baseUrl(e) || 'bez odkazu');
-    const base = baseWhen(e);
-    mark('when', WHEN_FIELDS.some((f) => !sameValue(draft.when[f], base[f])), formatWhen(base));
-    const sourceChanged = resolvedSource() !== baseSource(e) || (placeEditable && resolvedPlace() !== basePlace(e));
-    mark('source', sourceChanged, `${sourceName(baseSource(e))}${basePlace(e) ? ` (${placeName(basePlace(e))})` : ''}`);
-    const autoNames = e.categories.map((id) => categories.find((c) => c.id === id)?.label || id).join(', ');
-    mark('categories', draft.customCategories, `automaticky: ${autoNames || 'žádné'}`);
-  }
-
   function renderCard(reveal) {
     const ev = draftEvent(reveal);
-    cardBox.innerHTML = EventCard.eventCard(ev, ev._first, { edit: true });
+    // Uložit / Zrušit / Vrátit vpravo nahoře v kartě — tam, kde je v seznamu tlačítko Upravit
+    cardBox.innerHTML = EventCard.eventCard(ev, ev._first, { edit: true, actions: EDITOR_ACTIONS });
     cardBox.classList.toggle('is-hidden', draft.hidden);
     const card = cardBox.firstElementChild;
     if (!sourceEditable && !placeEditable) card.querySelector('.event__source')?.removeAttribute('data-edit');
@@ -597,15 +649,77 @@ function mountEditor(slot, e) {
       el.tabIndex = 0;
       el.setAttribute('role', 'button');
     });
-    markEdited(card);
+    markEdited(card, e, { ...draft, source: resolvedSource(), place: placeEditable ? resolvedPlace() : basePlace(e) });
     const img = card.querySelector('.event__image img');
     if (img) {
+      dragThumb(img);
       img.addEventListener('load', () => EventCard.fitThumb(img));
       img.addEventListener('error', () => {
         img.parentElement.classList.add('is-broken');
         img.parentElement.title = 'Obrázek se nepodařilo načíst – zkontrolujte adresu';
       });
     }
+  }
+
+  /**
+   * Výřez náhledu plakátu tažením myší (nahoru = ukázat níž položenou část plakátu). Posun se ukládá
+   * v % výšky obrázku (imageOffset), nejvýš tolik, aby dole nezůstalo prázdno. Krátký klik dál
+   * otevře bublinu obrázku; po tažení se klik zahodí.
+   */
+  let thumbDragged = false;
+  function maxOffset(img) {
+    const box = img.parentElement.getBoundingClientRect();
+    const h = img.getBoundingClientRect().height;
+    return h > box.height ? Math.floor(((h - box.height) / h) * 100) : 0;
+  }
+  // rozměry náhledu platí až po načtení obrázku (fitThumb nastaví poměr stran)
+  const thumbReady = (img) => img.complete && img.naturalHeight > 0;
+  function setOffset(img, value) {
+    if (!thumbReady(img)) return;
+    draft.imageOffset = Math.max(0, Math.min(Math.round(value), maxOffset(img)));
+    img.parentElement.style.setProperty('--img-offset', draft.imageOffset);
+    showOffset(img);
+  }
+  /** Posuvník v bublině obrázku podle konceptu (rozsah podle načteného náhledu). */
+  function showOffset(img) {
+    const range = pop.querySelector('[name="imageOffset"]');
+    if (!range) return;
+    if (img && thumbReady(img)) range.max = Math.max(maxOffset(img), draft.imageOffset);
+    range.value = draft.imageOffset;
+    pop.querySelector('[data-pop="offset"]').textContent = `${draft.imageOffset} %`;
+  }
+  function dragThumb(img) {
+    const thumb = img.parentElement;
+    // prohlížeč by jinak obrázek začal přetahovat (drag & drop) a tažení po prvním pohybu zrušil
+    thumb.addEventListener('dragstart', (ev) => ev.preventDefault());
+    thumb.addEventListener('pointerdown', (ev) => {
+      if (ev.button !== 0) return;
+      if (!thumbReady(img)) return;
+      ev.preventDefault(); // ani výběr textu
+      const startY = ev.clientY;
+      const start = draft.imageOffset;
+      const height = img.getBoundingClientRect().height || 1;
+      let moved = false;
+      thumb.setPointerCapture(ev.pointerId);
+      const move = (m) => {
+        const dy = m.clientY - startY;
+        if (!moved && Math.abs(dy) < 4) return;
+        moved = true;
+        thumb.classList.add('is-dragging');
+        setOffset(img, start - (dy / height) * 100);
+      };
+      const up = () => {
+        thumb.removeEventListener('pointermove', move);
+        thumb.classList.remove('is-dragging');
+        if (!moved) return;
+        thumbDragged = true;
+        setTimeout(() => { thumbDragged = false; }, 0);
+        renderCard(); // oranžové označení úpravy
+      };
+      thumb.addEventListener('pointermove', move);
+      thumb.addEventListener('pointerup', up, { once: true });
+      thumb.addEventListener('pointercancel', up, { once: true });
+    });
   }
 
   // ---- otevřená část (pole v kartě nebo bublina) ----
@@ -750,6 +864,9 @@ function mountEditor(slot, e) {
     pop.innerHTML = `
       <label class="admin-field"><span>Obrázek / plakát (adresa)</span>
         <input type="text" name="image" inputmode="url" placeholder="https://… (prázdné = bez obrázku)"></label>
+      <label class="admin-field admin-offset" data-pop="offset-field"><span>Výřez náhledu – posun dolů: <b data-pop="offset">0 %</b></span>
+        <input type="range" name="imageOffset" min="0" max="100" step="1">
+        <small>Náhled ukazuje plakát od horního okraje. Posunout ho jde i tažením myší přímo po náhledu.</small></label>
       <div class="admin-image">
         <button type="button" class="button button--small" data-pop="upload">Nahrát…</button>
         <input type="file" accept="image/jpeg,image/png,image/webp,image/heic,image/*" hidden>
@@ -769,8 +886,19 @@ function mountEditor(slot, e) {
       setMessage(error, valid ? '' : 'Adresa obrázku musí začínat https:// (nebo pole nechte prázdné = bez obrázku).', 'error');
       restore.hidden = url === baseImage(e);
       remove.hidden = !url;
-      if (valid && url !== draft.image.trim()) { draft.image = url; refresh(); }
+      offsetField.hidden = !url;
+      // jiný obrázek = výřez znovu od horního okraje
+      if (valid && url !== draft.image.trim()) { draft.image = url; draft.imageOffset = 0; refresh(); syncOffset(); }
     };
+    const offsetField = pop.querySelector('[data-pop="offset-field"]');
+    const range = pop.querySelector('[name="imageOffset"]');
+    const thumbImg = () => cardBox.querySelector('.event__image img');
+    const syncOffset = () => showOffset(thumbImg());
+    range.addEventListener('input', () => { const img = thumbImg(); if (img) setOffset(img, Number(range.value)); });
+    range.addEventListener('change', () => { renderCard(); thumbImg()?.addEventListener('load', syncOffset); });
+    // rozsah posuvníku zná až načtený náhled
+    thumbImg()?.addEventListener('load', syncOffset);
+    syncOffset();
     input.value = draft.image;
     input.addEventListener('input', sync);
     restore.addEventListener('click', () => { input.value = baseImage(e); sync(); });
@@ -942,6 +1070,7 @@ function mountEditor(slot, e) {
     const target = ev.target.closest('[data-edit]');
     if (!target || active?.el?.contains(ev.target)) return;
     ev.preventDefault(); // i odkazy v poznámce a podrobnostech: klik upravuje
+    if (thumbDragged) return; // tažení výřezu náhledu, ne klik
     openField(target.dataset.edit);
   });
   cardBox.addEventListener('keydown', (ev) => {
@@ -969,7 +1098,8 @@ function mountEditor(slot, e) {
     }
     if (!active) return;
     const t = ev.target;
-    if (pop.contains(t) || active.el?.contains(t) || (cardBox.contains(t) && t.closest('[data-edit]'))) return;
+    // Uložit si otevřenou část zavře samo (překreslení karty by tlačítko pod myší vyměnilo a klik by se ztratil)
+    if (pop.contains(t) || active.el?.contains(t) || (cardBox.contains(t) && t.closest('[data-edit], .admin-card__actions'))) return;
     closeField();
   };
   document.addEventListener('pointerdown', onPointerDown, true);
@@ -997,7 +1127,7 @@ function mountEditor(slot, e) {
 
   // ---- uložení ----
 
-  root.querySelector('[data-action="save"]').addEventListener('click', async () => {
+  async function save() {
     if (!closeField()) return;
     const fail = (text) => setMessage($('admin-message'), text, 'error');
     const changes = {};
@@ -1010,6 +1140,7 @@ function mountEditor(slot, e) {
     const image = draft.image.trim();
     if (image && !URL_PATTERN.test(image)) return fail('Adresa obrázku musí začínat https:// (nebo pole nechte prázdné = bez obrázku).');
     if (image !== baseImage(e)) changes.image = image;
+    if (image && draft.imageOffset > 0) changes.imageOffset = draft.imageOffset;
     const url = draft.url.trim();
     if (url && !URL_PATTERN.test(url)) return fail('Odkaz musí začínat https:// (nebo pole nechte prázdné = bez odkazu).');
     if (url !== baseUrl(e)) changes.url = url;
@@ -1047,18 +1178,24 @@ function mountEditor(slot, e) {
       next.events[e.id] = changes;
     }
     return commit(next, e, `Admin: ${changes.title || baseTitle(e)}`, scope);
-  });
+  }
 
-  root.querySelector('[data-action="cancel"]').addEventListener('click', () => {
-    editingId = null;
-    renderList();
-  });
-
-  root.querySelector('[data-action="reset"]').addEventListener('click', async () => {
+  async function reset() {
     const next = { series: { ...overrides.series }, events: { ...overrides.events } };
     delete next.series[seriesKey(e)];
     delete next.events[e.id];
     await commit(next, e, `Admin: vrácení úprav „${baseTitle(e)}“`, 'series');
+  }
+
+  // tlačítka v kartě se při každé změně překreslí → posluchač na celém editoru
+  root.addEventListener('click', (ev) => {
+    const action = ev.target.closest('.admin-card__actions [data-action]')?.dataset.action;
+    if (action === 'save') save();
+    else if (action === 'reset') reset();
+    else if (action === 'cancel') {
+      editingId = null;
+      renderList();
+    }
   });
 
   slot.replaceWith(root);

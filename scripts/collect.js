@@ -294,8 +294,9 @@ const OVERRIDABLE = {
   // true = nezobrazovat v nejbližších akcích na úvodu webu obce (i z #bezuvodu v popisu)
   upcomingHidden: 'originalUpcomingHidden',
 };
-// pole, která vznikají jen z ručních úprav (ze zdroje nikdy nepřijdou); poznámka i z #note: (sourceNote)
-const OVERRIDE_ONLY = ['note', 'hidden'];
+// pole, která vznikají jen z ručních úprav (ze zdroje nikdy nepřijdou); poznámka i z #note: (sourceNote);
+// imageOffset = posun výřezu náhledu plakátu dolů (% výšky obrázku)
+const OVERRIDE_ONLY = ['note', 'hidden', 'imageOffset'];
 // razítko úpravy z adminu (zapisuje ho api-server)
 const EDIT_STAMP = ['editedBy', 'editedAt'];
 

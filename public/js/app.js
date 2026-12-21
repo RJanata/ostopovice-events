@@ -37,6 +37,7 @@ let today = '';
 const {
   dayKey, addDays, keyToDate, formatDay, formatShortDate, timeFormatter, normalize, escapeHtml,
   prepareEvent, eventDays, eventSource, sourceIcon, eventIcon, categoryIcon, eventCard, fitThumb, dropThumb, ICON_PIN,
+  compareEvents, dayHeading,
 } = window.EventCard;
 window.EventCard.configure({
   get sourcesById() { return sourcesById; },
@@ -79,11 +80,6 @@ function holidayLabels() {
     }
   }
   return map;
-}
-
-function compareEvents(a, b) {
-  if (a.allDay !== b.allDay) return a.allDay ? -1 : 1;
-  return String(a.start).localeCompare(String(b.start)) || a.title.localeCompare(b.title, 'cs');
 }
 
 // ---------- URL stav ----------
@@ -349,37 +345,6 @@ function visibleArea() {
   });
 }
 
-function dayHeading(day, holidays) {
-  let relative = '';
-  if (day === today) relative = 'Dnes';
-  else if (day === addDays(today, 1)) relative = 'Zítra';
-  else if (day === addDays(today, -1)) relative = 'Včera';
-  const sameYear = day.slice(0, 4) === today.slice(0, 4);
-  const label = formatDay(day, { weekday: 'long', day: 'numeric', month: 'long', ...(sameYear ? {} : { year: 'numeric' }) });
-  const holiday = holidays.get(day);
-  const weekend = keyToDate(day).getUTCDay() % 6 === 0;
-  return `<h2 class="day__heading${weekend || holiday ? ' day__heading--off' : ''}">
-      ${relative ? `<span class="day__relative">${relative}</span>` : ''}
-      <span>${escapeHtml(label.charAt(0).toUpperCase() + label.slice(1))}</span>
-      ${holiday ? `<span class="day__holiday">${escapeHtml(holiday.join(' · '))}</span>` : ''}
-      ${shopsBadge(day, holiday)}${noticeBadge(day)}
-    </h2>`;
-}
-
-/** U státního svátku: mají prodejny nad 200 m² otevřeno, nebo zavřeno (opening-hours-core.js). */
-function shopsBadge(day, holiday) {
-  const shops = window.OpeningHours?.bigShops(day, holiday);
-  if (!shops) return '';
-  return `<span class="day__shops${shops.closed ? ' day__shops--closed' : ''}${shops.notice ? ' day__shops--notice' : ''}" title="Zákon o prodejní době: obchody s prodejní plochou nad 200 m²">${escapeHtml(shops.text)}</span>`;
-}
-
-/** Žluté upozornění ke dni, který není svátek (Silvestr: prodejny mají zkrácenou otevírací dobu). */
-function noticeBadge(day) {
-  const notice = window.OpeningHours?.dayNotice(day);
-  if (!notice) return '';
-  return `<span class="day__holiday">${escapeHtml(notice.label)}</span><span class="day__shops day__shops--notice">${escapeHtml(notice.text)}</span>`;
-}
-
 // ---------- Zobrazení: seznam ----------
 
 /** Akce rozdělené po dnech v rozsahu from–to; dny se svátkem i bez akcí. */
@@ -417,44 +382,10 @@ function groupByDay(events, from, to, holidays, { holidayDays = true } = {}) {
   return byDay;
 }
 
-/** Štítek sbalené skupiny akcí (Pravidelné, Dlouhodobé); počet jen když jich je víc než jedna. */
-function groupLabel(name, count) {
-  return `<span class="day__group-label">${name}${count > 1 ? `<span class="day__group-count">${count}</span>` : ''}</span>`;
-}
-
-/**
- * Karty akcí jednoho dne. Pravidelné akce (cvičení, kurzy…) jsou sbalené do jednoho
- * řádku na konci dne; při hledání se rozbalí, aby bylo vidět, co se našlo.
- */
-function dayEvents(list, day, cardOptions = {}) {
-  const sorted = [...list].sort(compareEvents);
-  // důležité akce (#dulezite — svoz odpadu) první a zvýrazněné, i pravidelné (ve skupině by zapadly)
-  const important = sorted.filter((e) => e.important);
-  const single = sorted.filter((e) => !e.recurring && !e.important);
-  const regular = sorted.filter((e) => e.recurring && !e.important);
-  let html = [...important, ...single].map((e) => eventCard(e, day, cardOptions)).join('');
-  if (regular.length) {
-    const names = [...new Set(regular.map((e) => e.title))].join(', ');
-    html += `<details class="day__regular"${state.query ? ' open' : ''}>
-        <summary>${groupLabel('Pravidelné', regular.length)}<span class="day__group-names">${escapeHtml(names)}</span></summary>
-        ${regular.map((e) => eventCard(e, day, cardOptions)).join('')}
-      </details>`;
-  }
-  return html;
-}
-
-/**
- * Sbalený řádek s dlouhodobými akcemi (výstavy…), které probíhají už na začátku seznamu
- * (běžně dnes). Ty, které začnou později, jsou v seznamu u dne, kdy začínají (groupByDay).
- */
-function longEventsBlock(events, from) {
-  const list = events.filter((e) => e._long && e._first <= from && e._last >= from).sort(compareEvents);
-  if (!list.length) return '';
-  return `<details class="day__regular day__long"${state.query ? ' open' : ''}>
-      <summary>${groupLabel('Dlouhodobé', list.length)}<span class="day__group-names">${escapeHtml(list.map((e) => e.title).join(', '))}</span></summary>
-      ${list.map((e) => eventCard(e, from)).join('')}
-    </details>`;
-}
+// den v seznamu (nadpis, skupiny Pravidelné / Dlouhodobé) je v js/event-card.js (sdílený se správou akcí);
+// při hledání jsou skupiny rozbalené, ať je vidět, co se našlo
+const dayEvents = (list, day, cardOptions) => window.EventCard.dayEvents(list, day, cardOptions, { open: Boolean(state.query) });
+const longEventsBlock = (events, from) => window.EventCard.longEventsBlock(events, from, { open: Boolean(state.query) });
 
 // ---------- Změna otevírací doby (výjimky ze stránky Otevírací doby) ----------
 
