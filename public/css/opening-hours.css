@@ -34,7 +34,7 @@
   display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 6px; min-width: 0;
   margin-bottom: 12px; padding: 12px 14px;
   background: var(--surface); border: 1px solid var(--border);
-  border-radius: var(--radius); box-shadow: var(--shadow);
+  border-radius: 0; box-shadow: var(--shadow);
 }
 .hours-card__head { display: flex; align-items: flex-start; gap: 8px; }
 .hours-card__title { flex: 1; min-width: 0; margin: 0; font-size: 1.02rem; line-height: 1.3; color: var(--heading); }
@@ -60,7 +60,7 @@
 
 /* stav teď: malá pastelová fazolka vpravo od názvu */
 .hours-status {
-  flex: none; margin-top: 2px; padding: 0 7px; border-radius: 999px;
+  flex: none; margin-top: 2px; padding: 0 7px; border-radius: 0;
   font-size: 0.7rem; font-weight: 600; line-height: 1.6; white-space: nowrap;
 }
 .hours-status--open { background: #dcf3e3; color: #22663a; }
@@ -79,7 +79,7 @@
 .hours-card > * { min-width: 0; }
 .hours-day {
   display: grid; grid-template-columns: auto 1fr; gap: 0 10px; align-items: baseline;
-  padding: 3px 6px; margin: 0 -6px; border-radius: 6px;
+  padding: 3px 6px; margin: 0 -6px; border-radius: 0;
 }
 /* název svátku jen v bublině (title řádku), den je v barvě svátku */
 .hours-day__name { font-weight: 500; white-space: nowrap; }
@@ -129,10 +129,8 @@
 .hours-day__closed { color: var(--muted); }
 .hours-day__note { grid-column: 1 / -1; font-size: 0.75rem; line-height: 1.3; text-align: right; color: var(--exception); }
 .hours-day--weekend .hours-day__name, .hours-day--holiday .hours-day__name { color: var(--holiday); }
-/* svátek podbarvený (kromě dnů s výjimkou); víc svátků za sebou = jeden pruh: zaoblený jen nahoře u prvního a dole u posledního */
+/* svátek podbarvený (kromě dnů s výjimkou); víc svátků za sebou = jeden pruh */
 .hours-day--holiday-tint { background: color-mix(in srgb, var(--holiday) 8%, transparent); }
-.hours-day--holiday-tint + .hours-day--holiday-tint { border-top-left-radius: 0; border-top-right-radius: 0; }
-.hours-day--holiday-tint:has(+ .hours-day--holiday-tint) { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
 .hours-day--today { background: var(--today); }
 /* výjimka (dovolená, jiná doba): jen oranžová otevírací doba, řádek se nepodbarvuje */
 .hours-day--exception .hours-day__times { color: var(--exception); font-weight: 600; }
@@ -144,7 +142,7 @@
 
 /* plánované výjimky mimo zobrazený týden */
 .hours-upcoming {
-  list-style: none; margin: 0; padding: 6px 8px; border-radius: 6px; font-size: 0.8rem;
+  list-style: none; margin: 0; padding: 6px 8px; border-radius: 0; font-size: 0.8rem;
   color: var(--exception); background: color-mix(in srgb, var(--exception) 10%, transparent);
 }
 .hours-upcoming li + li { margin-top: 2px; }
@@ -167,12 +165,12 @@
 .hours-day__slot:empty::before { content: "\00a0"; }
 
 /* státní svátky v zobrazeném týdnu (nad panely) */
-.hours-holidays { margin: -4px 0 14px; padding: 8px 14px; border-radius: var(--radius); background: color-mix(in srgb, var(--holiday) 8%, var(--surface)); font-size: 0.88rem; color: var(--holiday); }
+.hours-holidays { margin: -4px 0 14px; padding: 8px 14px; border-radius: 0; background: color-mix(in srgb, var(--holiday) 8%, var(--surface)); font-size: 0.88rem; color: var(--holiday); }
 .hours-holidays p { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; }
 .hours-holidays p + p { margin-top: 4px; }
 .hours-holidays strong { font-variant-numeric: tabular-nums; }
 .hours-shops {
-  padding: 0 8px; border-radius: 999px; font-size: 0.72rem; font-weight: 600; line-height: 1.7;
+  padding: 0 8px; border-radius: 0; font-size: 0.72rem; font-weight: 600; line-height: 1.7;
   background: #dcf3e3; color: #14532d; cursor: help;
 }
 .hours-shops--closed { background: #fbe1e1; color: #9b2c2c; }
@@ -183,16 +181,15 @@
 .today { margin: 0 0 28px; }
 /* skupiny (Obec, Pohostinství, Služby) jako panely, na počítači dvě vedle sebe */
 .today__list { display: grid; grid-template-columns: repeat(auto-fill, minmax(480px, 1fr)); gap: 12px; align-items: start; }
-.today__group { padding: 8px 14px 10px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); }
+.today__group { padding: 8px 14px 10px; background: var(--surface); border: 1px solid var(--border); border-radius: 0; box-shadow: var(--shadow); }
 .today__group-title { margin: 2px 0 4px; font-size: 0.75rem; font-weight: 700; color: var(--chip-color); text-transform: uppercase; letter-spacing: 0.05em; }
 .today__rows { list-style: none; margin: 0; padding: 0; }
-/* vložené otevírací doby (web obce): hranaté panely, řádky i fazolky Otevřeno/Zavřeno */
-.embed .hours-status, .embed .hours-shops, .embed .hours-day, .embed .hours-upcoming, .embed .today-row,
-.embed .today__tab { border-radius: 0; }
+/* embed: změněná doba jen barvou, ne tučně — Sofia Pro má tučný řez užší a časy by nelícovaly */
+.embed .hours-day--exception .hours-day__times { font-weight: inherit; }
 .today-row {
   /* pevný sloupec pro stav: fazolky jsou ve všech řádcích i panelech pod sebou */
   display: grid; grid-template-columns: 22px minmax(0, 12em) 6.4em minmax(max-content, 1fr); column-gap: 10px; align-items: baseline;
-  padding: 6px 6px; margin: 0 -6px; border-radius: 6px; font-size: 0.92rem;
+  padding: 6px 6px; margin: 0 -6px; border-radius: 0; font-size: 0.92rem;
 }
 /* oddělovač řádků jako samostatná čára: border-top by se kvůli zaobleným rohům (zvýraznění dneška,
    hover) na koncích ohýbal */
@@ -295,7 +292,7 @@
 
 /* důležité akce (#dulezite v kalendáři, např. svoz odpadu): pruh nad přehledem Dnes/Zítra — světle žlutě */
 .today__important {
-  margin: 0 0 12px; padding: 8px 14px; border-radius: var(--radius);
+  margin: 0 0 12px; padding: 8px 14px; border-radius: 0;
   background: var(--hours-change-bg); color: #7a5200; border: 1px solid var(--border); /* jako panel změny otevírací doby */
 }
 .today__important ul { list-style: none; margin: 0; padding: 0; }

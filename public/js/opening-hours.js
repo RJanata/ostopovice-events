@@ -189,10 +189,6 @@ function timesHtml(intervals, twoColumns, info = '', { spanFullDay = false, note
   return slots.map((s) => `<span class="hours-day__slot">${s}</span>`).join('');
 }
 
-function exceptionRange(x) {
-  return x.from === x.to ? formatShort(x.from) : formatRange(x.from, x.to);
-}
-
 function exceptionText(x) {
   const hours = x.hours.length ? x.hours.map((t) => t.split('-').map(formatTime).join('–')).join(', ') : 'zavřeno';
   return `${hours}${x.note ? ` (${x.note})` : ''}`;
@@ -235,13 +231,15 @@ function placeCard(place, weekStart, now, { labelRow }) {
       </li>`;
   }).join('');
 
-  // výjimky jen z následujícího týdne (po zobrazeném), ať je dovolená vidět včas; vzdálenější ani proběhlé ne.
-  // Výjimka, která zasahuje i do zobrazeného týdne, je vidět přímo u dnů.
-  const weekEnd = addDays(weekStart, 6);
+  // stručné upozornění, když se v následujícím týdnu (po zobrazeném) mění otevírací doba — i výjimkou,
+  // která začala dřív a pořád trvá (dovolená přes svátky); podrobnosti jsou u dnů po přepnutí týdne.
+  // Jen výjimky, které u místa v tom týdnu opravdu něco mění (ne „zavřeno“, když má běžně zavřeno).
+  const nextWeekStart = addDays(weekStart, 7);
   const nextWeekEnd = addDays(weekStart, 13);
-  // jen výjimky, které u místa opravdu něco mění (ne „zavřeno“, když má běžně zavřeno)
-  const upcoming = data.exceptions.filter((x) => x.places.includes(place.id)
-    && x.from > weekEnd && x.from <= nextWeekEnd && window.OpeningHours.exceptionChanges(x, place));
+  const changesNextWeek = data.exceptions.some((x) => x.places.includes(place.id)
+    && x.from <= nextWeekEnd && (x.to || x.from) >= nextWeekStart
+    && window.OpeningHours.exceptionChanges(x, place, x.from > nextWeekStart ? x.from : nextWeekStart,
+      (x.to || x.from) < nextWeekEnd ? x.to || x.from : nextWeekEnd));
 
   const label = [place.hoursLabel, [...seasons].join(' / ')].filter(Boolean).join(' · ');
   // adresa jen s číslem orientačním (U Kaple 5), odkaz na mapu ale s celou adresou (260/5)
@@ -277,7 +275,7 @@ function placeCard(place, weekStart, now, { labelRow }) {
       ${labelRow ? `<p class="hours-card__label">${escapeHtml(label) || '&nbsp;'}</p>` : '<div></div>'}
       ${known ? `<ul class="hours-days${mixedMonths ? ' hours-days--mixed-months' : ''}">${rows}</ul>` : '<p class="hours-card__unknown">Otevírací dobu zatím doplňujeme.</p>'}
       <div class="hours-card__extra">
-        ${upcoming.length ? `<ul class="hours-upcoming">${upcoming.map((x) => `<li><strong>${exceptionRange(x)}</strong> ${escapeHtml(exceptionText(x))}</li>`).join('')}</ul>` : ''}
+        ${changesNextWeek ? '<p class="hours-upcoming">Změna otevírací doby příští týden</p>' : ''}
         ${place.note ? `<p class="hours-card__note">${escapeHtml(place.note)}</p>` : ''}
       </div>
       <div class="hours-card__contacts">

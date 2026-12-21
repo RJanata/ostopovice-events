@@ -1,3 +1,5 @@
+/* vše hranaté (bez zaoblených rohů) jako grafika webu obce — náš web i vložená verze stejně,
+   liší se jen písmem a velikostmi */
 /* paleta podle prolidiostopovice.cz: světle šedomodré pozadí, modrá #4d6da4 jako akcent,
    tmavě modrá #173762 na nadpisy, linky #dde4ec, stíny do modra */
 :root {
@@ -14,7 +16,6 @@
   --today: #fff6dc;
   --holiday: #8a3a66;
   --shadow: 0 1px 2px rgb(20 45 80 / 0.05), 0 4px 14px rgb(20 45 80 / 0.06);
-  --radius: 12px;
   --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
@@ -81,7 +82,7 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .page-switch:hover { background: var(--surface-2); filter: none; }
 /* „Nové“ u přepínače na otevírací doby, ať si ho lidé všimnou (časem odebrat z index.html) */
 .badge-new {
-  margin-left: -2px; padding: 0 6px; border-radius: 999px; background: #d9f2e1; color: #1f6b3a;
+  margin-left: -2px; padding: 0 6px; border-radius: 0; background: #d9f2e1; color: #1f6b3a;
   font-size: 0.66rem; font-weight: 700; line-height: 1.6; letter-spacing: 0.04em; text-transform: uppercase;
 }
 :root[data-theme="dark"] .badge-new { background: #1f3d2a; color: #9fdcb2; }
@@ -90,7 +91,7 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .site-nav { grid-column: 1 / -1; grid-row: 3; display: flex; gap: 4px; margin-top: 14px; border-bottom: 1px solid var(--border); }
 .site-nav__link {
   display: inline-flex; align-items: center; gap: 7px; padding: 7px 12px 8px; margin-bottom: -1px;
-  border: 1px solid transparent; border-radius: 8px 8px 0 0; color: var(--muted);
+  border: 1px solid transparent; border-radius: 0; color: var(--muted);
   font-size: 0.95rem; font-weight: 600; text-decoration: none;
 }
 .site-nav__link:hover { color: var(--accent); background: var(--surface-2); }
@@ -102,7 +103,7 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 
 .button {
   display: inline-flex; align-items: center; gap: 8px;
-  padding: 8px 14px; border-radius: 8px; border: 1px solid var(--accent);
+  padding: 8px 14px; border-radius: 0; border: 1px solid var(--accent);
   background: var(--accent); color: var(--accent-text);
   font: inherit; font-size: 0.95rem; text-decoration: none; cursor: pointer;
 }
@@ -111,7 +112,7 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 
 .site-header__actions { display: flex; gap: 8px; align-items: center; }
 .theme-toggle {
-  display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 8px;
+  display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 0;
   border: 1px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer;
 }
 .theme-toggle .icon-sun { display: none; }
@@ -124,7 +125,7 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 
 .subscribe-help {
   flex-basis: 100%; /* přes celou šířku jako panel filtrů */
-  margin: 12px 0 0; padding: 14px 16px; border: 1px solid var(--border); border-radius: var(--radius);
+  margin: 12px 0 0; padding: 14px 16px; border: 1px solid var(--border); border-radius: 0;
   background: var(--surface); box-shadow: var(--shadow); font-size: 0.95rem;
 }
 .subscribe-help p { margin: 0 0 6px; }
@@ -141,7 +142,7 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 
 .filters {
   margin: 16px 0; padding: 4px 16px; background: var(--surface);
-  border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow);
+  border: 1px solid var(--border); border-radius: 0; box-shadow: var(--shadow);
 }
 /* záhlaví panelu: sbalí / rozbalí hledání a filtry (animace výšky přes grid 1fr → 0fr) */
 .filters__toggle {
@@ -203,7 +204,7 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .chip {
   --chip-color: var(--accent);
   display: inline-flex; align-items: center; gap: 6px;
-  padding: 4px 10px 4px 6px; border-radius: 6px;
+  padding: 4px 10px 4px 6px; border-radius: 0;
   border: 1px solid var(--border); background: transparent; color: var(--text);
   font: inherit; font-size: 0.9rem; cursor: pointer; user-select: none;
   transition: background 0.15s, border-color 0.15s, box-shadow 0.15s;
@@ -241,13 +242,13 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 
 .search {
   display: flex; align-items: center; gap: 8px; flex: 1 1 220px; max-width: 360px;
-  padding: 6px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface-2); color: var(--muted);
+  padding: 6px 12px; border: 1px solid var(--border); border-radius: 0; background: var(--surface-2); color: var(--muted);
 }
 .search input { flex: 1; min-width: 0; border: 0; background: none; color: var(--text); font: inherit; outline: none; }
 .search input::-webkit-search-cancel-button { display: none; } /* místo něj vlastní křížek, vidět vždy, když je co mazat */
 .search__clear {
   display: inline-grid; place-items: center; flex: none; width: 24px; height: 24px; margin: -4px -6px -4px 0;
-  border: 0; border-radius: 50%; background: none; color: var(--muted); cursor: pointer;
+  border: 0; border-radius: 0; background: none; color: var(--muted); cursor: pointer;
 }
 .search__clear:hover { background: var(--surface); color: var(--text); }
 .search__clear svg { width: 16px; height: 16px; }
@@ -256,7 +257,7 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 /* ---------- Stav zdrojů ---------- */
 
 .status {
-  margin: 0 0 16px; padding: 10px 14px; border-radius: var(--radius);
+  margin: 0 0 16px; padding: 10px 14px; border-radius: 0;
   background: #fff3e0; color: #7a4a00; border: 1px solid #f0d2a2; font-size: 0.9rem;
 }
 :root[data-theme="dark"] .status { background: #3a2c12; color: #f2cf93; border-color: #5a4520; }
@@ -273,7 +274,7 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .day__holiday { font-size: 0.85rem; font-weight: 500; color: var(--holiday); }
 /* svátek: prodejny nad 200 m² otevřeno / zavřeno (fazolka u nadpisu dne) */
 .day__shops {
-  align-self: center; padding: 0 8px; border-radius: 999px; font-size: 0.72rem; font-weight: 600; line-height: 1.7;
+  align-self: center; padding: 0 8px; border-radius: 0; font-size: 0.72rem; font-weight: 600; line-height: 1.7;
   background: #dcf3e3; color: #14532d; cursor: help;
 }
 .day__shops--closed { background: #fbe1e1; color: #9b2c2c; }
@@ -285,8 +286,9 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
   position: relative;
   display: grid; grid-template-columns: 68px 1fr; gap: 4px 12px;
   padding: 12px 14px; margin-bottom: 8px;
-  background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--icon-color, var(--accent));
-  border-radius: var(--radius); box-shadow: var(--shadow);
+  /* hranatá, bez barevné čáry vlevo — stejně jako vložená verze na webu obce */
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 0; box-shadow: var(--shadow);
 }
 .event__time { font-variant-numeric: tabular-nums; font-weight: 600; font-size: 0.95rem; }
 .event__time .when { display: inline-flex; flex-direction: column; }
@@ -299,36 +301,40 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .event__aside { float: right; display: flex; align-items: flex-start; gap: 8px; margin: 0 0 4px 10px; }
 .event__ics {
   display: inline-grid; place-items: center;
-  width: 34px; height: 34px; margin: -6px -6px 0 0; border: 0; border-radius: 8px;
+  width: 34px; height: 34px; margin: -6px -6px 0 0; border: 0; border-radius: 0;
   background: none; color: var(--muted); cursor: pointer;
 }
 .event__ics:has(+ .event__image) { margin-right: 0; }
-/* náhled plakátu: vpravo, stejně daleko od okraje karty zprava, shora i zdola (vycentrovaný; karta je
-   aspoň tak vysoká, u vysoké karty s rozbalenými podrobnostmi zůstane nahoře); text má vpravo místo.
-   --thumb-ratio nastaví app.js (fitThumb) u plakátu na šířku */
-.event--image { --thumb-h: 72px; --thumb-gap: 12px; min-height: calc(var(--thumb-h) + 2 * var(--thumb-gap) + 2px); }
-.event--image .event__body { padding-right: calc(var(--thumb-h) * var(--thumb-ratio, 1) + var(--thumb-gap)); }
+/* náhled plakátu: všude stejně široký (200 px, na mobilu 100 px; bez ohledu na poměr stran), lícuje
+   s kartou shora, zprava i zdola — výška = výška karty, plakát se ořízne (celý je po kliknutí);
+   text vedle něj i na mobilu. -1px: přes rámeček karty. Stejně jako vložená verze na webu obce. */
+.event--image { --thumb-w: 200px; --thumb-gap: 12px; }
+.event--image .event__body { padding-right: calc(var(--thumb-w) + var(--thumb-gap) - 14px); }
 .event__image {
-  position: absolute; right: var(--thumb-gap); top: clamp(var(--thumb-gap), calc(50% - var(--thumb-h) / 2), 20px);
-  display: block; width: calc(var(--thumb-h) * var(--thumb-ratio, 1)); height: var(--thumb-h); padding: 0; margin: 0;
-  border: 1px solid var(--border); border-radius: 6px; overflow: hidden; background: var(--surface-2); cursor: zoom-in;
+  position: absolute; top: -1px; right: -1px; bottom: -1px;
+  display: block; width: var(--thumb-w); padding: 0; margin: 0;
+  border: 1px solid var(--border); border-radius: 0; overflow: hidden; background: var(--surface-2); cursor: zoom-in;
 }
-/* výřez jako object-fit: cover, ale bez něj: celý obrázek ve správném měřítku, vycentrovaný a oříznutý
-   rámečkem. Chrome obrázek s object-fit zmenšuje horším filtrem (zubaté hrany u velkého zmenšení).
+/* výřez jako object-fit: cover, ale bez něj: celý obrázek ve správném měřítku, vodorovně vycentrovaný a
+   oříznutý rámečkem. Chrome obrázek s object-fit zmenšuje horším filtrem (zubaté hrany u velkého zmenšení).
+   Svisle od horního okraje plakátu, posunutý o --img-offset (% výšky obrázku, z adminu: overrides
+   imageOffset) — nejvýš tak, aby dole nezůstalo prázdné místo.
    --img-ratio nastaví app.js (fitThumb) po stažení; cqw/cqh = rozměry náhledu */
 .event__image { container-type: size; }
 .event__image img {
   --cover-w: max(100cqw, 100cqh * var(--img-ratio, 1));
+  --cover-h: calc(var(--cover-w) / var(--img-ratio, 1));
   position: absolute; display: block; max-width: none;
-  width: var(--cover-w); height: calc(var(--cover-w) / var(--img-ratio, 1));
-  left: calc((100cqw - var(--cover-w)) / 2); top: calc((100cqh - var(--cover-w) / var(--img-ratio, 1)) / 2);
+  width: var(--cover-w); height: var(--cover-h);
+  left: calc((100cqw - var(--cover-w)) / 2);
+  top: max(calc(100cqh - var(--cover-h)), calc(var(--cover-h) * var(--img-offset, 0) / -100));
 }
-.event__image:hover { box-shadow: 0 0 0 2px var(--accent); }
+.event__image:hover { box-shadow: inset 0 0 0 2px var(--accent); }
 .event__image:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 
 /* celý obrázek akce přes stránku: nejvýš 75 % šířky i výšky okna (na mobilu 94 %, jinak by byl malý) */
 .image-dialog {
-  --dialog-max: 0.75; max-width: min(calc(100vw * var(--dialog-max)), 1100px); max-height: calc(var(--view-h, 100vh) * var(--dialog-max)); padding: 0; border: 0; border-radius: 10px;
+  --dialog-max: 0.75; max-width: min(calc(100vw * var(--dialog-max)), 1100px); max-height: calc(var(--view-h, 100vh) * var(--dialog-max)); padding: 0; border: 0; border-radius: 0;
   background: var(--surface); color: var(--text); box-shadow: 0 10px 40px rgb(0 0 0 / 0.35); cursor: zoom-out;
 }
 .image-dialog::backdrop { background: rgb(0 0 0 / 0.72); }
@@ -340,7 +346,7 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .image-dialog img { display: block; flex: 0 1 auto; min-height: 0; max-width: 100%; max-height: calc(var(--view-h, 100vh) * var(--dialog-max) - 44px); margin: 0 auto; object-fit: contain; }
 .image-dialog figcaption { flex: none; padding: 10px 44px 12px 14px; font-weight: 600; font-size: 0.95rem; }
 .image-dialog__close {
-  position: absolute; top: 6px; right: 6px; width: 34px; height: 34px; border: 0; border-radius: 50%;
+  position: absolute; top: 6px; right: 6px; width: 34px; height: 34px; border: 0; border-radius: 0;
   background: rgb(0 0 0 / 0.55); color: #fff; font-size: 1.4rem; line-height: 1; cursor: pointer;
 }
 .event__ics:hover { color: var(--accent); background: var(--surface-2); }
@@ -358,7 +364,7 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .event__source { display: inline-flex; align-items: center; gap: 6px; }
 .event__tags { display: flex; flex-wrap: wrap; gap: 4px; }
 .tag {
-  display: inline-flex; align-items: center; gap: 4px; padding: 0 7px 0 5px; border-radius: 4px;
+  display: inline-flex; align-items: center; gap: 4px; padding: 0 7px 0 5px; border-radius: 0;
   font-size: 0.75rem; line-height: 1.6; background: var(--surface-2); color: var(--text);
 }
 .tag .cat-icon { width: 12px; height: 12px; }
@@ -370,11 +376,11 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .event--past { opacity: 0.7; }
 /* důležitá akce (#dulezite — svoz odpadu): světle žlutá karta s okrajem, ať v seznamu nezapadne */
 /* stejné světle žluté pozadí jako panel změny otevírací doby (--hours-change-bg) */
-.event--important { background: var(--hours-change-bg); border-left-color: #d9a400; }
+.event--important { background: var(--hours-change-bg); }
 /* důležitá akce (svoz odpadu) jako pruh na stránce Otevírací doby (Dnes/Zítra): ikona a název od začátku,
    bez času ve sloupci, zdroje a ikonky odkazu */
 .event-strip {
-  margin-bottom: 8px; padding: 8px 14px; border-radius: var(--radius);
+  margin-bottom: 8px; padding: 8px 14px; border-radius: 0;
   background: var(--hours-change-bg); color: #7a5200; border: 1px solid var(--border);
 }
 .event-strip__title { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 1rem; font-weight: 600; line-height: 1.35; }
@@ -387,14 +393,13 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .event-strip.event--cancelled .event-strip__title { text-decoration: line-through; }
 :root[data-theme="dark"] .event-strip { color: #f5d27a; }
 .event--important .event__title { color: #5c3d00; }
-:root[data-theme="dark"] .event--important { border-left-color: #d9a400; }
 :root[data-theme="dark"] .event--important .event__title { color: #f5d27a; }
 
 /* pravidelné akce: sbalené do jednoho řádku na konci dne */
 .day__regular { margin: 0 0 8px; font-size: 0.9rem; }
 .day__regular > summary {
   display: flex; align-items: center; gap: 8px; cursor: pointer; padding: 6px 12px 6px 10px; list-style: none;
-  border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--muted);
+  border: 1px solid var(--border); border-radius: 0; background: var(--surface); color: var(--muted);
 }
 .day__regular > summary::-webkit-details-marker { display: none; }
 /* vlastní šipka (u summary s flexem prohlížeč tu svoji nekreslí) */
@@ -406,15 +411,17 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .day__regular[open] > summary::before { transform: rotate(45deg); }
 .day__regular > summary:hover { border-color: var(--accent); }
 .day__regular[open] > summary { margin-bottom: 8px; }
-/* „fazolka“ s názvem skupiny a počtem akcí */
+/* štítek s názvem skupiny a počtem akcí: hranatý jako na webu obce, počet jako čtvereček přilepený
+   k pravému okraji (shora, zprava i zdola) */
 .day__group-label {
-  display: inline-flex; align-items: center; gap: 6px; flex: none; padding: 1px 10px; border-radius: 999px;
+  display: inline-flex; align-items: center; gap: 6px; flex: none; padding: 1px 10px; border-radius: 0;
   background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--heading);
   font-size: 0.8rem; font-weight: 700; line-height: 1.6;
 }
+.day__group-label:has(.day__group-count) { padding-right: 0; }
 .day__group-count {
-  display: inline-grid; place-items: center; min-width: 18px; height: 18px; margin-right: -6px; padding: 0 5px;
-  border-radius: 999px; background: var(--accent); color: var(--accent-text); font-size: 0.72rem; line-height: 1;
+  display: inline-grid; place-items: center; align-self: stretch; min-width: calc(0.8rem * 1.6 + 2px); margin: -1px 0 -1px 2px; padding: 0 5px;
+  border-radius: 0; background: var(--accent); color: var(--accent-text); font-size: 0.72rem; line-height: 1;
 }
 .day__long .day__group-label { background: color-mix(in srgb, var(--holiday) 14%, var(--surface)); }
 .day__long .day__group-count { background: var(--holiday); }
@@ -429,8 +436,8 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 :root[data-theme="dark"] { --hours-change-bg: #352d17; }
 .day__hours {
   margin: 0 0 8px; padding: 8px 14px; font-size: 0.88rem;
-  background: var(--hours-change-bg); border: 1px solid var(--border); border-left: 4px solid var(--hours-change);
-  border-radius: var(--radius); box-shadow: var(--shadow);
+  background: var(--hours-change-bg); border: 1px solid var(--border);
+  border-radius: 0; box-shadow: var(--shadow);
 }
 /* nadpis stejně velký jako název akce (.event__title) */
 .day__hours-title { display: inline-flex; align-items: center; gap: 6px; font-size: 1.02rem; line-height: 1.35; font-weight: 700; color: var(--hours-change); text-decoration: none; }
@@ -461,10 +468,10 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .month__nav h2 { margin: 0; font-size: 1.25rem; text-transform: capitalize; color: var(--heading); }
 .month__nav-buttons { display: flex; gap: 6px; }
 .icon-button {
-  display: inline-grid; place-items: center; width: 30px; height: 36px; border-radius: 8px;
+  display: inline-grid; place-items: center; width: 30px; height: 36px; border-radius: 0;
   border: 1px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; font: inherit;
 }
-.icon-button--text { width: auto; padding: 0 14px; border-radius: 8px; font-size: 0.9rem; }
+.icon-button--text { width: auto; padding: 0 14px; border-radius: 0; font-size: 0.9rem; }
 
 /* sbalení mřížky měsíce („Skrýt“ / „Zobrazit“): výška přes grid 1fr → 0fr, aby šla animovat */
 .month__body { display: grid; grid-template-rows: 1fr; transition: grid-template-rows 0.3s ease, opacity 0.3s ease; }
@@ -479,7 +486,7 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .month__toggle svg { width: 16px; height: 16px; }
 .month__toggle svg:first-child { margin-right: 2px; }
 @media (prefers-reduced-motion: reduce) { .month__body, .month__nav { transition: none; } }
-.month__grid { border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--surface); }
+.month__grid { border: 1px solid var(--border); border-radius: 0; overflow: hidden; background: var(--surface); }
 .month__weekdays { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); background: var(--surface-2); }
 .month__weekday { padding: 6px 8px; font-size: 0.78rem; font-weight: 700; color: var(--accent); text-transform: uppercase; }
 
@@ -520,13 +527,13 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .month__pill {
   position: relative; z-index: 1; cursor: pointer; align-self: center;
   display: flex; align-items: center; gap: 4px; min-width: 0; margin: 0 4px;
-  font-size: 0.75rem; line-height: 1.35; padding: 1px 6px 1px 2px; border-radius: 6px;
+  font-size: 0.75rem; line-height: 1.35; padding: 1px 6px 1px 2px; border-radius: 0;
   background: color-mix(in srgb, var(--icon-color) 14%, var(--surface));
   white-space: nowrap; overflow: hidden;
 }
 .month__pill--multi { background: color-mix(in srgb, var(--icon-color) 24%, var(--surface)); font-weight: 600; }
-.month__pill--before { margin-left: 0; border-top-left-radius: 0; border-bottom-left-radius: 0; }
-.month__pill--after { margin-right: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; }
+.month__pill--before { margin-left: 0; }
+.month__pill--after { margin-right: 0; }
 .month__pill:hover { filter: brightness(0.96); box-shadow: 0 0 0 1px var(--icon-color); }
 .month__pill .source-icon { width: 14px; height: 14px; }
 .month__pill span { overflow: hidden; text-overflow: ellipsis; }
@@ -535,14 +542,14 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
    číslo, ikony a svátek jsou nad ní s podkladem v barvě buňky, aby nesplývaly */
 .month__long {
   position: relative; z-index: 1; align-self: start; height: 2px; margin: 5px 6px 0;
-  border-radius: 2px; background: color-mix(in srgb, var(--icon-color) 45%, var(--surface)); pointer-events: none;
+  border-radius: 0; background: color-mix(in srgb, var(--icon-color) 45%, var(--surface)); pointer-events: none;
 }
 .month__day-head {
   position: relative; z-index: 2; align-self: flex-start; max-width: 100%;
-  margin: -1px 0 0 -1px; padding: 1px 4px 0 1px; border-radius: 3px; background: inherit; /* podklad i nad číslem, aby čára nevykukovala; mimo rámeček vybraného dne (2px) */
+  margin: -1px 0 0 -1px; padding: 1px 4px 0 1px; border-radius: 0; background: inherit; /* podklad i nad číslem, aby čára nevykukovala; mimo rámeček vybraného dne (2px) */
 }
-.month__long--before { margin-left: 0; border-top-left-radius: 0; border-bottom-left-radius: 0; }
-.month__long--after { margin-right: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; }
+.month__long--before { margin-left: 0; }
+.month__long--after { margin-right: 0; }
 .day__long { margin-bottom: 14px; }
 .month__more { position: relative; z-index: 1; pointer-events: none; align-self: center; margin: 0 6px; font-size: 0.72rem; color: var(--muted); }
 /* pravidelné akce na mobilu: plná kolečka vpravo od čísla dne */
@@ -583,14 +590,8 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
   .search { max-width: none; }
   .event { grid-template-columns: 1fr; }
   .event__aside { gap: 6px; margin-left: 8px; }
-  /* mobil: náhled nahoře vpravo (12 px shora i zprava) a text pod ním přes celou šířku (místo
-     pro náhled drží neviditelný plovoucí blok); vycentrování by kartu zbytečně natáhlo */
-  .event--image { --thumb-h: 56px; }
-  .event--image .event__body { padding-right: 0; }
-  .event--image .event__body::before {
-    content: ""; float: right; width: calc(var(--thumb-h) * var(--thumb-ratio, 1) + 8px); height: var(--thumb-h);
-  }
-  .event__image { top: var(--thumb-gap); }
+  /* mobil: užší náhled, ať zbyde víc místa na text */
+  .event--image { --thumb-w: 100px; }
   /* čas až pod názvem (event__when), sloupec s časem skrytý */
   .event__time { display: none; }
   .event__when { display: block; margin-top: 1px; font-variant-numeric: tabular-nums; font-weight: 600; font-size: 0.85rem; }
@@ -606,13 +607,13 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
      padding 1 px = čára pokračuje hned za posledním znakem */
   .month__day-head { line-height: 16px; margin: 0; padding: 0 1px 0 0; gap: 3px; max-width: calc(100% + 3px); }
   .month__day-number { top: 0; }
-  .month__pill, .month__pill--before, .month__pill--after { height: 7px; padding: 0; margin: 0 2px; border-radius: 3px; background: color-mix(in srgb, var(--icon-color) 72%, var(--surface)); }
-  .month__pill--before { margin-left: 0; border-top-left-radius: 0; border-bottom-left-radius: 0; }
-  .month__pill--after { margin-right: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; }
+  .month__pill, .month__pill--before, .month__pill--after { height: 7px; padding: 0; margin: 0 2px; border-radius: 0; background: color-mix(in srgb, var(--icon-color) 72%, var(--surface)); }
+  .month__pill--before { margin-left: 0; }
+  .month__pill--after { margin-right: 0; }
   .month__pill > * { display: none; }
   .month__pill--cancelled { opacity: 0.4; }
   /* „+N“ (víc akcí, než se vejde) šedě v pravém horním rohu dne */
-  .month__more { grid-row: 1 !important; align-self: start; justify-self: end; margin: 3px 3px 0 0; padding: 0 1px; border-radius: 3px; background: var(--surface); font-size: 0.68rem; line-height: 1.1; font-weight: 600; color: var(--muted); z-index: 3; }
+  .month__more { grid-row: 1 !important; align-self: start; justify-self: end; margin: 3px 3px 0 0; padding: 0 1px; border-radius: 0; background: var(--surface); font-size: 0.68rem; line-height: 1.1; font-weight: 600; color: var(--muted); z-index: 3; }
   .month__nav h2 { font-size: 1.1rem; white-space: nowrap; }
   .month__nav-buttons { gap: 4px; }
   .more--compact { gap: 4px 12px; font-size: 0.78rem; }
@@ -628,7 +629,7 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 /* bublina nad akcí v měsíci */
 .event-tooltip {
   position: absolute; z-index: 50; max-width: 320px; padding: 10px 12px; pointer-events: none;
-  background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 10px;
+  background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 0;
   box-shadow: 0 6px 24px rgb(0 0 0 / 0.16); font-size: 0.9rem; line-height: 1.4;
 }
 .event-tooltip[hidden] { display: none; }
@@ -651,7 +652,7 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 
 /* den vybraný v kalendáři */
 .day--selected > .day__heading { color: var(--accent); }
-.day--selected > .day__heading::before { content: ""; width: 4px; align-self: stretch; border-radius: 2px; background: var(--accent); }
+.day--selected > .day__heading::before { content: ""; width: 4px; align-self: stretch; border-radius: 0; background: var(--accent); }
 .day { scroll-margin-top: 12px; }
 
 /* vlastní ikona akce (#icon:… v popisu) */
@@ -676,18 +677,8 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 /* pozadí jako na www.ostopovice.cz, jen světlý režim; výška rámečku = výška obsahu (js/embed.js),
    takže bez posuvníků a bez min-height: 100vh (to by rámeček už nikdy nezmenšilo) */
 .embed { --bg: rgb(236 236 236); overflow: hidden; }
-/* embed: panely hranaté jako grafika webu obce (karty, filtry, měsíc, otevírací doby přes --radius) */
-.embed { --radius: 0; }
-.embed .day__regular > summary, .embed .event-tooltip, .embed .image-dialog { border-radius: 0; }
-/* embed: hranatá i tlačítka (zdroje, kategorie, navigace měsíce, hledání) a fazolky u dnů */
-.embed .chip, .embed .icon-button, .embed .search, .embed .day__shops, .embed .day__group-label,
-.embed .day__group-count, .embed .filters__toggle, .embed .event__image, .embed .date-badge,
-.embed .tag, .embed .month__pill, .embed .month__day-head, .embed .month__long, .embed .month__more { border-radius: 0; }
-/* embed: bez barevné čáry vlevo u akcí (barva zdroje) — rámeček karty všude stejný */
-.embed .event, .embed .event--important, .embed .day__hours { border-left: 1px solid var(--border); }
-/* počet v hranatém štítku Pravidelné / Dlouhodobé: čtvereček přilepený k pravému okraji (shora, zprava i zdola) */
-.embed .day__group-label:has(.day__group-count) { padding-right: 0; }
-.embed .day__group-count { align-self: stretch; height: auto; min-width: calc(14px * 1.6 + 2px); margin: -1px 0 -1px 2px; }
+/* počet ve štítku Pravidelné / Dlouhodobé: čtvereček podle písma štítku (14 px) */
+.embed .day__group-count { min-width: calc(14px * 1.6 + 2px); }
 /* nejbližší akce na úvodní stránce obce (embed-upcoming.html): průhledné pozadí (sekce obce má vlastní),
    karty bez stínu jako jejich dlaždice; název vede do kalendáře, ne na web zdroje */
 .embed--upcoming { --bg: transparent; }
@@ -707,18 +698,8 @@ html.embed--upcoming.embed--wide .event-strip__title .cat-icon { width: 24px; he
 html.embed--upcoming .day__heading > span:not(.day__relative):not(.day__holiday):not(.day__shops),
 html.embed--upcoming .event__time { color: rgb(61 129 140); }
 .upcoming .event { box-shadow: none; }
-/* vložené verze (kalendář i úvod obce): náhled plakátu všude stejně široký (200 px, na mobilu 100 px; bez ohledu na
-   poměr stran), lícuje s řádkem akce shora, zprava i zdola — výška = výška řádku, plakát se ořízne
-   (celý je po kliknutí); text vedle něj i na mobilu (bez plovoucího bloku). -1px: přes rámeček karty.
-   Náš web má náhled dál zmenšený uvnitř karty (kulaté rohy). */
-.embed .event--image { --thumb-w: 200px; min-height: 0; }
-.embed .event--image .event__body { padding-right: calc(var(--thumb-w) + var(--thumb-gap) - 14px); }
-.embed .event--image .event__body::before { content: none; }
-.embed .event__image { top: -1px; right: -1px; bottom: -1px; width: var(--thumb-w); height: auto; }
-.embed .event__image:hover { box-shadow: inset 0 0 0 2px var(--accent); }
-/* mobil: užší náhled, ať zbyde víc místa na text; čas pod názvem 16 px jako ostatní texty */
+/* mobil: čas pod názvem 16 px jako ostatní texty */
 @media (max-width: 640px) {
-  .embed .event--image { --thumb-w: 100px; }
   .embed .event__when { font-size: 16px; }
 }
 .upcoming .event:last-child { margin-bottom: 0; }
@@ -764,7 +745,7 @@ html.embed:not(.embed--upcoming) .more { font-size: 14px; }
 /* margin-top: horní hrana rámečku lícuje s písmem nadpisu akce (ne s horní hranou jeho řádku) */
 .date-badge {
   display: flex; flex-direction: column; align-items: center; width: 48px; margin: 3px 0 8px; overflow: hidden;
-  border: 1px solid var(--icon-color, var(--accent)); border-radius: 6px; background: var(--surface); line-height: 1;
+  border: 1px solid var(--icon-color, var(--accent)); border-radius: 0; background: var(--surface); line-height: 1;
 }
 .date-badge__month {
   align-self: stretch; padding: 3px 0 2px; text-align: center; background: var(--icon-color, var(--accent)); color: #fff;
@@ -799,7 +780,7 @@ html.embed:not(.embed--upcoming) .more { font-size: 14px; }
 @media (max-width: 640px) {
   .embed-intro__hours { display: none; }
 }
-.municipal__empty { padding: 14px 16px; margin: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.municipal__empty { padding: 14px 16px; margin: 0; background: var(--surface); border: 1px solid var(--border); border-radius: 0; }
 /* záhlaví obecních akcí: vpravo odkaz na otevírací doby (podtržený odkaz jako na webu obce) */
 .municipal__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0 0 10px; }
 .municipal__head .list-heading { margin: 0; }
