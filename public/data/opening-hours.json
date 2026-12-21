@@ -580,6 +580,18 @@
    "note": "uzavřená společnost"
   },
   {
+   "id": "xmxwl5k2kery",
+   "places": [
+    "u-volejniku"
+   ],
+   "from": "2026-12-21",
+   "to": "2026-12-21",
+   "hours": [
+    "11:00-22:00"
+   ],
+   "note": ""
+  },
+  {
    "id": "xmxojb98tl6l",
    "places": [
     "obecni-urad"
@@ -587,6 +599,18 @@
    "from": "2026-12-22",
    "to": "2027-01-05",
    "hours": [],
+   "note": ""
+  },
+  {
+   "id": "xmxwl5u2tzx2",
+   "places": [
+    "u-volejniku"
+   ],
+   "from": "2026-12-22",
+   "to": "2026-12-22",
+   "hours": [
+    "11:00-15:00"
+   ],
    "note": ""
   },
   {
@@ -606,6 +630,16 @@
    "id": "xmxt064ojlve",
    "places": [
     "knihovna"
+   ],
+   "from": "2026-12-23",
+   "to": "2027-01-01",
+   "hours": [],
+   "note": ""
+  },
+  {
+   "id": "xmxwl64fw09t",
+   "places": [
+    "u-volejniku"
    ],
    "from": "2026-12-23",
    "to": "2027-01-01",
