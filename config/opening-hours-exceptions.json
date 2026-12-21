@@ -173,6 +173,20 @@
       "editedAt": "2026-12-15T10:12:00.303Z"
     },
     {
+      "id": "xmxwl5u2tzx2",
+      "places": [
+        "u-volejniku"
+      ],
+      "from": "2026-12-22",
+      "to": "2026-12-22",
+      "hours": [
+        "11:00-15:00"
+      ],
+      "note": "",
+      "editedBy": "Radek",
+      "editedAt": "2026-12-21T01:18:09.728Z"
+    },
+    {
       "id": "xmxok4mbtkxj",
       "places": [
         "posta"
