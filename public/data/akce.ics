@@ -1601,22 +1601,6 @@ URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
-UID:knihovna-1hodbme@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20261228T180000Z
-DTEND:20261228T190000Z
-SUMMARY:Pilates & zdravá záda
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
- kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
- ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
- á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
- zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
- ilates-zdrava-zada-2026-12-28-19-00
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
 UID:nezarazene-13no6kx@ostopovice-events
 DTSTAMP:20261008T085748Z
 DTSTART:20261230T170000Z
@@ -1683,6 +1667,22 @@ URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-1sjizof@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270104T180000Z
+DTEND:20270104T190000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-01-04-19-00
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:nezarazene-yewcg2@ostopovice-events
 DTSTAMP:20261012T101029Z
 DTSTART;VALUE=DATE:20270105
@@ -1724,6 +1724,22 @@ DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
  roj: Nezařazené
 URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-e84qqh@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270107T140000Z
+DTEND:20270107T160000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-01-07-15-00
+CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-1u78fs0@ostopovice-events
@@ -1775,6 +1791,22 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/e
 CATEGORIES:Vzdělávání,Pro děti
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-zx6lkx@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270111T180000Z
+DTEND:20270111T190000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-01-11-19-00
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-1c8nq0u@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270113T074500Z
@@ -1798,6 +1830,22 @@ DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
  roj: Nezařazené
 URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-d12qpp@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270114T140000Z
+DTEND:20270114T160000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-01-14-15-00
+CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-qt54mf@ostopovice-events
@@ -1849,6 +1897,22 @@ URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-z5hnqa@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270118T180000Z
+DTEND:20270118T190000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-01-18-19-00
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:nezarazene-1xxc44r@ostopovice-events
 DTSTAMP:20261012T101029Z
 DTSTART;VALUE=DATE:20270119
@@ -1894,6 +1958,22 @@ URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-1kxzo99@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270121T140000Z
+DTEND:20270121T160000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-01-21-15-00
+CATEGORIES:Pro děti
+END:VEVENT
+BEGIN:VEVENT
 UID:seniori-ea44zn@ostopovice-events
 DTSTAMP:20261104T231522Z
 DTSTART:20270123T150000Z
@@ -1925,6 +2005,22 @@ SUMMARY:Cvičení ženy
 LOCATION:Sokolovna
 DESCRIPTION:cvičitelka Ivana Budíková\n\nZdroj: Nezařazené
 URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-19vuyhm@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270125T180000Z
+DTEND:20270125T190000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-01-25-19-00
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
@@ -1969,6 +2065,22 @@ URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-1kr0et2@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270128T140000Z
+DTEND:20270128T160000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-01-28-15-00
+CATEGORIES:Pro děti
+END:VEVENT
+BEGIN:VEVENT
 UID:nezarazene-ezv40x@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270131T160000Z
@@ -1989,6 +2101,22 @@ SUMMARY:Cvičení ženy
 LOCATION:Sokolovna
 DESCRIPTION:cvičitelka Ivana Budíková\n\nZdroj: Nezařazené
 URL:https://www.ostopovice.cz/spolky-a-kluby
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-le1toj@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270201T180000Z
+DTEND:20270201T190000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-02-01-19-00
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
@@ -2016,6 +2144,22 @@ URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-g02b7f@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270204T140000Z
+DTEND:20270204T160000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-02-04-15-00
+CATEGORIES:Pro děti
+END:VEVENT
+BEGIN:VEVENT
 UID:pripravovane-151pfly@ostopovice-events
 DTSTAMP:20261008T142643Z
 DTSTART;VALUE=DATE:20270205
@@ -2024,6 +2168,22 @@ SUMMARY:Poleskavský ples
 LOCATION:Sokolovna
 DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Kultura/Umění,Zábava
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-xuolac@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270208T180000Z
+DTEND:20270208T190000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-02-08-19-00
+CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-dbt5v0@ostopovice-events
@@ -2036,6 +2196,38 @@ DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
  ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
  it-joga-2027-02-10-08-45
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-bt7g0l@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270211T140000Z
+DTEND:20270211T160000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-02-11-15-00
+CATEGORIES:Pro děti
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-kfb40y@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270215T180000Z
+DTEND:20270215T190000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-02-15-19-00
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
@@ -2063,6 +2255,38 @@ URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři,Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-1hsvdce@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270218T140000Z
+DTEND:20270218T160000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-02-18-15-00
+CATEGORIES:Pro děti
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-16jk46c@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270222T180000Z
+DTEND:20270222T190000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-02-22-19-00
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-1lbfrzz@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270224T074500Z
@@ -2073,6 +2297,22 @@ DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
  ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
  it-joga-2027-02-24-08-45
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-4rxcnm@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270301T180000Z
+DTEND:20270301T190000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-03-01-19-00
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
@@ -2087,6 +2327,22 @@ DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
  it-joga-2027-03-03-08-45
 CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-5w264e@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270304T140000Z
+DTEND:20270304T160000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-03-04-15-00
+CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-1vjgdu5@ostopovice-events
@@ -2126,6 +2382,22 @@ DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-1fydmr5@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270308T180000Z
+DTEND:20270308T190000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-03-08-19-00
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-1ebetq1@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270310T074500Z
@@ -2136,6 +2408,38 @@ DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
  ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
  it-joga-2027-03-10-08-45
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-hmd1j0@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270311T140000Z
+DTEND:20270311T160000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-03-11-15-00
+CATEGORIES:Pro děti
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-d4pf4b@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270315T180000Z
+DTEND:20270315T190000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-03-15-19-00
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
@@ -2150,6 +2454,22 @@ DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
  it-joga-2027-03-17-08-45
 CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-tv2yi3@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270318T140000Z
+DTEND:20270318T160000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-03-18-15-00
+CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
 UID:seniori-17mco9b@ostopovice-events
@@ -2174,6 +2494,22 @@ URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-od5mp9@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270322T180000Z
+DTEND:20270322T190000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-03-22-19-00
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:pripravovane-qixv86@ostopovice-events
 DTSTAMP:20261116T091045Z
 DTSTART;VALUE=DATE:20270323
@@ -2196,6 +2532,22 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-1p4m4wj@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270329T170000Z
+DTEND:20270329T180000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-03-29-19-00
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-1u3puz5@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270331T064500Z
@@ -2206,6 +2558,38 @@ DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
  ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
  it-joga-2027-03-31-08-45
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-1a7v8ep@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270401T130000Z
+DTEND:20270401T150000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-04-01-15-00
+CATEGORIES:Pro děti
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-1uf9dla@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270405T170000Z
+DTEND:20270405T180000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-04-05-19-00
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
@@ -2242,6 +2626,22 @@ DESCRIPTION:Koniklecová louka\, Kamenná čtvrť (komentovaná prohlídka)
  \n\nZdroj: Klub seniorů
 URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Kultura/Umění,Sport/Pohyb,Senioři
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-1cts58q@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270408T130000Z
+DTEND:20270408T150000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-04-08-15-00
+CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
 UID:sokol-50muru@ostopovice-events
@@ -2328,6 +2728,22 @@ URL:https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-1nrr0zu@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270412T170000Z
+DTEND:20270412T180000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-04-12-19-00
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-zbshb@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270414T064500Z
@@ -2338,6 +2754,38 @@ DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
  ítány. Vstupné 180 Kč (dítě zdarma).\n\nZdroj: Knihovna
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
  it-joga-2027-04-14-08-45
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-pxsr88@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270415T130000Z
+DTEND:20270415T150000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-04-15-15-00
+CATEGORIES:Pro děti
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-vlc90n@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270419T170000Z
+DTEND:20270419T180000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-04-19-19-00
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
@@ -2354,6 +2802,22 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-732ndi@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270422T130000Z
+DTEND:20270422T150000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-04-22-15-00
+CATEGORIES:Pro děti
+END:VEVENT
+BEGIN:VEVENT
 UID:sokol-4ddw29@ostopovice-events
 DTSTAMP:20261007T224336Z
 DTSTART:20270425T083000Z
@@ -2363,6 +2827,22 @@ SUMMARY:Národní házená: 1. liga muži · Sokol Ostopovice – Sokol Kr
 LOCATION:TJ Sokol Ostopovice\, Osvobození 17/4\, Ostopovice
 DESCRIPTION:Zdroj: TJ Sokol
 URL:https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-10il8r1@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270426T170000Z
+DTEND:20270426T180000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-04-26-19-00
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
@@ -2398,6 +2878,22 @@ DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Ostatní
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-4el33n@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270429T130000Z
+DTEND:20270429T150000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-04-29-15-00
+CATEGORIES:Pro děti
+END:VEVENT
+BEGIN:VEVENT
 UID:pripravovane-sx73ya@ostopovice-events
 DTSTAMP:20261116T025316Z
 DTSTART;VALUE=DATE:20270430
@@ -2416,6 +2912,22 @@ SUMMARY:Májové políbení - sousedské setkání
 LOCATION:Bosonožská alej
 DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Ostatní
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-1poeb1h@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270503T170000Z
+DTEND:20270503T180000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-05-03-19-00
+CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-xuycts@ostopovice-events
@@ -2442,6 +2954,38 @@ URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-16d2uwd@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270506T130000Z
+DTEND:20270506T150000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-05-06-15-00
+CATEGORIES:Pro děti
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-1tman9x@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270510T170000Z
+DTEND:20270510T180000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-05-10-19-00
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-r1wa6w@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270512T064500Z
@@ -2453,6 +2997,22 @@ DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
  it-joga-2027-05-12-08-45
 CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-c8gbpf@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270513T130000Z
+DTEND:20270513T150000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-05-13-15-00
+CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-1ye5f12@ostopovice-events
@@ -2473,6 +3033,22 @@ SUMMARY:Národní házená: 1. liga muži · Sokol Ostopovice – SK Studé
 LOCATION:TJ Sokol Ostopovice\, Osvobození 17/4\, Ostopovice
 DESCRIPTION:Zdroj: TJ Sokol
 URL:https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-cihq6g@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270517T170000Z
+DTEND:20270517T180000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-05-17-19-00
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
@@ -2501,6 +3077,38 @@ URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři,Kultura/Umění,Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-1lrkea9@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270520T130000Z
+DTEND:20270520T150000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-05-20-15-00
+CATEGORIES:Pro děti
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-1910y9i@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270524T170000Z
+DTEND:20270524T180000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-05-24-19-00
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-1bp47k7@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270526T064500Z
@@ -2512,6 +3120,22 @@ DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
  it-joga-2027-05-26-08-45
 CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-1qt4was@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270527T130000Z
+DTEND:20270527T150000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-05-27-15-00
+CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-1oa262h@ostopovice-events
@@ -2557,6 +3181,22 @@ DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-j1ndvo@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270531T170000Z
+DTEND:20270531T180000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-05-31-19-00
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-1md4w6u@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270602T064500Z
@@ -2581,6 +3221,22 @@ URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-y2z9zd@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270603T130000Z
+DTEND:20270603T150000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-06-03-15-00
+CATEGORIES:Pro děti
+END:VEVENT
+BEGIN:VEVENT
 UID:pripravovane-1beoxjv@ostopovice-events
 DTSTAMP:20261116T025316Z
 DTSTART;VALUE=DATE:20270606
@@ -2588,6 +3244,22 @@ DTEND;VALUE=DATE:20270607
 SUMMARY:Ostoběh
 LOCATION:U Hitlerova mostu
 DESCRIPTION:Zdroj: Připravované akce
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-zcln7u@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270607T170000Z
+DTEND:20270607T180000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-06-07-19-00
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
@@ -2602,6 +3274,22 @@ DESCRIPTION:Terapeutická jóga s Klárou Judexovou. Děti jako doprovod v
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
  it-joga-2027-06-09-08-45
 CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-1rsg6k9@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270610T130000Z
+DTEND:20270610T150000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-06-10-15-00
+CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-1xl367q@ostopovice-events
@@ -2625,6 +3313,22 @@ URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-asew32@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270614T170000Z
+DTEND:20270614T180000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-06-14-19-00
+CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-o5ej4v@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270616T064500Z
@@ -2638,6 +3342,22 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-djsefg@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270617T130000Z
+DTEND:20270617T150000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-06-17-15-00
+CATEGORIES:Pro děti
+END:VEVENT
+BEGIN:VEVENT
 UID:pripravovane-tkl77e@ostopovice-events
 DTSTAMP:20261008T143306Z
 DTSTART;VALUE=DATE:20270619
@@ -2646,6 +3366,22 @@ SUMMARY:Mladé hody
 LOCATION:Sokolovna
 DESCRIPTION:Zdroj: Připravované akce
 CATEGORIES:Kultura/Umění,Zábava
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-36o6@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270621T170000Z
+DTEND:20270621T180000Z
+SUMMARY:Pilates & zdravá záda
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Pravidelné pondělní lekce pilates pro zdravá záda s lektor
+ kou Marií Pražákovou. Cena za lekci je 100\,-\, prosíme o platbu v hot
+ ovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezen
+ á\, prosíme nejlépe o rezervaci místa předem vyplněním formuláře 
+ zde.\n\nKontakt na lektorku: 723 370 423\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ ilates-zdrava-zada-2027-06-21-19-00
+CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-i1oppv@ostopovice-events
@@ -2669,6 +3405,22 @@ SUMMARY:Vycházka – Kounice
 DESCRIPTION:vlakem\, cestou kolem řeky\n\nZdroj: Klub seniorů
 URL:https://www.klub-senioru-ostopovice.cz/clanky/program.html
 CATEGORIES:Senioři
+END:VEVENT
+BEGIN:VEVENT
+UID:knihovna-19wlzj6@ostopovice-events
+DTSTAMP:20261008T021418Z
+DTSTART:20270624T130000Z
+DTEND:20270624T150000Z
+SUMMARY:Knihovna dětem
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
+ ějí pobýt\, ať už s rodiči\, prarodiči nebo kamarády. K dispozici 
+ jsou deskovky\, knihy a materiály k tvoření pro volnou zábavu i naše 
+ knihovnice Markéta s inspirací a programem pro zájemce o vedenou činno
+ st.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
+ nihovna-detem-2027-06-24-15-00
+CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-1ezhzrp@ostopovice-events
