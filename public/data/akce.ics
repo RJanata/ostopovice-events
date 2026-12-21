@@ -19,31 +19,6 @@ URL:https://www.ostopovice.cz/kalendar-akci/oznameni-o-zmene-oteviraci-doby
 CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT
-UID:nezarazene-1s97wmy@ostopovice-events
-DTSTAMP:20261017T083522Z
-DTSTART:20261021T160000Z
-DTEND:20261021T170000Z
-SUMMARY:Mše svatá
-LOCATION:Kaple Ostopovice
-DESCRIPTION:Bl. Karla Rakouského\nÚmysl: za Josefa a Žofii Strakovy\, sy
- ny Jiřího · a Josefa\, Christýnu\, Alenu a živou rodinu\n\nZdroj: Nez
- ařazené
-URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
-CATEGORIES:Církev
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-1ld5nrc@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20261021T163000Z
-DTEND:20261021T173000Z
-SUMMARY:Cvičení ženy
-LOCATION:Sokolovna
-DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
- roj: Nezařazené
-URL:https://www.ostopovice.cz/spolky-a-kluby
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
 UID:knihovna-zvngm@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20261022T130000Z
