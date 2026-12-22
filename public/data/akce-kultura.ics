@@ -169,7 +169,7 @@ SUMMARY:Vystoupení dětí: Adventní jarmark a rozsvícení vánočního s
  tromu
 LOCATION:U Kaple
 DESCRIPTION:Zdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#3
 CATEGORIES:Pro děti,Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
@@ -323,6 +323,18 @@ SUMMARY:Výstava ostopovického betlému
 LOCATION:Kaple sv. Jana Křtitele
 DESCRIPTION:Zdroj: Obec
 CATEGORIES:Pro děti,Církev,Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
+UID:skola-1v6io2s@ostopovice-events
+DTSTAMP:20261222T213703Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Tříkrálové koledování ve škole
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:Zdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+CATEGORIES:Pro děti,Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-qt54mf@ostopovice-events

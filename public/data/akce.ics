@@ -553,7 +553,7 @@ DESCRIPTION:Srdečně Vás zveme na charitativní polévku ve stodole! Naš
  ineste si s sebou prosím vlastní oblíbený hrnek a lžičku — ušetř
  íte nám práci a z Všeho vlastního hrníčku Vám bude chutnat lépe.\
  n\n2. ročník\nŠtědrost a laskavost v jednom hrnku.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#3
 CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
@@ -621,7 +621,7 @@ LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
   Ostopovice
 DESCRIPTION:Dílna\, 18.00 až 20.00\, školní jídlena\, pro přihlášen
  é.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#3
 CATEGORIES:Vzdělávání,Tvoření,Pro děti
 END:VEVENT
 BEGIN:VEVENT
@@ -837,7 +837,7 @@ SUMMARY:Vystoupení dětí: Adventní jarmark a rozsvícení vánočního s
  tromu
 LOCATION:U Kaple
 DESCRIPTION:Zdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#3
 CATEGORIES:Pro děti,Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
@@ -1662,6 +1662,18 @@ URL:https://www.ostopovice.cz/odpadove-hospodarstvi#pytlovy_sber_odpadu
 CATEGORIES:Obec
 END:VEVENT
 BEGIN:VEVENT
+UID:skola-1v6io2s@ostopovice-events
+DTSTAMP:20261222T213703Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Tříkrálové koledování ve škole
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:Zdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+CATEGORIES:Pro děti,Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
 UID:nezarazene-18lvp2h@ostopovice-events
 DTSTAMP:20261012T101029Z
 DTSTART;VALUE=DATE:20270106
@@ -1693,6 +1705,18 @@ DESCRIPTION:rehabilitační cvičení\, cvičitelka Jana Spiříková\n\nZd
  roj: Nezařazené
 URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
+END:VEVENT
+BEGIN:VEVENT
+UID:skola-178zfar@ostopovice-events
+DTSTAMP:20261222T213703Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:O škole po škole
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:Jím vědomě\, žiji udržitelně.\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
 UID:knihovna-e84qqh@ostopovice-events
