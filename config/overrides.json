@@ -572,6 +572,18 @@
       "imageOffset": 3,
       "editedBy": "Radek",
       "editedAt": "2026-12-22T21:32:51.232Z"
+    },
+    "skola-178zfar": {
+      "image": "https://api.craz.cz/ostopovice-events/images/2a7d4335c0286b51fdab.webp",
+      "categories": [
+        "vzdelavani",
+        "deti"
+      ],
+      "start": "2027-01-07T16:00:00.000Z",
+      "end": "2027-01-07T18:00:00.000Z",
+      "allDay": false,
+      "editedBy": "Radek",
+      "editedAt": "2026-12-22T21:59:52.444Z"
     }
   }
 }
