@@ -3,7 +3,8 @@
 // může plakát vyměnit za nový design.
 //
 // Stránka Canvy (/design/…/view) má v HTML vložený celý dokument jako JSON
-// (window['bootstrap'] = JSON.parse('…')) se zkrácenými názvy klíčů. Používáme:
+// (<script type="application/json" id="__bootstrap_json__">, do 20. 12. 2026
+// window['bootstrap'] = JSON.parse('…')) se zkrácenými názvy klíčů. Používáme:
 //   dokument:  I = obrázky [{ id, files: [{ url }] }], D.A.A = stránky, O = čas poslední úpravy
 //   stránka:   E = prvky
 //   prvek:     A? = typ (K text, I obrázek), A = shora, B = zleva, D = šířka, C = výška
@@ -35,6 +36,14 @@ function decodeJsString(literal) {
     if (u || x) return String.fromCharCode(parseInt(u || x, 16));
     return simple[c] ?? c;
   });
+}
+
+/** Data vložená ve stránce Canvy (nová i starší podoba zápisu); null = ve stránce nejsou. */
+function readBootstrap(html) {
+  const json = cheerio.load(html)('script#__bootstrap_json__').text();
+  if (json) return JSON.parse(json);
+  const match = html.match(/window\['bootstrap'\]\s*=\s*JSON\.parse\('((?:[^'\\]|\\[\s\S])*)'\)/);
+  return match ? JSON.parse(decodeJsString(match[1])) : null;
 }
 
 /** Najde v bootstrap JSONu dokument: objekt s obrázky (I) a stránkami (D.A.A). */
@@ -174,9 +183,9 @@ function pageEvents(page, markerIds, source, posterUrl) {
 export async function fetchEvents(source, { log } = {}) {
   const posterUrl = await findPosterUrl(source);
   const html = await fetchText(posterUrl, { userAgent: BROWSER_USER_AGENT });
-  const match = html.match(/window\['bootstrap'\]\s*=\s*JSON\.parse\('((?:[^'\\]|\\[\s\S])*)'\)/);
-  if (!match) throw new Error('Stránka Canvy nemá vložená data plakátu (změnila se Canva, nebo vrátila „Unsupported client“?)');
-  const doc = findDocument(JSON.parse(decodeJsString(match[1])));
+  const bootstrap = readBootstrap(html);
+  if (!bootstrap) throw new Error('Stránka Canvy nemá vložená data plakátu (změnila se Canva, nebo vrátila „Unsupported client“?)');
+  const doc = findDocument(bootstrap);
   if (!doc) throw new Error('V datech Canvy chybí dokument se stránkami');
   // akce odkazují přímo na svůj list plakátu (…/view#2 = 2. list), bez sledovacích parametrů utm_… / utlId
   const posterLink = new URL(posterUrl).origin + new URL(posterUrl).pathname;
