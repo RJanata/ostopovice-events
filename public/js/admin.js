@@ -533,7 +533,7 @@ const URL_PATTERN = /^https?:\/\/\S+$/i;
 const EDITOR_ACTIONS = `<span class="admin-card__actions">
     <button type="button" class="button button--small" data-action="save">Uložit</button>
     <button type="button" class="button button--small button--ghost" data-action="cancel">Zrušit</button>
-    <button type="button" class="link-button admin-reset" data-action="reset" title="Zahodit všechny ruční úpravy akce">Vrátit původní stav</button>
+    <button type="button" class="button button--small button--ghost" data-action="reset" title="Vrátit původní stav – zahodit všechny ruční úpravy akce">Vrátit</button>
   </span>`;
 const INLINE_FIELDS = ['title', 'location', 'note', 'description'];
 const INLINE_PLACEHOLDERS = {

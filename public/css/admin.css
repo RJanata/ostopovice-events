@@ -29,7 +29,14 @@
 
 /* seznam akcí: výpis jako pod kalendářem (dny, Pravidelné / Dlouhodobé rozbalené), vpravo nahoře
    v kartě Upravit (v editoru Uložit / Zrušit / Vrátit), dole štítky (upraveno, skryto…) */
-.admin-row--hidden :is(.event, .event-strip) { opacity: 0.5; }
+/* zešednutí skryté a proběhlé akce: jen obsah karty, tlačítka vpravo nahoře (.event__aside) zůstávají výrazná */
+:is(.admin-row, .admin-editor__card) .event--past { opacity: 1; }
+.admin-row .event--past:is(.event-strip, .event) > :not(.event__body, .event__aside),
+.admin-row .event--past > .event__body > :not(.event__aside) { opacity: 0.7; }
+.admin-row--hidden :is(.event, .event-strip) > :not(.event__body, .event__aside),
+.admin-row--hidden .event > .event__body > :not(.event__aside),
+.admin-editor__card.is-hidden .event > :not(.event__body),
+.admin-editor__card.is-hidden .event > .event__body > :not(.event__aside) { opacity: 0.5 !important; }
 .admin-row--hidden :is(.event__title, .event-strip__title) { text-decoration: line-through; }
 .admin-row--editing { margin-bottom: 8px; }
 .admin-row--editing .admin-edit { margin-top: 0; }
@@ -39,7 +46,6 @@
 
 /* ručně upravené části akce */
 :root { --edited: #b45309; }
-:root[data-theme="dark"] { --edited: #f0a24b; }
 .admin-badge { padding: 0 6px; border-radius: 0; font-size: 0.72rem; line-height: 1.6; background: var(--surface-2); color: var(--text); }
 .admin-badge--changed { background: color-mix(in srgb, var(--accent) 16%, transparent); }
 .admin-badge--hidden { background: color-mix(in srgb, #b3261e 16%, transparent); }
@@ -80,14 +86,12 @@
 .admin-scope { display: flex; flex-wrap: wrap; gap: 6px 16px; }
 .admin-scope legend { width: 100%; margin-bottom: 2px; }
 .admin-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-.admin-reset { margin-left: auto; }
 
 .admin-actions .admin-status { margin: 0; }
 .admin-last-update { margin: 10px 0 0; }
 
 /* tlačítko přegenerování, když na webu chybí uložené úpravy */
 .button--alert { background: #8b1a1a; border-color: #8b1a1a; color: #fff; box-shadow: 0 0 0 3px color-mix(in srgb, #8b1a1a 25%, transparent); }
-:root[data-theme="dark"] .button--alert { background: #b3261e; border-color: #b3261e; }
 
 /* správa otevíracích dob */
 .hours-form select { max-width: 100%; }
@@ -150,7 +154,6 @@
 .admin-editor { position: relative; }
 .admin-editor__help { margin: 0; }
 .admin-editor__card .event { margin: 0; }
-.admin-editor__card.is-hidden .event { opacity: 0.45; }
 .admin-editor__card.is-hidden::before {
   content: "Skrytá akce – na webu ani v kalendářích se nezobrazí"; display: block; margin-bottom: 4px;
   font-size: 0.8rem; font-weight: 600; color: #b3261e;
