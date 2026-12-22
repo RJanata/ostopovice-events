@@ -1030,34 +1030,13 @@ function fitRegularDots() {
 }
 
 /**
- * Čas aktualizace a stav zdrojů jsou v data/status.json (mění se každým během, proto ne
- * v events.json) → doplnit do dat; bez něj (starší nasazení) zůstanou hodnoty z events.json.
+ * Čas aktualizace je v data/status.json (mění se každým během, proto ne v events.json);
+ * bez něj (starší nasazení) zůstane hodnota z events.json. Nefunkční zdroje se na webu
+ * neukazují, hlásí je jen robot v GitHub issue.
  */
 async function withStatus(events, url) {
   const status = await fetch(url, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-  if (!status) return events;
-  const byId = Object.fromEntries((status.sources || []).map((s) => [s.id, s]));
-  return {
-    ...events,
-    generatedAt: status.generatedAt,
-    sources: events.sources.map((s) => ({ ...s, ...byId[s.id] })),
-  };
-}
-
-// Krátký výpadek zdroje návštěvníky neruší (data jsou pár hodin stará, ale platná);
-// upozornění až když se zdroj nepodařilo načíst déle než STALE_HOURS.
-const STALE_HOURS = 24;
-
-function renderStatus() {
-  const staleBefore = Date.now() - STALE_HOURS * 3600e3;
-  const failed = data.sources.filter((s) => s.ok === false && (!s.lastSuccess || Date.parse(s.lastSuccess) < staleBefore));
-  const box = document.getElementById('status');
-  if (!failed.length) { box.hidden = true; return; }
-  box.hidden = false;
-  box.innerHTML = failed.map((s) => {
-    const since = s.lastSuccess ? ` Zobrazujeme data z ${new Date(s.lastSuccess).toLocaleString('cs-CZ', { timeZone: TIME_ZONE })}.` : '';
-    return `<div>Zdroj <strong>${escapeHtml(s.name)}</strong> se při poslední aktualizaci nepodařilo načíst.${since}</div>`;
-  }).join('');
+  return status ? { ...events, generatedAt: status.generatedAt } : events;
 }
 
 /** Odkazy na weby zdrojů v textu (embed.html, data-source-link = id zdroje nebo doplňkového zdroje). */
@@ -1262,14 +1241,6 @@ function renderFiltersSummary() {
   document.getElementById('filters-summary').textContent = selectionParts().join(' · ');
 }
 
-function setupThemeToggle() {
-  const button = document.getElementById('theme-toggle');
-  if (!button) return; // embed.html
-  const sync = () => button.setAttribute('aria-pressed', String(document.documentElement.getAttribute('data-theme') === 'dark'));
-  sync();
-  button.addEventListener('click', () => { window.toggleTheme(); sync(); });
-}
-
 function setupEvents() {
   let searchTimer;
   // vlastní křížek místo prohlížečového (ten je vidět jen při najetí myší / v Chrome)
@@ -1415,7 +1386,6 @@ async function init() {
   if (state.query) state.calendarCollapsed = state.collapsedBySearch = true; // odkaz s hledáním
   setupEvents();
   setupSubscribe();
-  setupThemeToggle();
   setupHeaderFit();
   setupFiltersToggle();
   setupEventTooltip();
@@ -1445,7 +1415,6 @@ async function init() {
   placesById = Object.fromEntries((data.places || []).map((p) => [p.id, p]));
   categoriesById = Object.fromEntries(data.categories.map((c) => [c.id, c]));
   data.events.forEach(prepareEvent);
-  renderStatus();
   renderFooter();
   update({ keepHash: true });
 }

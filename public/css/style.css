@@ -3,6 +3,7 @@
 /* paleta podle prolidiostopovice.cz: světle šedomodré pozadí, modrá #4d6da4 jako akcent,
    tmavě modrá #173762 na nadpisy, linky #dde4ec, stíny do modra */
 :root {
+  color-scheme: only light; /* vždy světlý režim, ani prohlížeč ho nemá ztmavovat */
   --bg: #f5f7fa;
   --surface: #ffffff;
   --surface-2: #eef2f6;
@@ -17,22 +18,6 @@
   --holiday: #8a3a66;
   --shadow: 0 1px 2px rgb(20 45 80 / 0.05), 0 4px 14px rgb(20 45 80 / 0.06);
   --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-}
-
-:root[data-theme="dark"] {
-  --bg: #121a26;
-  --surface: #1a2433;
-  --surface-2: #233044;
-  --text: #e6eaf0;
-  --heading: #dbe5f5;
-  --muted: #9ba7b8;
-  --border: #2f3c52;
-  --accent: #8ba6d6;
-  --accent-text: #0f1a26;
-  --accent-2: #ff5a72;
-  --today: #33301f;
-  --holiday: #d39cbc;
-  --shadow: none;
 }
 
 * { box-sizing: border-box; }
@@ -85,7 +70,6 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
   margin-left: -2px; padding: 0 6px; border-radius: 0; background: #d9f2e1; color: #1f6b3a;
   font-size: 0.66rem; font-weight: 700; line-height: 1.6; letter-spacing: 0.04em; text-transform: uppercase;
 }
-:root[data-theme="dark"] .badge-new { background: #1f3d2a; color: #9fdcb2; }
 
 /* záložky (jen v administraci: Správa akcí ↔ Otevírací doby) */
 .site-nav { grid-column: 1 / -1; grid-row: 3; display: flex; gap: 4px; margin-top: 14px; border-bottom: 1px solid var(--border); }
@@ -111,14 +95,10 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .button:hover { filter: brightness(1.05); }
 
 .site-header__actions { display: flex; gap: 8px; align-items: center; }
-.theme-toggle {
-  display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 0;
+.admin-link {
+  display: none; place-items: center; width: 38px; height: 38px; border-radius: 0;
   border: 1px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer;
 }
-.theme-toggle .icon-sun { display: none; }
-:root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
-:root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
-.admin-link { display: none; }
 :root[data-admin] .admin-link { display: inline-grid; }
 
 .link-button { background: none; border: 0; padding: 0; font: inherit; color: var(--accent); cursor: pointer; text-decoration: underline; }
@@ -254,14 +234,6 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .search__clear svg { width: 16px; height: 16px; }
 
 
-/* ---------- Stav zdrojů ---------- */
-
-.status {
-  margin: 0 0 16px; padding: 10px 14px; border-radius: 0;
-  background: #fff3e0; color: #7a4a00; border: 1px solid #f0d2a2; font-size: 0.9rem;
-}
-:root[data-theme="dark"] .status { background: #3a2c12; color: #f2cf93; border-color: #5a4520; }
-
 /* ---------- Seznam ---------- */
 
 .day { margin: 0 0 18px; }
@@ -278,8 +250,6 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
   background: #dcf3e3; color: #14532d; cursor: help;
 }
 .day__shops--closed { background: #fbe1e1; color: #9b2c2c; }
-:root[data-theme="dark"] .day__shops { background: #1f3d2a; color: #9fdcb2; }
-:root[data-theme="dark"] .day__shops--closed { background: #44262a; color: #f2a8a8; }
 
 .event {
   /* sloupec času: „17:00 / – 18:30“ se vejde, rozsah vícedenní akce se zalomí */
@@ -391,9 +361,7 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .event-strip__time .when { display: inline; }
 .event-strip .event__note { margin-left: 28px; color: var(--text); }
 .event-strip.event--cancelled .event-strip__title { text-decoration: line-through; }
-:root[data-theme="dark"] .event-strip { color: #f5d27a; }
 .event--important .event__title { color: #5c3d00; }
-:root[data-theme="dark"] .event--important .event__title { color: #f5d27a; }
 
 /* pravidelné akce: sbalené do jednoho řádku na konci dne */
 .day__regular { margin: 0 0 8px; font-size: 0.9rem; }
@@ -430,10 +398,8 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .day--empty { margin-bottom: 10px; }
 /* změněné otevírací doby u dne (výjimky ze stránky Otevírací doby) */
 :root { --hours-change: #b45309; }
-:root[data-theme="dark"] { --hours-change: #f0a24b; }
 /* jako karta akce (čára vlevo v barvě), podbarvená světle žlutě */
 :root { --hours-change-bg: #fff8e1; }
-:root[data-theme="dark"] { --hours-change-bg: #352d17; }
 .day__hours {
   margin: 0 0 8px; padding: 8px 14px; font-size: 0.88rem;
   background: var(--hours-change-bg); border: 1px solid var(--border);
@@ -562,11 +528,10 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 
 /* ---------- Patička ---------- */
 
-/* tmavě modrá patička jako na prolidiostopovice.cz (v obou režimech) */
+/* tmavě modrá patička jako na prolidiostopovice.cz */
 .site-footer { margin-top: 40px; padding: 24px 0 32px; background: #112c55; color: rgb(255 255 255 / 0.78); font-size: 0.85rem; }
 .site-footer a { color: #fff; }
 .site-footer a:hover { color: #c9d8f2; }
-:root[data-theme="dark"] .site-footer { background: #0b1a33; }
 .site-footer p { margin: 0 0 6px; }
 /* zdroje jako běžný text (účaří sedí s okolní větou), ikona jen podsazená k písmu */
 .site-footer__source { white-space: nowrap; }
@@ -581,10 +546,10 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 /* ---------- Mobil ---------- */
 
 @media (max-width: 640px) {
-  /* úsporná hlavička: méně místa nahoře, bez přepínače tmavého režimu */
+  /* úsporná hlavička: méně místa nahoře */
   .site-header { padding: 12px 0 2px; }
-  /* na mobilu bez přepínače tmavého režimu a správy, přepnutí stránek zůstává */
-  .site-header__actions .theme-toggle { display: none !important; }
+  /* na mobilu bez odkazu na správu, přepnutí stránek zůstává */
+  .site-header__actions .admin-link { display: none !important; }
   .page-switch { height: 34px; padding: 0 10px; font-size: 0.88rem; }
   .filters { margin: 8px 0 12px; }
   .search { max-width: none; }
@@ -670,7 +635,6 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 
 /* upozornění ke dni (Silvestr: zkrácená otevírací doba prodejen) — žlutě */
 .day__shops--notice { background: #fdf0c4; color: #7a5200; }
-:root[data-theme="dark"] .day__shops--notice { background: #45391a; color: #f5d27a; }
 
 /* ---------- Vložený kalendář (embed.html, iframe na webu obce) ---------- */
 

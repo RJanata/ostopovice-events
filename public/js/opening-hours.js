@@ -496,12 +496,6 @@ function setup() {
     render();
   });
   window.addEventListener('hashchange', () => { if (readHash()) writeHash(); render(); });
-  const toggle = $('theme-toggle');
-  if (toggle) { // ve vložené verzi (embed-oteviraci-doby.html) přepínač není
-    const sync = () => toggle.setAttribute('aria-pressed', String(document.documentElement.getAttribute('data-theme') === 'dark'));
-    sync();
-    toggle.addEventListener('click', () => { window.toggleTheme(); sync(); });
-  }
   // stav „otevřeno / zavřeno“ se mění s časem → po minutě překreslit (jen když je stránka vidět)
   setInterval(() => { if (!document.hidden) render(); }, 60000);
 }

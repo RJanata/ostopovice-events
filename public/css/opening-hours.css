@@ -5,7 +5,6 @@
 :root { --interval-w: 5.3em; --card-min: 245px; }
 /* nejužší karta týdne = název dne + dvě doby vedle sebe */
 .embed[data-font="sofia"] { --interval-w: 5.85em; --card-min: 270px; }
-:root[data-theme="dark"] { --exception: #f0a24b; --open: #7fc79a; }
 
 .hours-tools {
   display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: space-between;
@@ -66,9 +65,6 @@
 .hours-status--open { background: #dcf3e3; color: #22663a; }
 .hours-status--closed { background: #fbe1e1; color: #9b2c2c; }
 .hours-status--soon { background: #dcf3e3; color: #22663a; } /* zavírají do hodiny: pořád otevřeno → zeleně */
-:root[data-theme="dark"] .hours-status--open { background: #1f3d2a; color: #9fdcb2; }
-:root[data-theme="dark"] .hours-status--closed { background: #44262a; color: #f2a8a8; }
-:root[data-theme="dark"] .hours-status--soon { background: #1f3d2a; color: #9fdcb2; }
 
 /* dny v týdnu */
 .hours-days { list-style: none; margin: 0; padding: 0; font-size: 0.88rem; }
@@ -174,8 +170,6 @@
   background: #dcf3e3; color: #14532d; cursor: help;
 }
 .hours-shops--closed { background: #fbe1e1; color: #9b2c2c; }
-:root[data-theme="dark"] .hours-shops { background: #1f3d2a; color: #9fdcb2; }
-:root[data-theme="dark"] .hours-shops--closed { background: #44262a; color: #f2a8a8; }
 
 /* ---------- Denní přehled (dnes / večer zítra) ---------- */
 .today { margin: 0 0 28px; }
@@ -288,7 +282,6 @@
 
 /* upozornění ke dni (Silvestr) — žlutá fazolka */
 .hours-shops--notice { background: #fdf0c4; color: #7a5200; }
-:root[data-theme="dark"] .hours-shops--notice { background: #45391a; color: #f5d27a; }
 
 /* důležité akce (#dulezite v kalendáři, např. svoz odpadu): pruh nad přehledem Dnes/Zítra — světle žlutě */
 .today__important {
@@ -300,12 +293,10 @@
 .today__important a { display: inline-flex; align-items: center; gap: 8px; color: inherit; font-weight: 600; text-decoration: none; }
 .today__important a:hover { text-decoration: underline; }
 .today__important .cat-icon, .today__important svg { width: 20px; height: 20px; flex: none; }
-:root[data-theme="dark"] .today__important { color: #f5d27a; }
 /* týden: ikonka důležité akce u dne (sběrný dvůr) */
 .hours-day__important { display: inline-flex; align-self: center; margin-left: 6px; color: #b07800; cursor: help; }
 .hours-day__important + .hours-day__important { margin-left: 3px; }
 .hours-day__important .cat-icon, .hours-day__important svg { width: 15px; height: 15px; }
-:root[data-theme="dark"] .hours-day__important { color: #f5d27a; }
 .today__important .cat-icon, .hours-day__important .cat-icon, .hours-detail .cat-icon { background: currentColor; }
 .hours-detail .cat-icon { width: 12px; height: 12px; position: relative; top: 1px; }
 /* odkaz „Jiná otevírací doba?“ pod přehledem */

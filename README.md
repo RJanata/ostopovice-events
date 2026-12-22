@@ -154,7 +154,7 @@ celý týden ukazuje panely míst se šipkami týdnů. Filtr Obec / Pohostinstv�
 
 ## Chování sběru
 
-- Zdroj, který selže, nesmaže svá data: zůstanou poslední úspěšně stažená. Web ukáže upozornění, až když se zdroj nedaří načíst déle než 24 hodin (`STALE_HOURS` v `js/app.js`); chybu vždy vidíš v `data/status.json` (`ok`, `error`, `failingSince`). Při chybě sítě se stahování zkouší znovu po 5, 15 a 30 s a nakonec přes náš server na NASu (`api.craz.cz/ostopovice-events/fetch`, stáhne jen weby ze `config/sources.json`; `FETCH_RELAY=off` zálohu vypne) — malé české hostingy občas celé hodiny nepustí GitHub. Když zdroj nejde stáhnout déle než 12 h, robot napíše komentář do issue „Nefunkční zdroje (upozornění)“ (a znovu, až zase funguje).
+- Zdroj, který selže, nesmaže svá data: zůstanou poslední úspěšně stažená. Návštěvníkům se výpadek na webu neukazuje; chybu vidíš v `data/status.json` (`ok`, `error`, `failingSince`). Při chybě sítě se stahování zkouší znovu po 5, 15 a 30 s a nakonec přes náš server na NASu (`api.craz.cz/ostopovice-events/fetch`, stáhne jen weby ze `config/sources.json`; `FETCH_RELAY=off` zálohu vypne) — malé české hostingy občas celé hodiny nepustí GitHub. Když zdroj nejde stáhnout déle než 12 h, robot napíše komentář do issue „Nefunkční zdroje (upozornění)“ (a znovu, až zase funguje).
 - Čas běhu a stav zdrojů jsou v `public/data/status.json`, který není v gitu (workflow si ho před sběrem stáhne z webu) — diff `events.json` a `.ics` tak ukazuje jen skutečné změny akcí.
 - Zdroj, který najednou vrátí 0 akcí, i když dřív nějaké měl, se bere jako chyba (nejspíš se změnil web).
 - Proběhlé akce se drží 400 dní.
@@ -182,7 +182,7 @@ celý týden ukazuje panely míst se šipkami týdnů. Filtr Obec / Pohostinstv�
 ## Vložení do jiného webu (embed.html, embed-oteviraci-doby.html)
 
 `/embed` (kalendář) a `/embed-oteviraci-doby` jsou odlehčené stránky pro iframe (např. na
-www.ostopovice.cz): bez záhlaví, patičky a tmavého režimu, pozadí `rgb(236, 236, 236)` jako web
+www.ostopovice.cz): bez záhlaví a patičky, pozadí `rgb(236, 236, 236)` jako web
 obce, šířku i okraje dává rodičovská stránka. Písmo systémové jako u nás; na zkoušku
 `?font=sofia` = Sofia Pro jako web obce, JEN lokální ukázka (placené písmo, web obce ho jiné
 adrese nepustí; soubory kopíruje build ukázky do `public/fonts/sofia-pro/`, ta je v `.gitignore`).
