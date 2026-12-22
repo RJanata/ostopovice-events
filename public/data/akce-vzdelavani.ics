@@ -175,6 +175,22 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/v
 CATEGORIES:Kultura/Umění,Vzdělávání
 END:VEVENT
 BEGIN:VEVENT
+UID:skola-178zfar@ostopovice-events
+DTSTAMP:20261222T213703Z
+DTSTART:20270107T160000Z
+DTEND:20270107T180000Z
+SUMMARY:O škole po škole: Skutečně zdravá škola
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:Čeká vás dvouhodinový interaktivní workshop „JÍM VĚDOM
+ Ě – ŽIJU UDRŽITELNĚ“\, který vás zbaví představy\, že o jídl
+ e se dá mluvit jen formou nudné teorie. Připravte se na podvečer plný
+  praktických tipů do běžného života. Programem nás provede lektorka
+  Mgr. Andrea Hrušková ze Skutečně zdravé školy.\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+CATEGORIES:Vzdělávání,Pro děti
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-1ulvu99@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270111T090000Z

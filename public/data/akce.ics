@@ -1707,18 +1707,6 @@ URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
-UID:skola-178zfar@ostopovice-events
-DTSTAMP:20261222T213703Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:O škole po škole
-LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
-  Ostopovice
-DESCRIPTION:Jím vědomě\, žiji udržitelně.\n\nZdroj: Škola
-URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
-CATEGORIES:Pro děti
-END:VEVENT
-BEGIN:VEVENT
 UID:knihovna-e84qqh@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270107T140000Z
@@ -1733,6 +1721,22 @@ DESCRIPTION:Čas\, kdy otevíráme dveře všem dětem\, které u nás cht
 URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
  nihovna-detem-2027-01-07-15-00
 CATEGORIES:Pro děti
+END:VEVENT
+BEGIN:VEVENT
+UID:skola-178zfar@ostopovice-events
+DTSTAMP:20261222T213703Z
+DTSTART:20270107T160000Z
+DTEND:20270107T180000Z
+SUMMARY:O škole po škole: Skutečně zdravá škola
+LOCATION:Mateřská škola a Základní škola Ostopovice\, Školní 2/18\,
+  Ostopovice
+DESCRIPTION:Čeká vás dvouhodinový interaktivní workshop „JÍM VĚDOM
+ Ě – ŽIJU UDRŽITELNĚ“\, který vás zbaví představy\, že o jídl
+ e se dá mluvit jen formou nudné teorie. Připravte se na podvečer plný
+  praktických tipů do běžného života. Programem nás provede lektorka
+  Mgr. Andrea Hrušková ze Skutečně zdravé školy.\n\nZdroj: Škola
+URL:https://www.canva.com/design/DAGxcmxsJ1s/4lR4hImhURClAKt9NXl7dg/view#2
+CATEGORIES:Vzdělávání,Pro děti
 END:VEVENT
 BEGIN:VEVENT
 UID:pripravovane-1u78fs0@ostopovice-events
