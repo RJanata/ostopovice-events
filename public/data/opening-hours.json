@@ -109,11 +109,6 @@
    },
    "events": [
     {
-     "day": "2026-12-15",
-     "time": "18:00",
-     "title": "Vánoce známé, neznámé / přednáška"
-    },
-    {
      "day": "2026-12-17",
      "time": "15:00",
      "title": "Knihovna dětem"
@@ -387,6 +382,11 @@
      "day": "2027-04-21",
      "time": "8:45",
      "title": "Lit jóga"
+    },
+    {
+     "day": "2027-04-22",
+     "time": "15:00",
+     "title": "Knihovna dětem"
     }
    ]
   },

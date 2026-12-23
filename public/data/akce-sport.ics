@@ -8,21 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:knihovna-178aiil@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20261023T063000Z
-DTEND:20261023T074000Z
-SUMMARY:ZRUŠENO Lit jóga
-STATUS:CANCELLED
-LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
-DESCRIPTION:Základy hatha a fyzio jógy\, principy zdravého pohybu s Adé
- lou Rujzl. Děti jako doprovod vítány. Vstupné 100 Kč (dítě zdarma).
- \n\nZdroj: Knihovna
-URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/z
- ruseno-lit-joga-2026-10-23-08-30
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
 UID:sokol-1okkrm7@ostopovice-events
 DTSTAMP:20261007T224336Z
 DTSTART:20261025T093000Z
