@@ -1819,6 +1819,27 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/k
 CATEGORIES:Pro děti
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-1lujrst@ostopovice-events
+DTSTAMP:20261224T113019Z
+DTSTART:20270114T170000Z
+DTEND:20270114T190000Z
+SUMMARY:Pavel Klusák & Karel Veselý: Touhy\, sny a lovesongy
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Co o naší společnosti prozrazují popové hity? Jedinečný 
+ multimediální večer dvojice hudebních publicistů nabídne průřez d
+ ějinami československého a českého popu od 50. let po dnešek. Pavel 
+ Klusák a Karel Veselý\, zkušení komentátoři významných i bizarníc
+ h momentů popkultury\, představí své (...)\n\nCo o naší společnosti
+  prozrazují popové hity? Jedinečný multimediální večer dvojice hude
+ bních publicistů nabídne průřez dějinami československého a česk
+ ého popu od 50. let po dnešek. Pavel Klusák a Karel Veselý\, zkušení
+  komentátoři významných i bizarních momentů popkultury\, představí
+  své (...)\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/p
+ avel-klusak-karel-vesely-touhy-sny-a-lovesongy-1
+CATEGORIES:Vzdělávání
+END:VEVENT
+BEGIN:VEVENT
 UID:knihovna-qt54mf@ostopovice-events
 DTSTAMP:20261117T001528Z
 DTSTART:20270116T080000Z
