@@ -231,22 +231,6 @@
  ],
  "events": [
   {
-   "id": "knihovna-75ln0h",
-   "source": "knihovna",
-   "title": "Semper Fidelis / výstava",
-   "start": "2025-11-05T14:00:00.000Z",
-   "end": "2025-11-19T18:00:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/semper-fidelis-vystava",
-   "description": "Na 10. listopad připadá 250. výročí námořní pěchoty Spojených států (USMC), jejímž členem byl i ostopovický občan Tony S. Spurlin. U této příležitosti zveme na výstavu upomínkových předmětů z osobní sbírky pana Spurlina.",
-   "image": "https://static.wixstatic.com/media/6e4a73_8108538b22cb4315aedfbe01669d6497~mv2.png",
-   "categories": [
-    "kultura"
-   ],
-   "added": "2026-10-07T22:43:36.000Z"
-  },
-  {
    "id": "knihovna-we7330",
    "source": "knihovna",
    "title": "Hravý klub pro děti",
@@ -3691,23 +3675,6 @@
    "added": "2026-10-08T08:57:48.000Z"
   },
   {
-   "id": "nezarazene-qi21ye",
-   "source": "nezarazene",
-   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
-   "start": "2026-10-07T16:30:00.000Z",
-   "end": "2026-10-07T16:30:00.000Z",
-   "allDay": false,
-   "location": "Restaurace U Volejníků",
-   "url": "https://www.facebook.com/events/1454231353296252",
-   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
-   "image": "",
-   "categories": [
-    "ostatni"
-   ],
-   "added": "2026-10-08T02:28:26.000Z",
-   "place": "u-volejniku"
-  },
-  {
    "id": "nezarazene-62g964",
    "source": "nezarazene",
    "title": "Cvičení ženy",
@@ -3727,6 +3694,23 @@
     "sport"
    ],
    "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-qi21ye",
+   "source": "nezarazene",
+   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
+   "start": "2026-10-07T16:30:00.000Z",
+   "end": "2026-10-07T16:30:00.000Z",
+   "allDay": false,
+   "location": "Restaurace U Volejníků",
+   "url": "https://www.facebook.com/events/1454231353296252",
+   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
+   "image": "",
+   "categories": [
+    "ostatni"
+   ],
+   "added": "2026-10-08T02:28:26.000Z",
+   "place": "u-volejniku"
   },
   {
    "id": "knihovna-nmnfay",
@@ -5827,6 +5811,26 @@
    "originalAllDay": true
   },
   {
+   "id": "nezarazene-4suete",
+   "source": "nezarazene",
+   "title": "Mše svatá",
+   "start": "2026-11-25T17:00:00.000Z",
+   "end": "2026-11-25T18:00:00.000Z",
+   "allDay": false,
+   "location": "Kaple Ostopovice",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
+   "description": "Sv. Kateřiny Alexandrijské, panny a mučednice\nÚmysl: za Josefa a Františku Pernických, děti, rodiče Burianovy, syna Zdeňka a vnuka",
+   "image": "",
+   "tagCategories": [
+    "cirkev"
+   ],
+   "categories": [
+    "cirkev"
+   ],
+   "feed": "farnost-troubsko",
+   "added": "2026-11-22T21:47:43.160Z"
+  },
+  {
    "id": "nezarazene-1uclek6",
    "source": "nezarazene",
    "title": "Adventní dílna s Monikou Stoklasovou",
@@ -5846,26 +5850,6 @@
    ],
    "hidden": true,
    "added": "2026-11-06T10:48:43.168Z"
-  },
-  {
-   "id": "nezarazene-4suete",
-   "source": "nezarazene",
-   "title": "Mše svatá",
-   "start": "2026-11-25T17:00:00.000Z",
-   "end": "2026-11-25T18:00:00.000Z",
-   "allDay": false,
-   "location": "Kaple Ostopovice",
-   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
-   "description": "Sv. Kateřiny Alexandrijské, panny a mučednice\nÚmysl: za Josefa a Františku Pernických, děti, rodiče Burianovy, syna Zdeňka a vnuka",
-   "image": "",
-   "tagCategories": [
-    "cirkev"
-   ],
-   "categories": [
-    "cirkev"
-   ],
-   "feed": "farnost-troubsko",
-   "added": "2026-11-22T21:47:43.160Z"
   },
   {
    "id": "nezarazene-1p8xtg0",
@@ -7181,8 +7165,8 @@
    "categories": [
     "obec"
    ],
-   "hidden": true,
-   "added": "2026-12-17T20:35:11.493Z"
+   "added": "2026-12-17T20:35:11.493Z",
+   "hidden": true
   },
   {
    "id": "svatky-1e99sf9",

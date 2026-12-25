@@ -8,41 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:sokol-1okkrm7@ostopovice-events
-DTSTAMP:20261007T224336Z
-DTSTART:20261025T093000Z
-DTEND:20261025T104500Z
-SUMMARY:Národní házená: 1. liga muži · Sokol Ostopovice – Sokol Svi
- nov
-LOCATION:TJ Sokol Ostopovice\, Osvobození 17/4\, Ostopovice
-DESCRIPTION:Výsledek: 13:20\n\nZdroj: TJ Sokol
-URL:https://nhjmop.cz/hriste.php?oddil=TJ+Sokol+Ostopovice
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-17bzm8e@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20261025T160000Z
-DTEND:20261025T173000Z
-SUMMARY:Malá kopaná
-LOCATION:Sokolovna (venkovní hřiště)
-DESCRIPTION:Marek Vašák tel. [724 063 294](tel:+420724063294)  - muži 
- všech věkových kategorií.\n\n #fotbal\n\nZdroj: Nezařazené
-URL:https://www.ostopovice.cz/spolky-a-kluby
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-hegyht@ostopovice-events
-DTSTAMP:20261008T021418Z
-DTSTART:20261025T180000Z
-DTEND:20261025T190000Z
-SUMMARY:Cvičení ženy
-LOCATION:Sokolovna
-DESCRIPTION:cvičitelka Ivana Budíková\n\nZdroj: Nezařazené
-URL:https://www.ostopovice.cz/spolky-a-kluby
-CATEGORIES:Sport/Pohyb
-END:VEVENT
-BEGIN:VEVENT
 UID:knihovna-iknwj2@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20261026T180000Z
