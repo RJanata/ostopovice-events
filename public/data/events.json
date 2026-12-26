@@ -231,23 +231,6 @@
  ],
  "events": [
   {
-   "id": "knihovna-we7330",
-   "source": "knihovna",
-   "title": "Hravý klub pro děti",
-   "start": "2025-11-20T15:00:00.000Z",
-   "end": "2025-11-20T16:00:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/hravy-klub-pro-deti-2025-11-20-16-00",
-   "description": "Klub je určen pro každého ve věku od 3 do 15 let, kdo se chce zábavnou a hravou formou seznámit s knihovnou a různými literárními žánry.\n\nKlub je určen pro každého ve věku od 6 do 15 let, kdo se chce zábavnou a hravou formou seznámit s knihovnou a různými literárními žánry. V každé hodině budeme číst něco jiného, a proto na sobě hodiny nebudou závislé. Budeme si číst knížky, které nás baví, povídat si o nich, hrát a něco malého si vyrobíme. Scházet se budeme každý čtvrtek odpoledne, kdy bude knihovna jen a jen naše.\n\nKlub je zdarma. Kapacita je omezená na 10 dětí ve věku od 6 do 15 let.…",
-   "image": "https://static.wixstatic.com/media/11062b_34a2fde861eb4f0cbe0cccd8faca563c~mv2.jpg",
-   "recurring": true,
-   "categories": [
-    "deti"
-   ],
-   "added": "2026-10-08T02:14:18.000Z"
-  },
-  {
    "id": "knihovna-6vxi5a",
    "source": "knihovna",
    "title": "Pilates & zdravá záda",
@@ -5811,6 +5794,26 @@
    "originalAllDay": true
   },
   {
+   "id": "nezarazene-4suete",
+   "source": "nezarazene",
+   "title": "Mše svatá",
+   "start": "2026-11-25T17:00:00.000Z",
+   "end": "2026-11-25T18:00:00.000Z",
+   "allDay": false,
+   "location": "Kaple Ostopovice",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
+   "description": "Sv. Kateřiny Alexandrijské, panny a mučednice\nÚmysl: za Josefa a Františku Pernických, děti, rodiče Burianovy, syna Zdeňka a vnuka",
+   "image": "",
+   "tagCategories": [
+    "cirkev"
+   ],
+   "categories": [
+    "cirkev"
+   ],
+   "feed": "farnost-troubsko",
+   "added": "2026-11-22T21:47:43.160Z"
+  },
+  {
    "id": "nezarazene-1uclek6",
    "source": "nezarazene",
    "title": "Adventní dílna s Monikou Stoklasovou",
@@ -5830,26 +5833,6 @@
    ],
    "hidden": true,
    "added": "2026-11-06T10:48:43.168Z"
-  },
-  {
-   "id": "nezarazene-4suete",
-   "source": "nezarazene",
-   "title": "Mše svatá",
-   "start": "2026-11-25T17:00:00.000Z",
-   "end": "2026-11-25T18:00:00.000Z",
-   "allDay": false,
-   "location": "Kaple Ostopovice",
-   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
-   "description": "Sv. Kateřiny Alexandrijské, panny a mučednice\nÚmysl: za Josefa a Františku Pernických, děti, rodiče Burianovy, syna Zdeňka a vnuka",
-   "image": "",
-   "tagCategories": [
-    "cirkev"
-   ],
-   "categories": [
-    "cirkev"
-   ],
-   "feed": "farnost-troubsko",
-   "added": "2026-11-22T21:47:43.160Z"
   },
   {
    "id": "nezarazene-1p8xtg0",
