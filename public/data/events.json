@@ -2763,8 +2763,8 @@
    "categories": [
     "deti"
    ],
-   "hidden": true,
-   "added": "2026-10-12T20:49:02.880Z"
+   "added": "2026-10-12T20:49:02.880Z",
+   "hidden": true
   },
   {
    "id": "knihovna-s3etba",
@@ -2848,8 +2848,8 @@
    "categories": [
     "deti"
    ],
-   "hidden": true,
-   "added": "2026-10-12T20:49:02.880Z"
+   "added": "2026-10-12T20:49:02.880Z",
+   "hidden": true
   },
   {
    "id": "skola-7r5spe",
@@ -2865,8 +2865,8 @@
    "categories": [
     "deti"
    ],
-   "hidden": true,
-   "added": "2026-10-12T20:49:02.880Z"
+   "added": "2026-10-12T20:49:02.880Z",
+   "hidden": true
   },
   {
    "id": "knihovna-1hielbe",
@@ -3164,8 +3164,8 @@
    "categories": [
     "deti"
    ],
-   "hidden": true,
-   "added": "2026-10-12T20:49:02.880Z"
+   "added": "2026-10-12T20:49:02.880Z",
+   "hidden": true
   },
   {
    "id": "skola-18rk5l9",
@@ -3181,8 +3181,8 @@
    "categories": [
     "deti"
    ],
-   "hidden": true,
-   "added": "2026-10-12T20:49:02.880Z"
+   "added": "2026-10-12T20:49:02.880Z",
+   "hidden": true
   },
   {
    "id": "knihovna-99mghm",
@@ -5222,12 +5222,12 @@
    "categories": [
     "deti"
    ],
+   "added": "2026-10-28T09:38:45.482Z",
    "note": "Srdečně Vás zveme na charitativní polévku ve stodole! Naši druháčci pro Vás uvaří lahodnou krémovou zeleninovou polévku. Přineste si s sebou prosím vlastní oblíbený hrnek a lžičku — ušetříte nám práci a z Všeho vlastního hrníčku Vám bude chutnat lépe.",
    "originalLocation": "",
    "originalStart": "2026-11-16",
    "originalEnd": "2026-11-16",
-   "originalAllDay": true,
-   "added": "2026-10-28T09:38:45.482Z"
+   "originalAllDay": true
   },
   {
    "id": "obec-o1n869",
@@ -5385,8 +5385,8 @@
     "tvoreni",
     "deti"
    ],
-   "originalEnd": "2026-11-19T17:00:00.000Z",
-   "added": "2026-10-27T20:43:48.297Z"
+   "added": "2026-10-27T20:43:48.297Z",
+   "originalEnd": "2026-11-19T17:00:00.000Z"
   },
   {
    "id": "knihovna-5a999r",
@@ -5985,12 +5985,12 @@
     "deti",
     "kultura"
    ],
+   "added": "2026-10-28T09:38:45.482Z",
    "originalTitle": "Adventní jarmark",
    "originalLocation": "",
    "originalStart": "2026-11-29",
    "originalEnd": "2026-11-29",
-   "originalAllDay": true,
-   "added": "2026-10-28T09:38:45.482Z"
+   "originalAllDay": true
   },
   {
    "id": "nezarazene-1ytvbob",
@@ -7004,11 +7004,11 @@
     "deti",
     "kultura"
    ],
+   "added": "2026-12-02T08:00:24.353Z",
    "hidden": true,
    "originalStart": "2026-12-21",
    "originalEnd": "2026-12-21",
-   "originalAllDay": true,
-   "added": "2026-12-02T08:00:24.353Z"
+   "originalAllDay": true
   },
   {
    "id": "knihovna-l0efdh",
@@ -7064,12 +7064,12 @@
     "kultura",
     "deti"
    ],
+   "added": "2026-11-30T15:30:18.443Z",
    "imageOffset": 26,
    "originalImage": "",
    "originalStart": "2026-12-22",
    "originalEnd": "2026-12-22",
-   "originalAllDay": true,
-   "added": "2026-11-30T15:30:18.443Z"
+   "originalAllDay": true
   },
   {
    "id": "nezarazene-mxxab3",
@@ -7619,13 +7619,13 @@
     "vzdelavani",
     "deti"
    ],
+   "added": "2026-12-22T21:37:03.094Z",
    "originalTitle": "O škole po škole",
    "originalDescription": "Jím vědomě, žiji udržitelně.",
    "originalImage": "",
    "originalStart": "2027-01-07",
    "originalEnd": "2027-01-07",
-   "originalAllDay": true,
-   "added": "2026-12-22T21:37:03.094Z"
+   "originalAllDay": true
   },
   {
    "id": "pripravovane-1u78fs0",
