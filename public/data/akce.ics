@@ -8,16 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:nezarazene-rxienv@ostopovice-events
-DTSTAMP:20261012T101029Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-SUMMARY:Svoz pytlového odpadu
-DESCRIPTION:Zdroj: Nezařazené
-URL:https://www.ostopovice.cz/odpadove-hospodarstvi#pytlovy_sber_odpadu
-CATEGORIES:Obec
-END:VEVENT
-BEGIN:VEVENT
 UID:obec-19w2sk2@ostopovice-events
 DTSTAMP:20261027T095021Z
 DTSTART;VALUE=DATE:20261028
@@ -1493,13 +1483,14 @@ URL:https://www.ostopovice.cz/spolky-a-kluby
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
-UID:nezarazene-13no6kx@ostopovice-events
-DTSTAMP:20261008T085748Z
+UID:nezarazene-kj8pzf@ostopovice-events
+DTSTAMP:20261227T111111Z
 DTSTART:20261230T170000Z
 DTEND:20261230T180000Z
 SUMMARY:Mše svatá
-LOCATION:Kaple sv. Jana Křtitele
-DESCRIPTION:Zdroj: Nezařazené
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Úmysl: za Josefa Zahradníka\, rodiče\, · rodinu Zahradníko
+ vu\, Turečkovu · a za Jiřího a Marii Kubovy\n\nZdroj: Nezařazené
 URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
 CATEGORIES:Církev
 END:VEVENT

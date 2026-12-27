@@ -228,13 +228,14 @@ DESCRIPTION:Zdroj: Obec
 CATEGORIES:Pro děti,Církev,Kultura/Umění
 END:VEVENT
 BEGIN:VEVENT
-UID:nezarazene-13no6kx@ostopovice-events
-DTSTAMP:20261008T085748Z
+UID:nezarazene-kj8pzf@ostopovice-events
+DTSTAMP:20261227T111111Z
 DTSTART:20261230T170000Z
 DTEND:20261230T180000Z
 SUMMARY:Mše svatá
-LOCATION:Kaple sv. Jana Křtitele
-DESCRIPTION:Zdroj: Nezařazené
+LOCATION:Kaple Ostopovice
+DESCRIPTION:Úmysl: za Josefa Zahradníka\, rodiče\, · rodinu Zahradníko
+ vu\, Turečkovu · a za Jiřího a Marii Kubovy\n\nZdroj: Nezařazené
 URL:https://farnost.troubsko.cz/?q=content/porad-bohosluzeb
 CATEGORIES:Církev
 END:VEVENT

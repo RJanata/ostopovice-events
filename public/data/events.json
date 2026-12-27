@@ -7295,18 +7295,16 @@
    "added": "2026-10-08T02:14:18.000Z"
   },
   {
-   "id": "nezarazene-13no6kx",
+   "id": "nezarazene-kj8pzf",
    "source": "nezarazene",
    "title": "Mše svatá",
    "start": "2026-12-30T17:00:00.000Z",
    "end": "2026-12-30T18:00:00.000Z",
    "allDay": false,
-   "location": "Kaple sv. Jana Křtitele",
+   "location": "Kaple Ostopovice",
    "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
-   "description": "",
+   "description": "Úmysl: za Josefa Zahradníka, rodiče, · rodinu Zahradníkovu, Turečkovu · a za Jiřího a Marii Kubovy",
    "image": "",
-   "sourceTag": "farnost-troubsko",
-   "recurring": true,
    "tagCategories": [
     "cirkev"
    ],
@@ -7314,8 +7312,7 @@
     "cirkev"
    ],
    "feed": "farnost-troubsko",
-   "feedTag": true,
-   "added": "2026-10-08T08:57:48.000Z"
+   "added": "2026-12-27T11:11:11.026Z"
   },
   {
    "id": "nezarazene-6aq36l",
