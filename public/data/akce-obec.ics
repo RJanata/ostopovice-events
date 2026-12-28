@@ -8,27 +8,6 @@ X-WR-TIMEZONE:Europe/Prague
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:obec-19w2sk2@ostopovice-events
-DTSTAMP:20261027T095021Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-SUMMARY:Státní svátek
-DESCRIPTION:Svoz odpadu bude probíhat jako obvykle. Sběrný dvůr bude uz
- avřen.\n\nZdroj: Obec
-URL:https://www.ostopovice.cz/kalendar-akci/statni-svatek
-CATEGORIES:Obec
-END:VEVENT
-BEGIN:VEVENT
-UID:nezarazene-x7zvb8@ostopovice-events
-DTSTAMP:20261012T101029Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-SUMMARY:Svoz komunálního odpadu
-DESCRIPTION:Zdroj: Nezařazené
-URL:https://www.ostopovice.cz/odpadove-hospodarstvi
-CATEGORIES:Obec
-END:VEVENT
-BEGIN:VEVENT
 UID:nezarazene-4hqvxt@ostopovice-events
 DTSTAMP:20261106T105944Z
 DTSTART;VALUE=DATE:20261104
