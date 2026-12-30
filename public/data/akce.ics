@@ -1834,6 +1834,21 @@ URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/l
 CATEGORIES:Sport/Pohyb
 END:VEVENT
 BEGIN:VEVENT
+UID:knihovna-18m916f@ostopovice-events
+DTSTAMP:20261230T220715Z
+DTSTART:20270120T170000Z
+DTEND:20270120T183000Z
+SUMMARY:Jaroslav Pulicar: V zimě / komentovaná prohlídka
+LOCATION:Obecní knihovna Ostopovice\, Lípová 67/15\, Ostopovice
+DESCRIPTION:Komentovaná prohlídka výstavy brněnského momentního fotog
+ rafa Jaroslava Pulicara\, jednoho z nejvýraznějších českých dokument
+ aristů\, který v roce 2021 obdržel cenu Osobnost české fotografie Aso
+ ciace profesionálních fotografů.\n\nZdroj: Knihovna
+URL:https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/j
+ aroslav-pulicar-v-zime-komentovana-prohlidka
+CATEGORIES:Kultura/Umění
+END:VEVENT
+BEGIN:VEVENT
 UID:nezarazene-1uh1nmn@ostopovice-events
 DTSTAMP:20261008T021418Z
 DTSTART:20270120T173000Z
