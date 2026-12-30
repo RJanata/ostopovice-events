@@ -231,23 +231,6 @@
  ],
  "events": [
   {
-   "id": "knihovna-6vxi5a",
-   "source": "knihovna",
-   "title": "Pilates & zdravá záda",
-   "start": "2025-11-24T18:00:00.000Z",
-   "end": "2025-11-24T19:00:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/pilates-zdrava-zada-2025-11-24-19-00",
-   "description": "Pravidelné pondělní lekce pilates pro zdravá záda s lektorkou Marií Pražákovou. Cena za lekci je 100,-, prosíme o platbu v hotovosti na místě. Vlastní podložku s sebou.\n\nKapacita sálu je omezená, prosíme nejlépe o rezervaci místa předem vyplněním formuláře zde.\n\nKontakt na lektorku: 723 370 423",
-   "image": "https://static.wixstatic.com/media/6e4a73_acb7384564b8458aa26d817ed39d2dfc~mv2.jpg",
-   "recurring": true,
-   "categories": [
-    "sport"
-   ],
-   "added": "2026-10-08T02:14:18.000Z"
-  },
-  {
    "id": "knihovna-88fknx",
    "source": "knihovna",
    "title": "Historie Ostopovic & Přepište dějiny Live / křest knihy",
