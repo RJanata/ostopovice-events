@@ -21,12 +21,6 @@
  ],
  "important": [
   {
-   "day": "2026-12-23",
-   "time": "",
-   "title": "Svoz komunálního odpadu",
-   "icon": "trash"
-  },
-  {
    "day": "2027-01-05",
    "time": "",
    "title": "Svoz pytlového odpadu",
@@ -713,16 +707,6 @@
   }
  ],
  "exceptions": [
-  {
-   "id": "xmxktcu1l96y",
-   "places": [
-    "u-volejniku"
-   ],
-   "from": "2026-12-16",
-   "to": "2026-12-16",
-   "hours": [],
-   "note": "uzavřená společnost"
-  },
   {
    "id": "xmxwl5k2kery",
    "places": [
