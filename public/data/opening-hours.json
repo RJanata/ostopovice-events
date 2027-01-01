@@ -43,6 +43,30 @@
    "time": "",
    "title": "Svoz komunálního odpadu",
    "icon": "trash"
+  },
+  {
+   "day": "2027-02-02",
+   "time": "",
+   "title": "Svoz pytlového odpadu",
+   "icon": "moneybag"
+  },
+  {
+   "day": "2027-02-03",
+   "time": "",
+   "title": "Svoz komunálního odpadu",
+   "icon": "trash"
+  },
+  {
+   "day": "2027-02-16",
+   "time": "",
+   "title": "Svoz pytlového odpadu",
+   "icon": "moneybag"
+  },
+  {
+   "day": "2027-02-17",
+   "time": "",
+   "title": "Svoz komunálního odpadu",
+   "icon": "trash"
   }
  ],
  "places": [

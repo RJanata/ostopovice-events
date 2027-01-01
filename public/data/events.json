@@ -231,22 +231,6 @@
  ],
  "events": [
   {
-   "id": "knihovna-88fknx",
-   "source": "knihovna",
-   "title": "Historie Ostopovic & Přepište dějiny Live / křest knihy",
-   "start": "2025-11-26T17:00:00.000Z",
-   "end": "2025-11-26T20:00:00.000Z",
-   "allDay": false,
-   "location": "",
-   "url": "https://www.knihovnaostopovice.cz/podrobnosti-o-ud-losti-a-registrace/historie-ostopovic-prepiste-dejiny-live-krest-knihy",
-   "description": "Zlatý hřeb cyklu Historie Ostopovic. Slavnostní křest knihy Ostopovice: Dějiny obce mezi vinohrady a dálnicí spojený s živým natáčením populárního podcastu Martina Gromana a Michala Stehlíka Přepište dějiny.",
-   "image": "https://static.wixstatic.com/media/6e4a73_dcc1fdea779d46d3873ad79e4f22411b~mv2.jpg",
-   "categories": [
-    "vzdelavani"
-   ],
-   "added": "2026-10-07T22:43:36.000Z"
-  },
-  {
    "id": "knihovna-1jlew74",
    "source": "knihovna",
    "title": "Hravý klub pro děti",
@@ -3641,6 +3625,23 @@
    "added": "2026-10-08T08:57:48.000Z"
   },
   {
+   "id": "nezarazene-qi21ye",
+   "source": "nezarazene",
+   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
+   "start": "2026-10-07T16:30:00.000Z",
+   "end": "2026-10-07T16:30:00.000Z",
+   "allDay": false,
+   "location": "Restaurace U Volejníků",
+   "url": "https://www.facebook.com/events/1454231353296252",
+   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
+   "image": "",
+   "categories": [
+    "ostatni"
+   ],
+   "added": "2026-10-08T02:28:26.000Z",
+   "place": "u-volejniku"
+  },
+  {
    "id": "nezarazene-62g964",
    "source": "nezarazene",
    "title": "Cvičení ženy",
@@ -3660,23 +3661,6 @@
     "sport"
    ],
    "added": "2026-10-08T02:14:18.000Z"
-  },
-  {
-   "id": "nezarazene-qi21ye",
-   "source": "nezarazene",
-   "title": "Společně pro Ostopovice: Společně na pivo (nebo limo)",
-   "start": "2026-10-07T16:30:00.000Z",
-   "end": "2026-10-07T16:30:00.000Z",
-   "allDay": false,
-   "location": "Restaurace U Volejníků",
-   "url": "https://www.facebook.com/events/1454231353296252",
-   "description": "Zaujal vás náš volební program, chcete se na něco zeptat nebo jen poznat naše kandidátky a kandidáty?Tak se za námi zastavte! Těšíme se na viděnou!",
-   "image": "",
-   "categories": [
-    "ostatni"
-   ],
-   "added": "2026-10-08T02:28:26.000Z",
-   "place": "u-volejniku"
   },
   {
    "id": "knihovna-nmnfay",
@@ -5777,6 +5761,26 @@
    "originalAllDay": true
   },
   {
+   "id": "nezarazene-4suete",
+   "source": "nezarazene",
+   "title": "Mše svatá",
+   "start": "2026-11-25T17:00:00.000Z",
+   "end": "2026-11-25T18:00:00.000Z",
+   "allDay": false,
+   "location": "Kaple Ostopovice",
+   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
+   "description": "Sv. Kateřiny Alexandrijské, panny a mučednice\nÚmysl: za Josefa a Františku Pernických, děti, rodiče Burianovy, syna Zdeňka a vnuka",
+   "image": "",
+   "tagCategories": [
+    "cirkev"
+   ],
+   "categories": [
+    "cirkev"
+   ],
+   "feed": "farnost-troubsko",
+   "added": "2026-11-22T21:47:43.160Z"
+  },
+  {
    "id": "nezarazene-1uclek6",
    "source": "nezarazene",
    "title": "Adventní dílna s Monikou Stoklasovou",
@@ -5796,26 +5800,6 @@
    ],
    "hidden": true,
    "added": "2026-11-06T10:48:43.168Z"
-  },
-  {
-   "id": "nezarazene-4suete",
-   "source": "nezarazene",
-   "title": "Mše svatá",
-   "start": "2026-11-25T17:00:00.000Z",
-   "end": "2026-11-25T18:00:00.000Z",
-   "allDay": false,
-   "location": "Kaple Ostopovice",
-   "url": "https://farnost.troubsko.cz/?q=content/porad-bohosluzeb",
-   "description": "Sv. Kateřiny Alexandrijské, panny a mučednice\nÚmysl: za Josefa a Františku Pernických, děti, rodiče Burianovy, syna Zdeňka a vnuka",
-   "image": "",
-   "tagCategories": [
-    "cirkev"
-   ],
-   "categories": [
-    "cirkev"
-   ],
-   "feed": "farnost-troubsko",
-   "added": "2026-11-22T21:47:43.160Z"
   },
   {
    "id": "nezarazene-1p8xtg0",
@@ -8224,6 +8208,50 @@
    "added": "2026-10-08T02:14:18.000Z"
   },
   {
+   "id": "nezarazene-qpjc44",
+   "source": "nezarazene",
+   "title": "Svoz pytlového odpadu",
+   "start": "2027-02-02",
+   "end": "2027-02-02",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.ostopovice.cz/odpadove-hospodarstvi#pytlovy_sber_odpadu",
+   "description": "",
+   "image": "",
+   "icon": "moneybag",
+   "important": true,
+   "recurring": true,
+   "tagCategories": [
+    "obec"
+   ],
+   "categories": [
+    "obec"
+   ],
+   "added": "2026-10-12T10:10:29.283Z"
+  },
+  {
+   "id": "nezarazene-1uj0nlh",
+   "source": "nezarazene",
+   "title": "Svoz komunálního odpadu",
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.ostopovice.cz/odpadove-hospodarstvi",
+   "description": "",
+   "image": "",
+   "icon": "trash",
+   "important": true,
+   "recurring": true,
+   "tagCategories": [
+    "obec"
+   ],
+   "categories": [
+    "obec"
+   ],
+   "added": "2026-10-12T10:10:29.283Z"
+  },
+  {
    "id": "knihovna-1abunq4",
    "source": "knihovna",
    "title": "Lit jóga",
@@ -8257,6 +8285,27 @@
    "upcomingHidden": true,
    "originalUpcomingHidden": null,
    "added": "2026-11-04T23:15:22.171Z"
+  },
+  {
+   "id": "nezarazene-3tj5lz",
+   "source": "nezarazene",
+   "title": "Cvičení ženy",
+   "start": "2027-02-03T17:30:00.000Z",
+   "end": "2027-02-03T18:30:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "rehabilitační cvičení, cvičitelka Jana Spiříková",
+   "image": "",
+   "icon": "stretching-2",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
   },
   {
    "id": "knihovna-g02b7f",
@@ -8297,6 +8346,48 @@
    "added": "2026-10-08T14:26:43.000Z"
   },
   {
+   "id": "nezarazene-1bwjfnr",
+   "source": "nezarazene",
+   "title": "Malá kopaná",
+   "start": "2027-02-07T16:00:00.000Z",
+   "end": "2027-02-07T17:30:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna (venkovní hřiště)",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "Marek Vašák tel. +420 724 063 294 - muži všech věkových kategorií.\n\n #fotbal",
+   "image": "",
+   "icon": "ball-football",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-llnf3v",
+   "source": "nezarazene",
+   "title": "Cvičení ženy",
+   "start": "2027-02-07T18:00:00.000Z",
+   "end": "2027-02-07T19:00:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "cvičitelka Ivana Budíková",
+   "image": "",
+   "icon": "stretching-2",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
    "id": "knihovna-xuolac",
    "source": "knihovna",
    "title": "Pilates & zdravá záda",
@@ -8331,6 +8422,27 @@
    "added": "2026-10-08T02:14:18.000Z"
   },
   {
+   "id": "nezarazene-1l8o3qv",
+   "source": "nezarazene",
+   "title": "Cvičení ženy",
+   "start": "2027-02-10T17:30:00.000Z",
+   "end": "2027-02-10T18:30:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "rehabilitační cvičení, cvičitelka Jana Spiříková",
+   "image": "",
+   "icon": "stretching-2",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
    "id": "knihovna-bt7g0l",
    "source": "knihovna",
    "title": "Knihovna dětem",
@@ -8344,6 +8456,48 @@
    "recurring": true,
    "categories": [
     "deti"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-1nnjyy3",
+   "source": "nezarazene",
+   "title": "Malá kopaná",
+   "start": "2027-02-14T16:00:00.000Z",
+   "end": "2027-02-14T17:30:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna (venkovní hřiště)",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "Marek Vašák tel. +420 724 063 294 - muži všech věkových kategorií.\n\n #fotbal",
+   "image": "",
+   "icon": "ball-football",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-s546vf",
+   "source": "nezarazene",
+   "title": "Cvičení ženy",
+   "start": "2027-02-14T18:00:00.000Z",
+   "end": "2027-02-14T19:00:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "cvičitelka Ivana Budíková",
+   "image": "",
+   "icon": "stretching-2",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
+   "categories": [
+    "sport"
    ],
    "added": "2026-10-08T02:14:18.000Z"
   },
@@ -8365,6 +8519,50 @@
    "added": "2026-10-08T02:14:18.000Z"
   },
   {
+   "id": "nezarazene-1l8erx1",
+   "source": "nezarazene",
+   "title": "Svoz pytlového odpadu",
+   "start": "2027-02-16",
+   "end": "2027-02-16",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.ostopovice.cz/odpadove-hospodarstvi#pytlovy_sber_odpadu",
+   "description": "",
+   "image": "",
+   "icon": "moneybag",
+   "important": true,
+   "recurring": true,
+   "tagCategories": [
+    "obec"
+   ],
+   "categories": [
+    "obec"
+   ],
+   "added": "2026-10-12T10:10:29.283Z"
+  },
+  {
+   "id": "nezarazene-1tf5ebk",
+   "source": "nezarazene",
+   "title": "Svoz komunálního odpadu",
+   "start": "2027-02-17",
+   "end": "2027-02-17",
+   "allDay": true,
+   "location": "",
+   "url": "https://www.ostopovice.cz/odpadove-hospodarstvi",
+   "description": "",
+   "image": "",
+   "icon": "trash",
+   "important": true,
+   "recurring": true,
+   "tagCategories": [
+    "obec"
+   ],
+   "categories": [
+    "obec"
+   ],
+   "added": "2026-10-12T10:10:29.283Z"
+  },
+  {
    "id": "knihovna-os9jzl",
    "source": "knihovna",
    "title": "Lit jóga",
@@ -8376,6 +8574,27 @@
    "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
    "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
    "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-1crpztu",
+   "source": "nezarazene",
+   "title": "Cvičení ženy",
+   "start": "2027-02-17T17:30:00.000Z",
+   "end": "2027-02-17T18:30:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "rehabilitační cvičení, cvičitelka Jana Spiříková",
+   "image": "",
+   "icon": "stretching-2",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
    "categories": [
     "sport"
    ],
@@ -8416,6 +8635,48 @@
    "added": "2026-10-08T02:14:18.000Z"
   },
   {
+   "id": "nezarazene-1ypexdv",
+   "source": "nezarazene",
+   "title": "Malá kopaná",
+   "start": "2027-02-21T16:00:00.000Z",
+   "end": "2027-02-21T17:30:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna (venkovní hřiště)",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "Marek Vašák tel. +420 724 063 294 - muži všech věkových kategorií.\n\n #fotbal",
+   "image": "",
+   "icon": "ball-football",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-hxqrun",
+   "source": "nezarazene",
+   "title": "Cvičení ženy",
+   "start": "2027-02-21T18:00:00.000Z",
+   "end": "2027-02-21T19:00:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "cvičitelka Ivana Budíková",
+   "image": "",
+   "icon": "stretching-2",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
    "id": "knihovna-16jk46c",
    "source": "knihovna",
    "title": "Pilates & zdravá záda",
@@ -8444,6 +8705,69 @@
    "description": "Terapeutická jóga s Klárou Judexovou. Děti jako doprovod vítány. Vstupné 180 Kč (dítě zdarma).",
    "image": "https://static.wixstatic.com/media/11062b_2da359218b49441cad60711d3ec8b3c8~mv2.jpg",
    "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-1vavz18",
+   "source": "nezarazene",
+   "title": "Cvičení ženy",
+   "start": "2027-02-24T17:30:00.000Z",
+   "end": "2027-02-24T18:30:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "rehabilitační cvičení, cvičitelka Jana Spiříková",
+   "image": "",
+   "icon": "stretching-2",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-a8qlnc",
+   "source": "nezarazene",
+   "title": "Malá kopaná",
+   "start": "2027-02-28T16:00:00.000Z",
+   "end": "2027-02-28T17:30:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna (venkovní hřiště)",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "Marek Vašák tel. +420 724 063 294 - muži všech věkových kategorií.\n\n #fotbal",
+   "image": "",
+   "icon": "ball-football",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
+   "categories": [
+    "sport"
+   ],
+   "added": "2026-10-08T02:14:18.000Z"
+  },
+  {
+   "id": "nezarazene-10sciio",
+   "source": "nezarazene",
+   "title": "Cvičení ženy",
+   "start": "2027-02-28T18:00:00.000Z",
+   "end": "2027-02-28T19:00:00.000Z",
+   "allDay": false,
+   "location": "Sokolovna",
+   "url": "https://www.ostopovice.cz/spolky-a-kluby",
+   "description": "cvičitelka Ivana Budíková",
+   "image": "",
+   "icon": "stretching-2",
+   "recurring": true,
+   "tagCategories": [
+    "sport"
+   ],
    "categories": [
     "sport"
    ],
